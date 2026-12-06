@@ -1,11 +1,11 @@
-# Veille IA × Architecture & BTP — 2026-12-05
+# Veille IA × Architecture & BTP — 2026-12-06
 
-- Articles lus : 299 · pertinents : 22 · écartés : 21 · nouvelles fiches : 1
+- Articles lus : 299 · pertinents : 23 · écartés : 22 · nouvelles fiches : 1
 
-## [The Transformative Role of Artificial Intelligence in the Construction Industry and ENR General Contractors - Gallagher](https://news.google.com/rss/articles/CBMijAFBVV95cUxORTNHSkNvVW9Fa1N6VkVmQUw3dml1aU40U0hCZURyc3ZuVUZxRHBPeTkyX0ZzTGdMa21oOU1oOW1vdW9XMWxkZW1KTUc0Q3B4dVFJZXJRQWZUWEFVUTEzcDVkZ1RxOUt6R0Z2eXN2aG1QNVMybnljVVRLUHQwdHQzZno0eGdfMkF0ZU1KbA?oc=5)
-*Chantier · Google Actualités (EN) · score **5.7/10** · TRL 6/9 · analysé par : LLM*
+## 🔔 [Review finds AI 5D BIM cost reliability depends on four layers - Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSzlVZTBiTXdQeGNtTVhUdWVUNllzSGhGdUFMZ0JiWlJUZmNiLXc0Y2l1M29SOU9SOEJtWnJrQUp3ZXdzSlJlOEtvaGJBQklEZHliSzJfb1J0Rkp1RnpkNXpuT2E4bGtzY0FfUWZfc0Z5TVA0MHQ5V2dkdXJTZVY2YkZFR0VTTk0yUGdfckNLbTM?oc=5)
+*Conception · Google Actualités (EN) · score **7.0/10** · TRL 4/9 · analysé par : LLM*
 
-Cet article aborde le rôle transformateur de l'intelligence artificielle dans l'industrie de la construction. Il met l'accent sur les applications destinées aux entrepreneurs généraux du secteur.
+Une revue d'études montre que la fiabilité des estimations de coûts par IA dans le BIM 5D repose sur quatre niveaux d'analyse distincts. L'évaluation souligne l'importance d'une méthodologie structurée pour garantir la précision budgétaire des projets de construction.
 
 ## Articles écartés (doublons ou hors sujet)
 
@@ -22,6 +22,7 @@ Cet article aborde le rôle transformateur de l'intelligence artificielle dans l
 - Deep Reinforcement Learning for Heat Pump and Underfloor Heating Control: An End-to-End Case Study — lien déjà connu
 - An AI-Driven Assistant for Human-Centric Building Digital Twin Systems: Design, Implementation, and Comparative User Evaluation — lien déjà connu
 - Generative AI-Driven Parametric Design Optimization Framework for Vehicle Closure Systems — lien déjà connu
+- The Transformative Role of Artificial Intelligence in the Construction Industry and ENR General Contractors - Gallagher — lien déjà connu
 - AI in Construction: Smarter Construction Project Management - Turner Construction Company — lien déjà connu
 - While global big tech companies are scrambling to build artificial intelligence (AI) infrastructure - 매일경제 — lien déjà connu
 - Building an AI-ready construction industry: The devil is in the data - Planning, Building & Construction Today — lien déjà connu
