@@ -4,6 +4,8 @@ archdaily.com/1187622/connecting-architectural-education-with-specialized-fields
 archdaily.com/1187661/a-geometric-ruin
 archdaily.com/1188302/every-picture-tells-a-story
 archdaily.com/1189018/textual-architecture-designing-with-words-in-the-age-of-ai
+archdaily.com/1189913/mass-talks-number-6-where-is-the-intelligence
+archdaily.com/1189917/call-for-papers-dearq-51-hyper-images
 arxiv.org/abs/2609.25578v1
 arxiv.org/abs/2609.25649v1
 arxiv.org/abs/2609.29024v1
@@ -31,6 +33,8 @@ arxiv.org/abs/2611.36169v1
 arxiv.org/abs/2611.40380v1
 arxiv.org/abs/2611.40458v1
 arxiv.org/abs/2611.40899v1
+arxiv.org/abs/2612.07166v1
+arxiv.org/abs/2612.07444v1
 canadianarchitect.com/generative-ai-arrives-at-architectures-stoop
 commonedge.org/ai-walks-into-an-architecture-firm
 commonedge.org/ai-wont-replace-architects-it-will-reveal-what-architecture-was-always-for
@@ -38,6 +42,7 @@ commonedge.org/now-that-information-is-free-whats-a-college-campus-for
 constructiondive.com/news/cities-and-developers-want-different-things-a-new-playbook-helps-them-find/876395
 constructiondive.com/news/construction-ceos-risk-data-centers-bullish-on-infrastructure/875952
 graphisoft.com/en-us/pulse/archicad-mcp-ai-automation-of-repetitive-bim-tasks-for-architects
+news.google.com/rss/articles/CBMi-AFBVV95cUxQeHQwUXdUNENiaEJ4Ykd5NTZFa1VvTjBkV3dYTHk1WWtSaFd4NXRIZXBEWlhLMC1ySWdoV2xmcGhkQy1raW54aXUtWm8tS1ZCbjM1b0sxOVNId3ZJQ2tuR3hmUXE2YVNjdnFEcGczbzlIb3NmVUZfMjhOMUhNa3MxZGRsNHlpbzJhcEQ4MDNpWEZ5RGZOVlhRQTNGY0tQTXhBcDhWOVRZYjdBQmRoazdIZ3hsWmpYQlNSaFlJMF9sb2JLY01fb3VWMm5qYXpkaUg0bUZ6WDdkUXBBU0JHSC1tb0g4TW1ueE90emJyWENWMlpsOFdaV1pHcA
 news.google.com/rss/articles/CBMi0gFBVV95cUxORlowaUluNDl0ZlNOVHpRR3BFWVJOS2pKX3VTR21YRXRmY3hrNmFsZHJqei1DN3RVMXFXYXhhQ2FORG5xMFdOSFpjWG1BS0xFQWthZkk5ZlNPdDdkYTNQbDBBOGFCWnU5NlNPczRBdC1HakRXTnM5ZHFJVlVRcWhGTE4xdFl5UFA3anlqcjVHX0hfeUFnOUtuMVBmajFJei1qM3FEVkNvXzVUcm1KWlFDQ2tmSE0yQW9RMHFfSDZoSDJ0Mnp1TGh5QTFzby0zRDRuMlE
 news.google.com/rss/articles/CBMi0wFBVV95cUxNSDVuM0l0Tm52aHVvUTNTWFI0U2tFLXFraDBGY0szX05sSlJId3ZfZkR6Nzg4TGRvMzNjNnVfaThrQ1BzU0V0TzVnNmpOUW5pV2dCZzl0dklVNk5zSG1XNFdzbDlCZmo0SWpSWUtWTE5XVmtmekxsVjhRQmVYU0g5cmxwWG5FQkRXdXNEWndia2owc2R2bjN5bVJrWUhMZTB4Tm9QRGZSdXFYR3BWU19TZ2cyUlNNRHNXWHVrOWRBSFUyWDBBYmpVYlhyWVEtY1V3VHk0
 news.google.com/rss/articles/CBMi1AFBVV95cUxQWDVNTWZEMldnS2xPTXNSLTV6VnlzWWdoNnQ4elcydHRUbnlicEFFc19EVWtsWHdmejhSS1ROUHYtZWtFYVQ2a3gxd0NCOHlXSy03a2RRT0htMnNfUFI4Q0FCdl9rU2dDWlNrOEhjOEZvN04teklXbVFnTFJEN21HS2FHT1RORmJLSl9UbFgxWXQzZE1zMkNqRTJJMTREeEktMk8wTkptZ1JwQ0F1OGg1QXJzVDgxaUljRzVtYlBTZGxGNGdiaENmT1dmVEpQUkVBME1PQQ

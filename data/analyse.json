@@ -1,217 +1,217 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "stats": {
   "lus": 299,
-  "retenus": 1
+  "retenus": 4
  },
  "seuil": 7.0,
  "articles": [
   {
-   "titre": "Cabanon / bardo",
+   "titre": "Cookie Cutter Retreat / fala",
    "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1188201/cabanon-bardo",
-   "date_pub": "2026-12-06",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "aucun terme IA ni architecture/BTP"
-  },
-  {
-   "titre": "Designing for Maintenance: The Long Life of Buildings After Completion",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189001/designing-for-maintenance-the-long-life-of-buildings-after-completion",
-   "date_pub": "2026-12-06",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'architecture/BTP (architectural, buildings) mais aucun terme IA"
-  },
-  {
-   "titre": "Tiny House R / KMD Architekten AG",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189055/tiny-house-r-kmd-architekten-ag",
-   "date_pub": "2026-12-06",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "aucun terme IA ni architecture/BTP"
-  },
-  {
-   "titre": "Community Pavilion / studio sādrśya",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189533/community-pavilion-studio-sadrsya",
-   "date_pub": "2026-12-05",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'architecture/BTP (architecture) mais aucun terme IA"
-  },
-  {
-   "titre": "House in Sanjo / Tato Architects",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189357/house-in-sanjo-tato-architects",
-   "date_pub": "2026-12-05",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'architecture/BTP (architects, facade) mais aucun terme IA"
-  },
-  {
-   "titre": "House A / Uso estudio",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189744/house-a-uso-estudio",
-   "date_pub": "2026-12-05",
+   "lien": "https://www.archdaily.com/1189724/cookie-cutter-retreat-fala",
+   "date_pub": "2026-12-07",
    "decision": "rejeté",
    "etape": "hors_sujet",
    "raison": "parle d'architecture/BTP (buildings) mais aucun terme IA"
   },
   {
-   "titre": "Odiseo Gastronomic and Leisure Center / Clavel Arquitectos",
+   "titre": "The Chatham Residence / Desai Chia Architecture",
    "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/960992/odiseo-gastronomic-and-leisure-center-clavel-arquitectos",
-   "date_pub": "2026-12-05",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "aucun terme IA ni architecture/BTP"
-  },
-  {
-   "titre": "Studio 4 / Gil Mello Arquitetura",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189585/studio-4-gil-mello-arquitetura",
-   "date_pub": "2026-12-05",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "aucun terme IA ni architecture/BTP"
-  },
-  {
-   "titre": "CL Residence / Jaime Arena",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1188419/cl-residence-jaime-arena",
-   "date_pub": "2026-12-05",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "aucun terme IA ni architecture/BTP"
-  },
-  {
-   "titre": "Villa Argentina / 3LHD",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1188644/villa-argentina-3lhd",
-   "date_pub": "2026-12-05",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'architecture/BTP (architectural) mais aucun terme IA"
-  },
-  {
-   "titre": "Community Cricket Pavilion / Andy Matthews Studio",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1187740/community-cricket-pavilion-andy-matthews-studio",
-   "date_pub": "2026-12-05",
+   "lien": "https://www.archdaily.com/1189680/the-chatham-residence-desai-chia-architecture",
+   "date_pub": "2026-12-07",
    "decision": "rejeté",
    "etape": "hors_sujet",
    "raison": "parle d'architecture/BTP (architecture) mais aucun terme IA"
+  },
+  {
+   "titre": "House NM / CFDS Architecture",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1032989/house-nm-cfds-architecture",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'architecture/BTP (architecture) mais aucun terme IA"
+  },
+  {
+   "titre": "The Linhay / Charles Gillespie Architecture",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1189272/the-linhay-charles-gillespie-architecture",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'architecture/BTP (architecture) mais aucun terme IA"
+  },
+  {
+   "titre": "ArchDaily Student Project Awards 2027: Meet the Jury",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1189250/archdaily-student-project-awards-2027-meet-the-jury",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'architecture/BTP (architecture) mais aucun terme IA"
+  },
+  {
+   "titre": "The Cost of Keeping: Adaptive Reuse and the Limits of Refurbishing a Building",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1189000/the-cost-of-keeping-adaptive-reuse-and-the-limits-of-refurbishing-a-building",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'architecture/BTP (architectural, infrastructure) mais aucun terme IA"
   },
   {
    "titre": "KAI - Water Culture House / Kengo Kuma and Associates",
    "source": "ArchDaily",
    "lien": "https://www.archdaily.com/1189767/kai-water-culture-house-kengo-kuma-and-associates",
-   "date_pub": "2026-12-05",
+   "date_pub": "2026-12-07",
    "decision": "rejeté",
    "etape": "hors_sujet",
    "raison": "parle d'architecture/BTP (architectural, architecture) mais aucun terme IA"
   },
   {
-   "titre": "La Huella House / MARTORANA Arquitectura",
+   "titre": "Memphis Art Museum / Herzog & de Meuron + archimania",
    "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189810/la-huella-house-martorana-arquitectura",
-   "date_pub": "2026-12-04",
+   "lien": "https://www.archdaily.com/1189862/memphis-art-museum-herzog-and-de-meuron-plus-archimania",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'architecture/BTP (architect, architects) mais aucun terme IA"
+  },
+  {
+   "titre": "How Early Environmental Analysis Shaped Four Adaptive Housing Proposals",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1189255/how-early-environmental-analysis-shaped-four-adaptive-housing-proposals",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'architecture/BTP (architectural) mais aucun terme IA"
+  },
+  {
+   "titre": "OMA / Chris van Duijn Designs Yeonhoji Media Art Gallery Around a Former Reservoir in South Korea",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1189887/oma-chris-van-duijn-designs-yeonhoji-media-art-gallery-around-a-former-reservoir-in-south-korea",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'architecture/BTP (architect, architecture) mais aucun terme IA"
+  },
+  {
+   "titre": "Wardrobe House / ŠÉPKA ARCHITEKTI",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1189798/wardrobe-house-sepka-architekti",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'architecture/BTP (architects, architecture) mais aucun terme IA"
+  },
+  {
+   "titre": "BIG Wins Competition to Design Sant’Anselmo Church in Rome, Italy",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1189882/big-wins-competition-to-design-santanselmo-church-in-rome-italy",
+   "date_pub": "2026-12-07",
    "decision": "rejeté",
    "etape": "hors_sujet",
    "raison": "aucun terme IA ni architecture/BTP"
   },
   {
-   "titre": "São Bento House / Pedro Haruf",
+   "titre": "Meet GROHE, One of ArchDaily’s Top Brands by Architects 2026 in the Bathroom Fittings Category",
    "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189579/sao-bento-house-pedro-haruf",
-   "date_pub": "2026-12-04",
+   "lien": "https://www.archdaily.com/1189672/meet-grohe-one-of-archdailys-top-brands-by-architects-2026-in-the-bathroom-fittings-category",
+   "date_pub": "2026-12-07",
    "decision": "rejeté",
    "etape": "hors_sujet",
-   "raison": "aucun terme IA ni architecture/BTP"
+   "raison": "parle d'architecture/BTP (architects) mais aucun terme IA"
   },
   {
-   "titre": "Dos Vistas House / Studio Saxe",
+   "titre": "From Moscow’s Plans to Foster’s Renderings: A Century of Outsourced Kazakhstan's Identity",
    "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189801/dos-vistas-house-studio-saxe",
-   "date_pub": "2026-12-04",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "aucun terme IA ni architecture/BTP"
-  },
-  {
-   "titre": "Residential Complex Variations in a Box / fala",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189488/residential-complex-variations-in-a-box-fala",
-   "date_pub": "2026-12-04",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'architecture/BTP (buildings) mais aucun terme IA"
-  },
-  {
-   "titre": "Torrey View Buildings / Flad Architects",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1019440/torrey-view-buildings-flad-architects",
-   "date_pub": "2026-12-04",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'architecture/BTP (architects, buildings, façade) mais aucun terme IA"
-  },
-  {
-   "titre": "Memel City / arches",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189714/memel-city-arches",
-   "date_pub": "2026-12-04",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "aucun terme IA ni architecture/BTP"
-  },
-  {
-   "titre": "The Art of Discovery: How Creative Practices Can Expand Architectural Imagination",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189038/the-art-of-discovery-how-creative-practices-can-expand-architectural-imagination",
-   "date_pub": "2026-12-04",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'architecture/BTP (architect, architectural) mais aucun terme IA"
-  },
-  {
-   "titre": "Al Fahidi Fort Museum / TheLoveTriangle + ATELIER BRÜCKNER",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189655/al-fahidi-fort-museum-thelovetriangle-plus-atelier-bruckner",
-   "date_pub": "2026-12-04",
+   "lien": "https://www.archdaily.com/1189380/from-moscows-plans-to-fosters-renderings-a-century-of-outsourced-kazakhstans-identity",
+   "date_pub": "2026-12-07",
    "decision": "rejeté",
    "etape": "hors_sujet",
    "raison": "parle d'architecture/BTP (architecture) mais aucun terme IA"
   },
   {
-   "titre": "Giving Existing Buildings a Second Life",
+   "titre": "Villa Moira / Abraham John Architects",
    "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189019/giving-existing-buildings-a-second-life",
-   "date_pub": "2026-12-04",
+   "lien": "https://www.archdaily.com/1189778/villa-moira-abraham-john-architects",
+   "date_pub": "2026-12-07",
    "decision": "rejeté",
    "etape": "hors_sujet",
-   "raison": "parle d'architecture/BTP (architectural, buildings, façade) mais aucun terme IA"
+   "raison": "parle d'architecture/BTP (architects) mais aucun terme IA"
   },
   {
-   "titre": "Herzog & de Meuron’s Memphis Art Museum Opens to the Public on December 6, 2026",
+   "titre": "Eliva House / Archirie",
    "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189702/herzog-and-de-meurons-memphis-art-museum-opens-to-the-public-on-december-6-2026",
-   "date_pub": "2026-12-04",
+   "lien": "https://www.archdaily.com/1189544/eliva-house-archirie",
+   "date_pub": "2026-12-07",
    "decision": "rejeté",
    "etape": "hors_sujet",
-   "raison": "parle d'architecture/BTP (architect) mais aucun terme IA"
+   "raison": "aucun terme IA ni architecture/BTP"
   },
   {
-   "titre": "House in Process / SOMAA",
+   "titre": "Macchina Hybrid Gallery Café / Studio Ruei",
    "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189204/house-in-process-somaa",
-   "date_pub": "2026-12-04",
+   "lien": "https://www.archdaily.com/1189688/macchina-hybrid-gallery-cafe-studio-ruei",
+   "date_pub": "2026-12-07",
    "decision": "rejeté",
    "etape": "hors_sujet",
-   "raison": "parle d'architecture/BTP (architectural) mais aucun terme IA"
+   "raison": "aucun terme IA ni architecture/BTP"
+  },
+  {
+   "titre": "Roket BTM / INS Studio",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1189786/roket-btm-ins-studio",
+   "date_pub": "2026-12-06",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "aucun terme IA ni architecture/BTP"
+  },
+  {
+   "titre": "Evanescence Residency / hahn_hanh",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1189154/evanescence-residency-hahn-hanh",
+   "date_pub": "2026-12-06",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'IA (generative) mais aucun terme architecture/BTP"
+  },
+  {
+   "titre": "El Pozo House / Vagón Arquitectura",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1189864/el-pozo-house-vagon-arquitectura",
+   "date_pub": "2026-12-06",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'architecture/BTP (architecture) mais aucun terme IA"
+  },
+  {
+   "titre": "The House that Splits / Voluar Arquitectura",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1021676/the-house-that-splits-voluar-arquitectura",
+   "date_pub": "2026-12-06",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "aucun terme IA ni architecture/BTP"
+  },
+  {
+   "titre": "Rancho 106 / Granatti Studio",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1189674/rancho-106-granatti-studio",
+   "date_pub": "2026-12-06",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "aucun terme IA ni architecture/BTP"
+  },
+  {
+   "titre": "Wildwood: Unwrapping Portland’s Fantastical Urban Landscape",
+   "source": "Common Edge",
+   "lien": "https://commonedge.org/wildwood-unwrapping-portlands-fantastical-urban-landscape/",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "aucun terme IA ni architecture/BTP"
   },
   {
    "titre": "Forced Labor Haunts the Building Industry: Architects Can Change That",
@@ -284,6 +284,15 @@
    "decision": "rejeté",
    "etape": "hors_sujet",
    "raison": "aucun terme IA ni architecture/BTP"
+  },
+  {
+   "titre": "In Memoriam: Bob Gundu (1969-2026)",
+   "source": "Canadian Architect",
+   "lien": "https://canadianarchitect.com/in-memoriam-bob-gundu-1969-2026/",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'architecture/BTP (architects, architectural, architecture) mais aucun terme IA"
   },
   {
    "titre": "Exhibition explores Robert Blatter’s architectural legacy",
@@ -421,22 +430,13 @@
    "raison": "parle d'architecture/BTP (architect) mais aucun terme IA"
   },
   {
-   "titre": "Beneva Recreation Complex",
-   "source": "Canadian Architect",
-   "lien": "https://canadianarchitect.com/beneva-recreation-complex/",
-   "date_pub": "2026-12-01",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'architecture/BTP (architect) mais aucun terme IA"
-  },
-  {
    "titre": "The Rise of Sustainable Buildings",
    "source": "Graphisoft",
    "lien": "https://www.graphisoft.com/en-us/pulse/the-rise-of-sustainable-buildings/",
    "date_pub": "2026-06-17",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 172 jours (limite : 30)"
+   "raison": "publié il y a 173 jours (limite : 30)"
   },
   {
    "titre": "Sustainable Design and Construction",
@@ -445,7 +445,7 @@
    "date_pub": "2026-06-17",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 172 jours (limite : 30)"
+   "raison": "publié il y a 173 jours (limite : 30)"
   },
   {
    "titre": "Sustainable Buildings and Healthy Materials",
@@ -454,7 +454,7 @@
    "date_pub": "2026-06-17",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 172 jours (limite : 30)"
+   "raison": "publié il y a 173 jours (limite : 30)"
   },
   {
    "titre": "Bridging the 2D and 3D Gap: Improving Communication in BIM-Driven AEC Projects – whitepaper",
@@ -463,7 +463,7 @@
    "date_pub": "2026-06-17",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 172 jours (limite : 30)"
+   "raison": "publié il y a 173 jours (limite : 30)"
   },
   {
    "titre": "How a Management Platform Bridges Building Information Modeling (BIM) and Project Management for Architectural Success",
@@ -472,7 +472,7 @@
    "date_pub": "2026-06-17",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 172 jours (limite : 30)"
+   "raison": "publié il y a 173 jours (limite : 30)"
   },
   {
    "titre": "Did you know you can publish your BIMx model directly to a website?",
@@ -481,7 +481,7 @@
    "date_pub": "2026-06-17",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 172 jours (limite : 30)"
+   "raison": "publié il y a 173 jours (limite : 30)"
   },
   {
    "titre": "Archicad authentication with Graphisoft ID",
@@ -490,7 +490,7 @@
    "date_pub": "2026-06-17",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 172 jours (limite : 30)"
+   "raison": "publié il y a 173 jours (limite : 30)"
   },
   {
    "titre": "Stevens Lawson Architects leveraged a major software transition",
@@ -499,7 +499,16 @@
    "date_pub": "2026-06-16",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 173 jours (limite : 30)"
+   "raison": "publié il y a 174 jours (limite : 30)"
+  },
+  {
+   "titre": "SKS: Speculative Kernel Search with Budget-Aware Backup Valuation",
+   "source": "arXiv (IA x construction)",
+   "lien": "https://arxiv.org/abs/2612.07459v1",
+   "date_pub": "2026-12-04",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'IA (llm) mais aucun terme architecture/BTP"
   },
   {
    "titre": "EnterCity: Observation-Grounded Generation of Enterable Cities with Shared BIM Interfaces",
@@ -522,8 +531,8 @@
   {
    "titre": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
    "source": "arXiv (IA x construction)",
-   "lien": "https://arxiv.org/abs/2611.36857v1",
-   "date_pub": "2026-11-27",
+   "lien": "https://arxiv.org/abs/2611.36857v2",
+   "date_pub": "2026-12-04",
    "decision": "rejeté",
    "etape": "hors_sujet",
    "raison": "parle d'IA (llm, llms) mais aucun terme architecture/BTP"
@@ -664,46 +673,28 @@
    "raison": "parle d'architecture/BTP (construction site) mais aucun terme IA"
   },
   {
-   "titre": "Score-Based Stochastic Closure Modeling via Offline Indirect Learning and Online Data Assimilation",
-   "source": "arXiv (IA x construction)",
-   "lien": "https://arxiv.org/abs/2611.19676v1",
-   "date_pub": "2026-11-15",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'IA (ai, digital twin) mais aucun terme architecture/BTP"
-  },
-  {
-   "titre": "Learning inadequacy of Bayesian neural operators for PDE-constrained inference and design",
-   "source": "arXiv (IA x construction)",
-   "lien": "https://arxiv.org/abs/2611.19115v1",
-   "date_pub": "2026-11-14",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'IA (digital twin) mais aucun terme architecture/BTP"
-  },
-  {
-   "titre": "Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation",
-   "source": "arXiv (IA x construction)",
-   "lien": "https://arxiv.org/abs/2611.18298v1",
-   "date_pub": "2026-11-13",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'IA (digital twin) mais aucun terme architecture/BTP"
-  },
-  {
-   "titre": "AI construction, manufacturing jobs surge despite overall job losses - NewsNation",
+   "titre": "Can A.I. Help Houses Go Up Faster? - The New York Times",
    "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOREVmN2ZqUmR4U0YwcnRtZWUzeWJ5cnlPRklCVDlRQy1JTE9LZTkwcEdMbUJ0QzZtb20yWFRQZmlUUk1oZDYtRk5ieXJlcVZ4UXM5alNTOFVQazBLMFduQWxJQ1lETEZiX0s3OHlGanJ5dXRIMHVESlRtOXFHV0tHbEs0QkI2MDhaM3pHNU1VSVR3QTZJ0gGaAUFVX3lxTE5rNC1KS3hhUXRJQngzaFJlUzFNWEtHcG1zX05iejBvN1A1VnZYbVRYMGZCckdKM29HV0U5MHNXem1nVjdBZkhLN1RIall2YUdzYkxqUEJGQUJxbzV1aU5qSDEtY01XNVZtYThmTzlhWnprc0Zram5XZENXbEFzdVNoT3dqaHJQQXNHQk4xNERsc29Sd3Z1MFRFa2c?oc=5",
-   "date_pub": "2026-12-06",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbWdiSmZrZVZEbmRfUC04OEtfbFBJVGtNcEVjcnkza1hTOF9RbzB0eVRHZXhST2NvQjl1dXFWZ0lmZEFZWGN1WGZRaGVzZTVIeVNrYzR1TWJCT21rN0pXNmRRRW1DQVFMWDgxVjBkUmw2aDYta2ZXZGgxVzdncXdfVDE2NzNCMmFX?oc=5",
+   "date_pub": "2026-12-07",
    "decision": "rejeté",
    "etape": "hors_sujet",
-   "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
+   "raison": "aucun terme IA ni architecture/BTP"
   },
   {
    "titre": "Contractors worry about ‘shadow AI’ use by employees - Construction Dive",
    "source": "Google Actualités (EN)",
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZnhmZ25XMWd0bThCakw1NUg1dEJ1SE9mNVdkLTVYR3Q5dDBYTUJXV0Qtd1pDMEFMVlBhRnpCQVFVUzVheGpzODZTdlJ5RjR1VzdXN0lzWFRUMUtnVUJTR2w1WnU2eEQtZDBIS2RYamZ0Nkx1YS04eXVzeFpVTV9ueFMyUFZVVFF6eUZnUzU4QXFOSWFtWWc?oc=5",
    "date_pub": "2026-12-02",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
+  },
+  {
+   "titre": "AI construction, manufacturing jobs surge despite overall job losses - Yahoo Finance",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVHk0VEFtc2E1dGdnUkdjMTBHZXo0T2Q1UXFGbktqaGtHTGNYZEc3T0NTUGI0dllVWXR2VlZScU9lRDhuc0JCZmpZVzdvZDVHRVd5U1FhN0FSRkREZDA1VFRFVGh5ek51S3RWQ0tQWWFKNERrQTJiQ2FDTVBOVWI2QlFqQ3pDR2lWbS01aDFXbnY1cGdhMjl4Mk9wQldkdnRlMzl2UWs5UQ?oc=5",
+   "date_pub": "2026-12-05",
    "decision": "rejeté",
    "etape": "hors_sujet",
    "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
@@ -727,24 +718,6 @@
    "raison": "parle d'IA (artificial intelligence) mais aucun terme architecture/BTP"
   },
   {
-   "titre": "US likely added a solid 90,000 jobs in November as AI boom creates factory and construction work - The Republic News",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZHVnam9UcU85V3YzVVlQYUFKNng4NGlDVkN0ZEV5Rkl0NGd1c2k0S2hadmpQMGE5WFlxcEUtY2N3dUMxTC1CeTZVZFpzX0R4RTZVd3hKM2hDcHhkdnFSekpmanM5UWVpbVN6SS1TOHZlSHlhVEhOeXNWNjZBc2VfZ1JZYktOSTV0VTZiVzJWQnN6bzBKTzRQUTc2UWk3WThQaDhSMUZXVU81OUptMC1kNldMZWRNdFFOazI3YVpNRy1qeGdqQW1ieTU1RHRPbjBU?oc=5",
-   "date_pub": "2026-12-03",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
-  },
-  {
-   "titre": "Applied Digital’s $5.4 Billion AI Lease Puts Construction Financing in Focus - Yahoo Finance",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObUZ0dHk5cm5fRVRRVWUyZW9jb19rSTJrcm01MFRHVjI2QW94Rjd0a3I4U3h5cFNJQkhoZXZUeUktR3JGOV9mRHBpZmk5S19LaUJXaURwUnRSUkoxLTg4eUJVaDlEdzNza216R2ZGakhfS3E1MW1jYmd3ZENKOHdGMlpqY2gxay1vWDY4blM1VjBOVzFNSEE?oc=5",
-   "date_pub": "2026-12-05",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
-  },
-  {
    "titre": "Google halts construction of artificial intelligence data center in Belgium - Dukagjini - Lajmet e fundit",
    "source": "Google Actualités (EN)",
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYldfR1JKWXowdjBCSnpSN0pMS0FaaU90QURNbkt4Q1VuOVdYYzYyNzMxRThTb21kSHA1bm9ZR0YtTUdQU1BfSWxVYUVCS0NsVU9QcFZCWVdlNm5aeGpsVFlYRkxnWUtFMXMtc1VLWU5vT0Y5dl9RakJNWHR3czU2bkJaOXg2bXBDNGZ4R183SDBLNllaTnk1QnVrRUd0TTNjVTB3cXlBZjZ2Rjg?oc=5",
@@ -754,13 +727,13 @@
    "raison": "parle d'IA (artificial intelligence) mais aucun terme architecture/BTP"
   },
   {
-   "titre": "Japan Govt Eyes Using AI to Address Labor Shortages in Construction, Nursing Sectors - The Japan News",
+   "titre": "Japan Government Adopts AX Implementation Plan, Sets Numerical Targets for Healthcare, Logistics and Construction; to Review 16,000 Laws and Regulations - finance.biggo.com",
    "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNkwwSGk3QVdEYVpmS1hSNTF0cHZqbTVrb2xJVElSVjhxMDBtbDNLOVhtVEJIbjhVUnlCaGJIQTh1TWExSGNNa0UtMEZOcF96emtnWXRPVkhBNVRTYkJ0MDVtSFhsNklxUFk3VVItOEp3RGVKQl9ZS1N1VjdyanNuX2Racw?oc=5",
-   "date_pub": "2026-12-06",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1LVIzNnRMUjlqQlJzQ0VXVksyVGp1X3pOS1JrTDRqeDJ4MTFTdXE0NU5kejRQMy1kU2c5SUxCTDNOWjJoTGFlejZOMGlEX0xqdE5xYXRfMzR6RC1QdHVjcTJsRDRJOUhRLTU0UjhvZi1JQ1JwRFE?oc=5",
+   "date_pub": "2026-12-07",
    "decision": "rejeté",
    "etape": "hors_sujet",
-   "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
+   "raison": "aucun terme IA ni architecture/BTP"
   },
   {
    "titre": "Lawmakers call for national data center construction pause - KCTV",
@@ -781,19 +754,19 @@
    "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
   },
   {
-   "titre": "AI Tackles Engineering's Grunt Work as Skills Gap Widens - The Tech Buzz",
+   "titre": "Google halts 'illegal construction' of Belgian AI data centre - BBC",
    "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekxfZm9mRHhKMmxnNFV0UGsyalFyLUl4cUtrQlJlUWpKSVpTU25yZXR4Y2JGZzN4QjBfTEk3SHVyUUVnR2M1dWNVZFZQTHlhOVpvcDBoWEdkaFlQODRCbXFNMWpyNzdrZnFsa1hDYm9nSjJ3cHpDdFg5cS1JN2hVRXlZRll6Q0NkWjhRa2hXLUpTYWM?oc=5",
-   "date_pub": "2026-12-06",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5",
+   "date_pub": "2026-11-29",
    "decision": "rejeté",
    "etape": "hors_sujet",
    "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
   },
   {
-   "titre": "Google halts 'illegal construction' of Belgian AI data centre - BBC",
+   "titre": "Construction AI Research Favors Emissions Mitigation Over Extreme Weather Adaptation - AZoCleantech",
    "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5",
-   "date_pub": "2026-11-29",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IQjNRSi1SYzM3X051Z2w4VFNuSFE5VkpjM3ZjNzNaLWxJOXNSUThqSmpJbkNoN1lqM1VjV2FSejRVcnNyeGNVYi1YQmIyNGEzcDZ5ak84WHVBNTgyUnA3Zw?oc=5",
+   "date_pub": "2026-11-18",
    "decision": "rejeté",
    "etape": "hors_sujet",
    "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
@@ -808,13 +781,22 @@
    "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
   },
   {
-   "titre": "Construction AI Research Favors Emissions Mitigation Over Extreme Weather Adaptation - AZoCleantech",
+   "titre": "MIT, Suffolk Release Joint Study on Artificial Intelligence and Construction - Mann Publications",
    "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IQjNRSi1SYzM3X051Z2w4VFNuSFE5VkpjM3ZjNzNaLWxJOXNSUThqSmpJbkNoN1lqM1VjV2FSejRVcnNyeGNVYi1YQmIyNGEzcDZ5ak84WHVBNTgyUnA3Zw?oc=5",
-   "date_pub": "2026-11-18",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT19mUmlsb3BUSlAxSDlPdVZidkNPUG9kRXp6bDg4Sl9WQXByWFhqTHIxbUwwc3dIX05JU3k0ZWZaU0tfWnlSbVlqZGdhbHRlaEdMRnNnRUg1UllJQ05ySnI3UUk4RmN2YzVxd0FpVWx6M05FRml6SHQwNjVRMUVZYjFNLWlIYmpCV2Y0SEpwVkpSVTdQMWxremFrWkJucnJ5NTRKUjZ1M1A3UTFSeGItejhtcmxReEN2WVFEaHRTQTZOWkxfM3FCUF9TOA?oc=5",
+   "date_pub": "2026-09-16",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 82 jours (limite : 30)"
+  },
+  {
+   "titre": "Anthropic Will ‘Listen’ To Communities On Future Data Center Construction Plans, Co-Founder Says - Forbes Middle East",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcm9mMDl6QmsyY2txUWttS1RWU1ZTWmFlWEp5TEtZWVhiY0MzWlBzVWRDeXN3Mk1qMmtEdVA1MXRZVEZXN1JOWHk1b1pzci1UZFM2SXNjSEstX1NfOUdIVjVrQ0N0VEtTd0k0T3RfQjBpYnFpN0d2WUoxMmR3bkh4TzFFUFYxRGt3c0JYSnVSek45WDZTVjM2MGNJaF95VXJfVHJ6XzhYR0N0bkFsMUt3dXV6UjhSSHBUT1kzQjREZUd1QVprQXRtaTFPSjl4T1NlWXpsNk5TUHloeUY1LUlVWlV6N2liNU1NM0hGT3dxTEhXNXFZMm9abW9TakNxUmZhTTBhelE2Rzk3Zw?oc=5",
+   "date_pub": "2026-11-19",
    "decision": "rejeté",
    "etape": "hors_sujet",
-   "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
+   "raison": "aucun terme IA ni architecture/BTP"
   },
   {
    "titre": "DPR exec details how tech is changing healthcare builds - Construction Dive",
@@ -832,25 +814,7 @@
    "date_pub": "2026-09-30",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 67 jours (limite : 30)"
-  },
-  {
-   "titre": "MIT, Suffolk Release Joint Study on Artificial Intelligence and Construction - Mann Publications",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT19mUmlsb3BUSlAxSDlPdVZidkNPUG9kRXp6bDg4Sl9WQXByWFhqTHIxbUwwc3dIX05JU3k0ZWZaU0tfWnlSbVlqZGdhbHRlaEdMRnNnRUg1UllJQ05ySnI3UUk4RmN2YzVxd0FpVWx6M05FRml6SHQwNjVRMUVZYjFNLWlIYmpCV2Y0SEpwVkpSVTdQMWxremFrWkJucnJ5NTRKUjZ1M1A3UTFSeGItejhtcmxReEN2WVFEaHRTQTZOWkxfM3FCUF9TOA?oc=5",
-   "date_pub": "2026-09-16",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 81 jours (limite : 30)"
-  },
-  {
-   "titre": "Anthropic Will ‘Listen’ To Communities On Future Data Center Construction Plans, Co-Founder Says - Forbes Middle East",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcm9mMDl6QmsyY2txUWttS1RWU1ZTWmFlWEp5TEtZWVhiY0MzWlBzVWRDeXN3Mk1qMmtEdVA1MXRZVEZXN1JOWHk1b1pzci1UZFM2SXNjSEstX1NfOUdIVjVrQ0N0VEtTd0k0T3RfQjBpYnFpN0d2WUoxMmR3bkh4TzFFUFYxRGt3c0JYSnVSek45WDZTVjM2MGNJaF95VXJfVHJ6XzhYR0N0bkFsMUt3dXV6UjhSSHBUT1kzQjREZUd1QVprQXRtaTFPSjl4T1NlWXpsNk5TUHloeUY1LUlVWlV6N2liNU1NM0hGT3dxTEhXNXFZMm9abW9TakNxUmZhTTBhelE2Rzk3Zw?oc=5",
-   "date_pub": "2026-11-19",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "aucun terme IA ni architecture/BTP"
+   "raison": "publié il y a 68 jours (limite : 30)"
   },
   {
    "titre": "Construction Research Congress 2026 | Books - ASCE Library",
@@ -859,7 +823,7 @@
    "date_pub": "2026-08-27",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 100 jours (limite : 30)"
+   "raison": "publié il y a 101 jours (limite : 30)"
   },
   {
    "titre": "From Meters to Machine Learning: Building AI-Ready Utilities in India - CSIS | Center for Strategic and International Studies",
@@ -868,7 +832,25 @@
    "date_pub": "2026-10-30",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 37 jours (limite : 30)"
+   "raison": "publié il y a 38 jours (limite : 30)"
+  },
+  {
+   "titre": "Construction safety researchers ask for input on how AI is influencing hazard identification - Safety+Health Magazine",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMzdfaUthY3cyYi15NWhUd0dNcS1kMXJpcmlTQlhWTk5TQmRZQVBuVzBsNTlfeXBqSkN5dE11R2hMSnk1OWwzeTYwajdsSHdpR0FTZkZUYzBjQ2VOSmx0ZXoteERkeG1nbmtVekw3NDItNnhvMXh0V2ZWZGlFRl9mZHdlTlBfY2cyTHAtWmIwZW5XazNuVllzdHJfUE9oTkZqWWZfMV8zLTkxUzBBYUZJdTE3Z3VGeEE0bGdualBYWkxuNVpBSnRqdmNKTVdUaUxiR2c?oc=5",
+   "date_pub": "2026-11-02",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 35 jours (limite : 30)"
+  },
+  {
+   "titre": "AI reshapes construction teams more often than it cuts jobs: report - Construction Dive",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd25OU1lEcXp1UmI4ZV90YXRkQnYxRGwwSE1lVTllb1JkYnBoRU9rdzdoUHY2N3lybmtQVjZiZUtnRThNZ01MYXBRSE5QVTg5WXBfQTZVdlFJOWd0WmNCdFpuWFlLY3JKZi1UQ2ZyUFpHMkI1UVhpMVhyZ2RtVnlLUU9TSFY2aHpIb2JBY09iTmV1dw?oc=5",
+   "date_pub": "2026-10-21",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 47 jours (limite : 30)"
   },
   {
    "titre": "Toronto is considering halting the construction of... - arabcanadanews.ca",
@@ -880,31 +862,13 @@
    "raison": "aucun terme IA ni architecture/BTP"
   },
   {
-   "titre": "Construction safety researchers ask for input on how AI is influencing hazard identification - Safety+Health Magazine",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMzdfaUthY3cyYi15NWhUd0dNcS1kMXJpcmlTQlhWTk5TQmRZQVBuVzBsNTlfeXBqSkN5dE11R2hMSnk1OWwzeTYwajdsSHdpR0FTZkZUYzBjQ2VOSmx0ZXoteERkeG1nbmtVekw3NDItNnhvMXh0V2ZWZGlFRl9mZHdlTlBfY2cyTHAtWmIwZW5XazNuVllzdHJfUE9oTkZqWWZfMV8zLTkxUzBBYUZJdTE3Z3VGeEE0bGdualBYWkxuNVpBSnRqdmNKTVdUaUxiR2c?oc=5",
-   "date_pub": "2026-11-02",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 33 jours (limite : 30)"
-  },
-  {
-   "titre": "AI reshapes construction teams more often than it cuts jobs: report - Construction Dive",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd25OU1lEcXp1UmI4ZV90YXRkQnYxRGwwSE1lVTllb1JkYnBoRU9rdzdoUHY2N3lybmtQVjZiZUtnRThNZ01MYXBRSE5QVTg5WXBfQTZVdlFJOWd0WmNCdFpuWFlLY3JKZi1UQ2ZyUFpHMkI1UVhpMVhyZ2RtVnlLUU9TSFY2aHpIb2JBY09iTmV1dw?oc=5",
-   "date_pub": "2026-10-21",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 46 jours (limite : 30)"
-  },
-  {
    "titre": "How AI is changing construction from classroom to jobsite - ASU News",
    "source": "Google Actualités (EN)",
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3A2T1ZQT2xjcHdXUVJBQU5aTXhTYXpSMmhqeE9jSjJwRldNYVFTUGI5czZvME9HZ3lvUmNyOE5tSkpKOTczMm4zdi1ESGxBZ0EyZTNNZlpaeVFXTUpMUTd1VXpJZ0ZxT2llSGFsam9KNUxGemlLQ2V2MjYtTFNfSUhpMXhkZ3ZHLWtTdkRITG1zUlZ1MG5zdXg0bVk1Wmdk?oc=5",
    "date_pub": "2026-09-09",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 88 jours (limite : 30)"
+   "raison": "publié il y a 89 jours (limite : 30)"
   },
   {
    "titre": "How the AI construction boom Is reshaping the threat landscape for high-value freight - Commercial Carrier Journal",
@@ -913,7 +877,7 @@
    "date_pub": "2026-09-21",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 76 jours (limite : 30)"
+   "raison": "publié il y a 77 jours (limite : 30)"
   },
   {
    "titre": "Real estate and construction firms take a pragmatic approach to AI - RSM US",
@@ -922,7 +886,7 @@
    "date_pub": "2026-09-09",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 88 jours (limite : 30)"
+   "raison": "publié il y a 89 jours (limite : 30)"
   },
   {
    "titre": "The AI boom is putting construction at the centre of the digital economy - CIO",
@@ -931,7 +895,7 @@
    "date_pub": "2026-10-22",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 45 jours (limite : 30)"
+   "raison": "publié il y a 46 jours (limite : 30)"
   },
   {
    "titre": "MIT and Suffolk Study Examines AI’s Impact on Construction - Construction Owners",
@@ -940,7 +904,7 @@
    "date_pub": "2026-09-21",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 76 jours (limite : 30)"
+   "raison": "publié il y a 77 jours (limite : 30)"
   },
   {
    "titre": "Union construction speaker pitches AI as a tool for apprenticeship - The Daily Reporter",
@@ -949,25 +913,7 @@
    "date_pub": "2026-10-23",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 44 jours (limite : 30)"
-  },
-  {
-   "titre": "AI in Construction Market Surges to USD 53.32 Billion by 2035, at 26.38% CAGR – Report by SNS Insider - Yahoo Finance",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ0hVZ0VfelBqQl85ckxJbXRmcWVVamhwa2hLZDJiSldYZGJNa1d4WFoxUWNaakhLbVhHNV9XMlBobzVNQU0weHpCZkRpZEtMRmhJZFhsMV8tWnplN1pBbnNMSk1lbXg2REptUVJlUzRUTHpjRTAwQUpmNEw0RGxrNkVvT0IyTGkxUlBlUzJ5dzdiU2RsQzJIWnN5a3VOZw?oc=5",
-   "date_pub": "2026-09-07",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 90 jours (limite : 30)"
-  },
-  {
-   "titre": "Hundreds of Protestors Bust Into Construction Site to Stop Microsoft Data Center - Futurism",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX3pLZXZCX0JBRnd3aGpObUhxRS1CbUxySVRoTTc5c0pITHVMeS0wRXdFZXZ4NC1SczU5d1d2cDBTN0hYaE8wVDVmTTJkcFdtQzhtbUpCT0JMTE95VExmYUpqZ0prRG1HbmZfOV90aWNjSHhjb244NW1kOHJxY2RyU0lDeUdSSWQyQjZUQ2t0dzV5ai1l?oc=5",
-   "date_pub": "2026-11-06",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'architecture/BTP (construction site) mais aucun terme IA"
+   "raison": "publié il y a 45 jours (limite : 30)"
   },
   {
    "titre": "Dotted Line: How construction is dealing with cybersecurity in the age of AI - Construction Dive",
@@ -976,7 +922,7 @@
    "date_pub": "2026-09-29",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 68 jours (limite : 30)"
+   "raison": "publié il y a 69 jours (limite : 30)"
   },
   {
    "titre": "Procore Unveils AI Agents for Submittals, Procurement Logs at Groundbreak Conference - Engineering News-Record",
@@ -985,7 +931,16 @@
    "date_pub": "2026-10-21",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 46 jours (limite : 30)"
+   "raison": "publié il y a 47 jours (limite : 30)"
+  },
+  {
+   "titre": "Hundreds of Protestors Bust Into Construction Site to Stop Microsoft Data Center - Futurism",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX3pLZXZCX0JBRnd3aGpObUhxRS1CbUxySVRoTTc5c0pITHVMeS0wRXdFZXZ4NC1SczU5d1d2cDBTN0hYaE8wVDVmTTJkcFdtQzhtbUpCT0JMTE95VExmYUpqZ0prRG1HbmZfOV90aWNjSHhjb244NW1kOHJxY2RyU0lDeUdSSWQyQjZUQ2t0dzV5ai1l?oc=5",
+   "date_pub": "2026-11-06",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 31 jours (limite : 30)"
   },
   {
    "titre": "Infrastructure and construction in the AI era - IBM",
@@ -994,16 +949,7 @@
    "date_pub": "2026-09-29",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 68 jours (limite : 30)"
-  },
-  {
-   "titre": "How ONESTRUCTION built the Ishigaki-IDS foundation model with AWS GenAIIC - Amazon Web Services (AWS)",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObHVIb3oxVnEyd1VLYV9scTVqUlJMd0dqbzE5ZUhnSDZENTJaM0ZoLXl2VHh4eFQ0UldlQ2h2RjcyQmc5UjBrbVlub3JoYjBsNnN0VjhXUVBXdW1VNlk5Y01yX1I5NGx3OVQtUHU3S0YtOXFKcU5kVkJiNDZFdFF5Z2xlNzJtTE9rMm1MTzNnMWZzYWczeWR5elRpcHo0NkZVVXFtQXVpdXRCeG9pY1pvczJpTkZLWWVsXzc3WA?oc=5",
-   "date_pub": "2026-08-11",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 117 jours (limite : 30)"
+   "raison": "publié il y a 69 jours (limite : 30)"
   },
   {
    "titre": "Artificial Intelligence and data centers reshape career landscape, workforce demands - ABC11 News",
@@ -1012,7 +958,7 @@
    "date_pub": "2026-07-31",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 128 jours (limite : 30)"
+   "raison": "publié il y a 129 jours (limite : 30)"
   },
   {
    "titre": "Building a context-aware AI assistant on AgentCore and OpenClaw | Amazon Web Services - Amazon Web Services (AWS)",
@@ -1021,7 +967,7 @@
    "date_pub": "2026-10-06",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 61 jours (limite : 30)"
+   "raison": "publié il y a 62 jours (limite : 30)"
   },
   {
    "titre": "Skanska Erects Mass Timber Lab on Long Island - Engineering News-Record",
@@ -1030,7 +976,7 @@
    "date_pub": "2026-10-06",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 61 jours (limite : 30)"
+   "raison": "publié il y a 62 jours (limite : 30)"
   },
   {
    "titre": "Building agents that transact with Anchor Browser and AgentCore payments | Amazon Web Services - Amazon Web Services (AWS)",
@@ -1039,25 +985,7 @@
    "date_pub": "2026-10-13",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 54 jours (limite : 30)"
-  },
-  {
-   "titre": "New AI-assisted method cross-checks building design documents to help detect errors - Tech Xplore",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CNG5hQXJlM2QxLTVCd0QxM21qeG1GUUJDcHREb3U5TGVYakRCWXJ5akZyeHpvREF4N1Z4SndKTGZYZFZBeVV6dWJpWmF3TWdVLVEtVjFNLUwzT1hoWVpZZ2VtZ3FzSWVIcTd4eUdnSUdmeVNmMmc?oc=5",
-   "date_pub": "2026-11-03",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 33 jours (limite : 30)"
-  },
-  {
-   "titre": "Shackleton AI Unveils Agentic Operating System for Construction, Raises $5 Million Led by Battery Ventures - Yahoo Finance",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmkzYy1QYnZMSjd1SVFYMzZNaHBJa1JPa3Q4YmNzUEZMSjRteHNINzdxVGgwQW1JZTVaNGRRYmdMTVlPR0RZcVJWZ19hc3BPSzluWV9tVGdLMnV0S0h4RWNSTmxOZ0hiY2FVZkpCUVZXNUFYMnA0UnFlLWlmOHN5VGhFb1FpNkZLREhfb09kY1JxOHQ1M3Vra0pnTUpRN3hCeE9hN1VR?oc=5",
-   "date_pub": "2026-11-04",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 32 jours (limite : 30)"
+   "raison": "publié il y a 55 jours (limite : 30)"
   },
   {
    "titre": "Why the Job Site Is the Next Frontier for Artificial Intelligence - Geo Week News",
@@ -1066,16 +994,7 @@
    "date_pub": "2026-09-02",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 95 jours (limite : 30)"
-  },
-  {
-   "titre": "Contractors sound off on using AI to buy construction equipment - Equipment World",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenVSUWc1T3dXS2RycVlaVzRDNTlnR1RfUlBoRDhsMFB1X0JTTy1PblNKWVNZSmFGM2l0bUJxNlB6dmdfWTBFREx0dFJjdzlXSF9NNFVvamdUZV8tOFJaSWwydWVra1ZSRGtIUUlDekdHZkJaLVNualBBcTdQNnFHZE4wOFNBbU4xNGp0UHotcnVWeEVyRzJ6RHZ0aGgwSkVtQVpEeGFFVkpxMXhBdGxKRUc1bE9aUGtxRFcxS1hOanBNQQ?oc=5",
-   "date_pub": "2026-09-04",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 93 jours (limite : 30)"
+   "raison": "publié il y a 96 jours (limite : 30)"
   },
   {
    "titre": "How local contractors and construction companies are leaning into AI | Expert opinion - Inquirer.com",
@@ -1084,16 +1003,16 @@
    "date_pub": "2026-08-11",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 117 jours (limite : 30)"
+   "raison": "publié il y a 118 jours (limite : 30)"
   },
   {
-   "titre": "MSIZI MYEZA | Skills and ethics key as AI enters SA construction - Sowetan",
+   "titre": "Contractors sound off on using AI to buy construction equipment - Equipment World",
    "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQckV2SXcyYndmUHlrX1l1ZGdFbWNvREhUR0xiZk5mSlA1Z2VUaThtNTVDc2ktQjVNaXJWemV1cUtERXp4MlVOS2F2RGEtS0lpek15R2dGbFJyVmtOWi0tMHk4ME1DUzZSU3k4WVFRWGx4WUtyaU1seXlfWWRWQ2tkV09Vd3NsMmQxUUVFTUVIT25NQXFLRklxV3U4R0FpdnBhMTE3TS1LVHF6aHJoVDV0bVZWejlzdnIyR0Yw?oc=5",
-   "date_pub": "2026-12-05",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenVSUWc1T3dXS2RycVlaVzRDNTlnR1RfUlBoRDhsMFB1X0JTTy1PblNKWVNZSmFGM2l0bUJxNlB6dmdfWTBFREx0dFJjdzlXSF9NNFVvamdUZV8tOFJaSWwydWVra1ZSRGtIUUlDekdHZkJaLVNualBBcTdQNnFHZE4wOFNBbU4xNGp0UHotcnVWeEVyRzJ6RHZ0aGgwSkVtQVpEeGFFVkpxMXhBdGxKRUc1bE9aUGtxRFcxS1hOanBNQQ?oc=5",
+   "date_pub": "2026-09-04",
    "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
+   "etape": "ancien",
+   "raison": "publié il y a 94 jours (limite : 30)"
   },
   {
    "titre": "Commissioners earmark funds for AI program responsible for ensuring new construction complies with regulations - Houston Public Media",
@@ -1102,22 +1021,13 @@
    "date_pub": "2026-08-11",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 117 jours (limite : 30)"
+   "raison": "publié il y a 118 jours (limite : 30)"
   },
   {
    "titre": "Suffolk Invests $50M in Boston Construction Innovation Hub - Construction Owners",
    "source": "Google Actualités (EN)",
    "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQmhJbnZCd1hxazhQVTVtVHd3anFDbm1xeVZIOFBsSUwzbHVoVkNCMThKWU40NElOeXVoRElzdHlvZGZWcC1udjliUWhJWV9UTU9XaVQtY3dTcW42YWJhUkRDdDlORENKcVcxLVFJNkdGZWVKRXVCbFo1Q2NEc2NYOUxnRE9hbjEteElqTE1ReTZxVENCOTE0R0pjRDd3TGVjT290UzZzZF96RHdSQ3pBQ0lGc2pFU1FoQTJ6SXJFbF91WW1iZDI1bnNqV2JNWkY0RDdzd0w4bk5WVVNhSjdTNy1qd0xqdnNMb3RNX19n?oc=5",
    "date_pub": "2026-11-05",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 31 jours (limite : 30)"
-  },
-  {
-   "titre": "Nemetschek Expands AI Capabilities Across Design, Engineering and Construction - EME Outlook Magazine",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR2Z6VjBWM1lqZnFuZzg3Z3Nwd0U1OEdVbm1venlsWk1wcDBBaFJfT0gzZkdFdU9sQndYY1Q0NnlGMVd2ZExoSFlwQWt3YTBqU0h2Z0xCbHBfdnp5VElyS25SMkVYUk9KYnpLalFjNEM1Vzcza0VNR19CNnRuX3hrT3pIbzVaLVhXbUE1a1dpTnNJR2FJVTJvMmVoWHJTVU5BbVAzeXdpMUR5WTRYcFE3Zl9venNZYTdWdlZJXzI4VnBVMlk?oc=5",
-   "date_pub": "2026-11-04",
    "decision": "rejeté",
    "etape": "ancien",
    "raison": "publié il y a 32 jours (limite : 30)"
@@ -1129,7 +1039,16 @@
    "date_pub": "2026-08-24",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 104 jours (limite : 30)"
+   "raison": "publié il y a 105 jours (limite : 30)"
+  },
+  {
+   "titre": "Nemetschek Expands AI Capabilities Across Design, Engineering and Construction - EME Outlook Magazine",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR2Z6VjBWM1lqZnFuZzg3Z3Nwd0U1OEdVbm1venlsWk1wcDBBaFJfT0gzZkdFdU9sQndYY1Q0NnlGMVd2ZExoSFlwQWt3YTBqU0h2Z0xCbHBfdnp5VElyS25SMkVYUk9KYnpLalFjNEM1Vzcza0VNR19CNnRuX3hrT3pIbzVaLVhXbUE1a1dpTnNJR2FJVTJvMmVoWHJTVU5BbVAzeXdpMUR5WTRYcFE3Zl9venNZYTdWdlZJXzI4VnBVMlk?oc=5",
+   "date_pub": "2026-11-04",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 33 jours (limite : 30)"
   },
   {
    "titre": "Anti-Data-Center Fever Sweeps America, Stalling Construction - The Daily Upside",
@@ -1138,7 +1057,7 @@
    "date_pub": "2026-08-24",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 104 jours (limite : 30)"
+   "raison": "publié il y a 105 jours (limite : 30)"
   },
   {
    "titre": "Everyone can find a reason to dislike data center construction - TechCrunch",
@@ -1147,7 +1066,16 @@
    "date_pub": "2026-09-22",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 75 jours (limite : 30)"
+   "raison": "publié il y a 76 jours (limite : 30)"
+  },
+  {
+   "titre": "ZenaTech Details ZenaWorx Drone-Based Construction Intelligence Platform Targeting AI Data Center Development - Yahoo Finance",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRGE0MnBBUFM2RTIzSndwTkJPLUFBV040cGxKcFJ2ZUhCUW5jS2hWcGlMR2x5dkxCOXV3WHNUQnhDR2ZVTnkzR2s1ZFh4WDE3TUpnbnVBbEUzNC0xRkhTMkltS1IyM0NnaWVSZHZVZDdJUkNzNmtxQ1YtWDNvalJXY2xzb0VlSWdrUkd1XzhfM1M1VDlDbEFONVFOTFpKQ1ExQ2xn?oc=5",
+   "date_pub": "2026-10-20",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 48 jours (limite : 30)"
   },
   {
    "titre": "Construction’s Next Competitive Advantage: Intelligent Jobsites - Unite.AI",
@@ -1156,25 +1084,7 @@
    "date_pub": "2026-10-07",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 60 jours (limite : 30)"
-  },
-  {
-   "titre": "BlackRock Signs Deal With Labor Unions for AI Construction Jobs - Bloomberg.com",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnpNdm54cWprVFFScHZfNllEZ2VoME00RUk3TjZRZ1BpY0M2TEsyOUM1X1JNU19IbU1pV1lvUGlsWjJtYXZJYWNSNDBIbXlYT1RONkRUYURYdmJWYjk3YXlkTGdEUFdVdm96aUlJeGpOOGFacjhIcG56aDY4S2hFVkVSbVZrREtna0NHT1VoaWgyVVhOTFBEcElhY3lFRTFSeEhha05tZG01eHFna2FlVDNuVlU?oc=5",
-   "date_pub": "2026-08-10",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 118 jours (limite : 30)"
-  },
-  {
-   "titre": "Can virtual reality and AI help construction workers avoid accidents? - Texas A&M Stories",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb3N6MEdUd05ScERZNzBDalRHck5jWG9YdnlhbWRKMVRZSVRnbWFueEJ0T0NCSWZKanRoYTZodVJjbjA1NXJJMExNelNqY2tleTRPcHlfcDVCY1ZZMjJsVWRwRFdPREtJcUdBS3I5bWZlazZDYWdpV2loUlJQaVRRZV9TckpZMGdPSmh6c2Z1M0puUDlsY0lqUzBzZm9pNG9Qc1h6aVR6d0ZscWlXUWpV?oc=5",
-   "date_pub": "2026-06-23",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 166 jours (limite : 30)"
+   "raison": "publié il y a 61 jours (limite : 30)"
   },
   {
    "titre": "Guess What the Tech Industry's Solution to Construction Labor Shortages Delaying AI Data Centers Is - Gizmodo",
@@ -1183,7 +1093,7 @@
    "date_pub": "2026-09-08",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 89 jours (limite : 30)"
+   "raison": "publié il y a 90 jours (limite : 30)"
   },
   {
    "titre": "MIT, Suffolk Release Joint Study on How Artificial Intelligence is Transforming the Construction Industry - Business Wire",
@@ -1192,7 +1102,7 @@
    "date_pub": "2026-09-16",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 81 jours (limite : 30)"
+   "raison": "publié il y a 82 jours (limite : 30)"
   },
   {
    "titre": "AI is moving from multifamily back offices to construction sites - MarketScale",
@@ -1201,7 +1111,7 @@
    "date_pub": "2026-07-04",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 155 jours (limite : 30)"
+   "raison": "publié il y a 156 jours (limite : 30)"
   },
   {
    "titre": "Data centers in Saudi Arabia are raising their costs - Inspenet",
@@ -1210,7 +1120,7 @@
    "date_pub": "2026-10-29",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 38 jours (limite : 30)"
+   "raison": "publié il y a 39 jours (limite : 30)"
   },
   {
    "titre": "Data Centers Are Sucking Up So Many Construction Workers That There Isn't Anybody Left to Build Houses, Expert Says - Futurism",
@@ -1219,7 +1129,7 @@
    "date_pub": "2026-08-23",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 105 jours (limite : 30)"
+   "raison": "publié il y a 106 jours (limite : 30)"
   },
   {
    "titre": "An MIT-trained entrepreneur is using robotics and artificial intelligence to make the home-building process faster and less expensive. - Facebook",
@@ -1228,7 +1138,16 @@
    "date_pub": "2026-07-17",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 142 jours (limite : 30)"
+   "raison": "publié il y a 143 jours (limite : 30)"
+  },
+  {
+   "titre": "AI best fits contractors when it unifies the language within firms - Construction Dive",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjJQNF9uT2FUQjJwd0E0ZjJCdGg0MXRwbE1uOFlyRGhaaGxidFBVVkVtc3VYemYxeGU2dzZXQ2otaG1FZ1RuUjE0d3hGc1dhcUpiSmlRalVqMm5oWE9zSWh5dUlkY3ZFRGpPamtxUFIxek8xbU93ZDdLRkZVdWhjTklwYi1HRlo0TTltQ3pRc2JUVTI3OGl6V1hxVW91RG5GY0R1N0pn?oc=5",
+   "date_pub": "2026-07-20",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 140 jours (limite : 30)"
   },
   {
    "titre": "See the New Building Techniques Turbocharging the Data-Center Boom - WSJ",
@@ -1237,7 +1156,7 @@
    "date_pub": "2026-09-01",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 96 jours (limite : 30)"
+   "raison": "publié il y a 97 jours (limite : 30)"
   },
   {
    "titre": "Suffolk Deepens Its Commitment to Artificial Intelligence, Innovation and Emerging Technologies With 100MAG Facility - Business Wire",
@@ -1246,7 +1165,7 @@
    "date_pub": "2026-10-29",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 38 jours (limite : 30)"
+   "raison": "publié il y a 39 jours (limite : 30)"
   },
   {
    "titre": "$100B Paducah AI Campus Announced with 2GW of New Gas Generation - ConstructConnect News",
@@ -1255,7 +1174,7 @@
    "date_pub": "2026-08-06",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 122 jours (limite : 30)"
+   "raison": "publié il y a 123 jours (limite : 30)"
   },
   {
    "titre": "Building agentic workflows with SageMaker AI and Bedrock AgentCore | Artificial Intelligence - Amazon Web Services (AWS)",
@@ -1264,7 +1183,7 @@
    "date_pub": "2026-08-14",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 114 jours (limite : 30)"
+   "raison": "publié il y a 115 jours (limite : 30)"
   },
   {
    "titre": "6 contech startups net $234M in recent funding - Construction Dive",
@@ -1273,7 +1192,7 @@
    "date_pub": "2026-08-05",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 123 jours (limite : 30)"
+   "raison": "publié il y a 124 jours (limite : 30)"
   },
   {
    "titre": "This Graph of Data Center Spending Compared to All Other Construction Will Give You Chills - Futurism",
@@ -1282,7 +1201,7 @@
    "date_pub": "2026-10-11",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 56 jours (limite : 30)"
+   "raison": "publié il y a 57 jours (limite : 30)"
   },
   {
    "titre": "Building trade assistant: How Jefferies optimized front office trading operations with AI - Amazon Web Services (AWS)",
@@ -1291,7 +1210,7 @@
    "date_pub": "2026-07-23",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 136 jours (limite : 30)"
+   "raison": "publié il y a 137 jours (limite : 30)"
   },
   {
    "titre": "AI in construction: From productivity tool to project teammate - Planning, Building & Construction Today",
@@ -1300,7 +1219,7 @@
    "date_pub": "2026-09-09",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 88 jours (limite : 30)"
+   "raison": "publié il y a 89 jours (limite : 30)"
   },
   {
    "titre": "Independence neighbors sue to stop construction of $150 billion AI data center - Kansas City Star",
@@ -1309,7 +1228,7 @@
    "date_pub": "2026-08-15",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 113 jours (limite : 30)"
+   "raison": "publié il y a 114 jours (limite : 30)"
   },
   {
    "titre": "One of the world's hottest industries is sparking a blue-collar jobs boom - Fox News",
@@ -1318,7 +1237,7 @@
    "date_pub": "2026-08-28",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 100 jours (limite : 30)"
+   "raison": "publié il y a 101 jours (limite : 30)"
   },
   {
    "titre": "Suffolk CEO John Fish on AI and the Jobsite of the Future - Engineering News-Record",
@@ -1327,7 +1246,16 @@
    "date_pub": "2026-07-23",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 136 jours (limite : 30)"
+   "raison": "publié il y a 137 jours (limite : 30)"
+  },
+  {
+   "titre": "A.I. Companies Are Recruiting Electricians and Carpenters by the Thousands - The New York Times",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZXZPMnhmOHdlN2dRanE5VlJBWFpFVEU1Z0d3SnJoRnhZdHc3VEl6ZXVOZnA1dGVBUU5qRUNXQnhCTTNra0s2akZXc2o3Z0ZBa19weUhCRV9DV1R3Y3FmYTRuR2lxUnVrOXB6STRqdzVyZmxtaWxSMHlJVUozLUQyT2wxbUZpMk1ZX0RwZk9jV2stek56?oc=5",
+   "date_pub": "2026-07-29",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 131 jours (limite : 30)"
   },
   {
    "titre": "How AI is reshaping the future of the AEC industry - McKinsey & Company",
@@ -1336,7 +1264,7 @@
    "date_pub": "2026-07-15",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 144 jours (limite : 30)"
+   "raison": "publié il y a 145 jours (limite : 30)"
   },
   {
    "titre": "Savannah River Site AI data center moves closer to construction - The Augusta Chronicle",
@@ -1345,7 +1273,7 @@
    "date_pub": "2026-07-27",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 132 jours (limite : 30)"
+   "raison": "publié il y a 133 jours (limite : 30)"
   },
   {
    "titre": "Texas Data Centers Suffer Brutal Collision With Reality - Futurism",
@@ -1354,7 +1282,43 @@
    "date_pub": "2026-08-05",
    "decision": "rejeté",
    "etape": "ancien",
+   "raison": "publié il y a 124 jours (limite : 30)"
+  },
+  {
+   "titre": "Kazakhstan Begins Construction of Robotics Complex as It Expands Humanoid AI Ambitions - The Astana Times",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXd0VF8yMzVIVFEyXzJMdmVqS2R0U2QtVlBxN0ZNNHBxdU5FYjdzODFBZUVRejhXZnR3TUxXNXNtR0d4dWFoU3h5N0JUTDhNQklNWGk4b1Fpc3hUdUt6RXRjb0d4Q3d1ZFB5YWk5QmFqbjhDcm9wWXJ5dHFTYTE2WGk1WkdJREV4ckNRdmpoUldJSEYxRHpZYXNvZHBmOWJRamg1bnFPemtnZGFmUTNXSGtpeTU3TlkzbzZ3?oc=5",
+   "date_pub": "2026-08-20",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 109 jours (limite : 30)"
+  },
+  {
+   "titre": "A labor shortage is choking off AI data center construction - NBC News",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHBlQ3dSTVlWajVLaVAxVkJHR2xaMm1JZlR4LWJ3LUl5Y2xMR1JXd2k2aG92QkxzZ1BMQjZBeVlicXVZa1ZOTHg4Z25UZ2M2ZTFGRlFjQUpDakJsQVlKdjFSZlpUdE5HRzNlVEtVenVtMWY5bXg0elVkMjllTEVwWmlMZlVsVnhJYjZjYzRISDJNUGJVUGFmY0QzeHlXYVVzQV9Jd2c5TU5YZXM?oc=5",
+   "date_pub": "2026-08-06",
+   "decision": "rejeté",
+   "etape": "ancien",
    "raison": "publié il y a 123 jours (limite : 30)"
+  },
+  {
+   "titre": "How AI can help your construction business - BDC.ca",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWjV2Q3NDWlJyTEZCaTdqNkZoQW1kc2RjdzFZTDJfUk9WU2dzYlpYaFlSSTNrWERVM0JzeGVfQWdxbzhOSjR3SGRDbXIzaGJzT19PMDJyaVBpQS1mU2lMMG5CYkJDOVQ0T3laQlVnc29CWmpPeUUxLUxYc0FMUjEyVktzX25YQkg4RjM5a0NuRmZCcm8xSThURmlvQ01DMDdONlNUX0dtekNIcGlkVWZKSEp3Tl8?oc=5",
+   "date_pub": "2026-07-08",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 152 jours (limite : 30)"
+  },
+  {
+   "titre": "How a Canadian AI company is speeding up estimates for construction companies - BDC.ca",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRkx6d2ROU09hVWo1QmVVcVZmQ19GQVM5RGE4M2lKMkhqdVBhYmMyTEFudGxpdFlyWktrYzdXS2hzakpCN0JiZ192ck1qbFAxa3RReEhMcldVelluTjNSNkFwYUdDOUtONUFhWEoxUnVFMHJMdDJyNXZNMzM2RWxXb1NnWjFtNm1RcS1PaWZYWkhnM1lEemN2M19pekxNY2Q1am1hX0dNNlZfaWs2R3ZVVWZLQmdwZjJLVFFPc04xd3g?oc=5",
+   "date_pub": "2026-07-23",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 137 jours (limite : 30)"
   },
   {
    "titre": "Trimble launches new Trimble Connect Platform AI capabilities aimed at de-risking construction - Planning, Building & Construction Today",
@@ -1366,49 +1330,13 @@
    "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
   },
   {
-   "titre": "A.I. Companies Are Recruiting Electricians and Carpenters by the Thousands - The New York Times",
+   "titre": "Construction giant sends AI-trained humans to $1.1B SWFL airport project - Business Observer",
    "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZXZPMnhmOHdlN2dRanE5VlJBWFpFVEU1Z0d3SnJoRnhZdHc3VEl6ZXVOZnA1dGVBUU5qRUNXQnhCTTNra0s2akZXc2o3Z0ZBa19weUhCRV9DV1R3Y3FmYTRuR2lxUnVrOXB6STRqdzVyZmxtaWxSMHlJVUozLUQyT2wxbUZpMk1ZX0RwZk9jV2stek56?oc=5",
-   "date_pub": "2026-07-29",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbUw2SjBDeE5NUjZBa0RFdXpvbFNScDRzNHBGSTdiWkt2UElvc2dsQ1o3VkNnQ1RIMlJoZWp6NDVYLUlHQVotLVdCS0VqMHVPWHFIeFI2MnRJdUFyUlhaYTFaTzlzVzBQdkZUaDBaSGxBY3BHYmEtejExQUdBbDVFcEQzaG04NlNsUWlZb3E3V2RsSGtpbkN3?oc=5",
+   "date_pub": "2026-07-15",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 130 jours (limite : 30)"
-  },
-  {
-   "titre": "Kazakhstan Begins Construction of Robotics Complex as It Expands Humanoid AI Ambitions - The Astana Times",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXd0VF8yMzVIVFEyXzJMdmVqS2R0U2QtVlBxN0ZNNHBxdU5FYjdzODFBZUVRejhXZnR3TUxXNXNtR0d4dWFoU3h5N0JUTDhNQklNWGk4b1Fpc3hUdUt6RXRjb0d4Q3d1ZFB5YWk5QmFqbjhDcm9wWXJ5dHFTYTE2WGk1WkdJREV4ckNRdmpoUldJSEYxRHpZYXNvZHBmOWJRamg1bnFPemtnZGFmUTNXSGtpeTU3TlkzbzZ3?oc=5",
-   "date_pub": "2026-08-20",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 108 jours (limite : 30)"
-  },
-  {
-   "titre": "A labor shortage is choking off AI data center construction - NBC News",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHBlQ3dSTVlWajVLaVAxVkJHR2xaMm1JZlR4LWJ3LUl5Y2xMR1JXd2k2aG92QkxzZ1BMQjZBeVlicXVZa1ZOTHg4Z25UZ2M2ZTFGRlFjQUpDakJsQVlKdjFSZlpUdE5HRzNlVEtVenVtMWY5bXg0elVkMjllTEVwWmlMZlVsVnhJYjZjYzRISDJNUGJVUGFmY0QzeHlXYVVzQV9Jd2c5TU5YZXM?oc=5",
-   "date_pub": "2026-08-06",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 122 jours (limite : 30)"
-  },
-  {
-   "titre": "How AI can help your construction business - BDC.ca",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWjV2Q3NDWlJyTEZCaTdqNkZoQW1kc2RjdzFZTDJfUk9WU2dzYlpYaFlSSTNrWERVM0JzeGVfQWdxbzhOSjR3SGRDbXIzaGJzT19PMDJyaVBpQS1mU2lMMG5CYkJDOVQ0T3laQlVnc29CWmpPeUUxLUxYc0FMUjEyVktzX25YQkg4RjM5a0NuRmZCcm8xSThURmlvQ01DMDdONlNUX0dtekNIcGlkVWZKSEp3Tl8?oc=5",
-   "date_pub": "2026-07-08",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 151 jours (limite : 30)"
-  },
-  {
-   "titre": "How a Canadian AI company is speeding up estimates for construction companies - BDC.ca",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRkx6d2ROU09hVWo1QmVVcVZmQ19GQVM5RGE4M2lKMkhqdVBhYmMyTEFudGxpdFlyWktrYzdXS2hzakpCN0JiZ192ck1qbFAxa3RReEhMcldVelluTjNSNkFwYUdDOUtONUFhWEoxUnVFMHJMdDJyNXZNMzM2RWxXb1NnWjFtNm1RcS1PaWZYWkhnM1lEemN2M19pekxNY2Q1am1hX0dNNlZfaWs2R3ZVVWZLQmdwZjJLVFFPc04xd3g?oc=5",
-   "date_pub": "2026-07-23",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 136 jours (limite : 30)"
+   "raison": "publié il y a 145 jours (limite : 30)"
   },
   {
    "titre": "Daewoo E&C expands AI use across construction sites - The Korea Times",
@@ -1417,16 +1345,7 @@
    "date_pub": "2026-10-22",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 45 jours (limite : 30)"
-  },
-  {
-   "titre": "Top 10: AI Tools in Construction - Construction Digital",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vZzdubTE3MEx0VTlYeXJ6d29oTThleWdGREVCTWZQVlVwM3llS2tLTFhoQ1huX2lGUlpzUlA4b3ZITUpkSmNUTnUtN19KUjF1REI4aUkxbkNVaEtKTkc3Q3J6YnBWZlNrWDhWb0FJZkUyT3I5?oc=5",
-   "date_pub": "2026-06-17",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 172 jours (limite : 30)"
+   "raison": "publié il y a 46 jours (limite : 30)"
   },
   {
    "titre": "AI Data-Center Construction Is Booming—but Not Much Else Is - WSJ",
@@ -1435,16 +1354,16 @@
    "date_pub": "2026-07-14",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 145 jours (limite : 30)"
+   "raison": "publié il y a 146 jours (limite : 30)"
   },
   {
-   "titre": "Cracks are emerging in investment in artificial intelligence (AI) infrastructure, which has underpin.. - 매일경제",
+   "titre": "Top 10: AI Tools in Construction - Construction Digital",
    "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ncXZIaFpicHh1MnBWWVVoY2kyUTJUa2JwSTRSM1c4dHRncWdBajVlekd2MzBfYmRiUlcwSjJNSkZsdTVBTk5MSVE3aHVPTk0?oc=5",
-   "date_pub": "2026-10-19",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vZzdubTE3MEx0VTlYeXJ6d29oTThleWdGREVCTWZQVlVwM3llS2tLTFhoQ1huX2lGUlpzUlA4b3ZITUpkSmNUTnUtN19KUjF1REI4aUkxbkNVaEtKTkc3Q3J6YnBWZlNrWDhWb0FJZkUyT3I5?oc=5",
+   "date_pub": "2026-06-17",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 48 jours (limite : 30)"
+   "raison": "publié il y a 173 jours (limite : 30)"
   },
   {
    "titre": "Top 150 consultants spend more on artificial intelligence as perceived importance grows - Building",
@@ -1453,7 +1372,7 @@
    "date_pub": "2026-09-15",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 82 jours (limite : 30)"
+   "raison": "publié il y a 83 jours (limite : 30)"
   },
   {
    "titre": "Why clarity may be AI’s most valuable contribution to the built world - Innovators Magazine",
@@ -1462,7 +1381,7 @@
    "date_pub": "2026-07-02",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 157 jours (limite : 30)"
+   "raison": "publié il y a 158 jours (limite : 30)"
   },
   {
    "titre": "Nova Scotia to host massive data centre to power Anthropic's AI assistant Claude - CBC",
@@ -1471,7 +1390,7 @@
    "date_pub": "2026-10-16",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 51 jours (limite : 30)"
+   "raison": "publié il y a 52 jours (limite : 30)"
   },
   {
    "titre": "Artificial intelligence and construction: Practical steps, legal risks and opportunities - Engineers Ireland",
@@ -1480,7 +1399,16 @@
    "date_pub": "2026-07-09",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 150 jours (limite : 30)"
+   "raison": "publié il y a 151 jours (limite : 30)"
+  },
+  {
+   "titre": "Top 3 Construction Stocks For The AI Data Center Buildout - Comfort Systems USA (NYSE:FIX), Sterling Infr - Benzinga",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLW94R1VKMmFrd0M1YkpBLWU3UGlEVzR3RzBqWEpwOHliOVYwbkhZRkNRZGpZM2VDSVRuejlCc3BsU001NUxSZFVxMkVhMmdiRHZIRFVmSUI1M0FUdUlFejZqOGNUeGZuZ2xDSVBGUVVmS1dVOHJpTVJNZUlUcFBSa1BheG5DSDFMNmVubFBKZjBkbC04QmtKclNsdGV2dm9YT0x0cHVzNzQ?oc=5",
+   "date_pub": "2026-07-16",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 144 jours (limite : 30)"
   },
   {
    "titre": "AI Data Center Boom Strains Global Construction Capacity - Data Center Knowledge",
@@ -1489,25 +1417,7 @@
    "date_pub": "2026-07-22",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 137 jours (limite : 30)"
-  },
-  {
-   "titre": "AI Infrastructure Spending Hits $1 Trillion, Straining Power, Capital, Construction - ET Datacenters",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUU52eXJmN1F5dDlicXhqRFY2RTlsaC1tZlJqR0RRMkp4OC1vWHhEVWdMVi1RQkRpZ1pTZXdmeTdWOUM0QnB4b1lNRTd6eWxkNzJTNlZzRmhGTXRDQ1pzUjBuWVUwYzBsbXNFekQwXy04WU1EQ1pPcHlTUFFBMWZESC0tTTRFVldZU2pvWDFSTzlqY1kyQmRHYlNXY3Jvd1RmRzhLeW9tcUt3eTc2MnpwLTVvbXNXc1hQejdSYW4xT3BiRHl0RlRvdktDTGlnaFd4MmVoQnZsbzF4WDN6di1vNDR3S3p4TWlLZlo4MEl2Wk1RSHBzekx4bkE3WTdSUdIBgwJBVV95cUxNcmJ5S0hjcEZmTXdBVEp4TzRBZURZSmktd0drd2JyN3JPYnlDakVtQmFlX19FaGllcGx6cTBFN2hZbUZVRnJPdTdocTlfV1NTcThWaTAxV3ZHSVJUb21tWTBTMkJGRFVyRzdvSk1XQ01vbElTZFJ4RmEtcDRObmtadS01M3VpUDBNSnFmc1VaM05BME53cE0wZm0xVmVweFgydFRwc2FaeHVxSEo5WlFrMUFXV1RhOXNPTTZZVmFhSlU1M1BpcERRN05FcHNBcm9famFMR2kwMzFMU2d5Y1hBaFdMRVAxRXI3Z2tjQkZsOUtaLVZyQTlqWjVlNGV4djlHMnlj?oc=5",
-   "date_pub": "2026-08-01",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 127 jours (limite : 30)"
-  },
-  {
-   "titre": "Suffolk to embed AI engineers within construction projects - Construction Dive",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTGlJT2xCSGMzMkNjbHhKRDVVZ2JmZkVRLXUycGdYTzVfQm16TEJFN182LVdxU0R3allZTy1xY2tkRW5YUjRMT3RTUWFqeTJMRXFRT2IxdzAwdmtsVFhPal9WNk9yWjFLSVlsWl9kaDl4dHJqNEZSQW50RXdFa3o5Zk9KSjNSVFZMeUJzM3JyZGd6dw?oc=5",
-   "date_pub": "2026-06-17",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 172 jours (limite : 30)"
+   "raison": "publié il y a 138 jours (limite : 30)"
   },
   {
    "titre": "Applications of machine learning and artificial intelligence in construction project cost prediction: a scientometric analysis and qualitative review - Frontiers",
@@ -1516,7 +1426,7 @@
    "date_pub": "2026-05-22",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 197 jours (limite : 30)"
+   "raison": "publié il y a 199 jours (limite : 30)"
   },
   {
    "titre": "Bell Canada, province tout speed of AI data centre's construction near Regina - CBC",
@@ -1525,7 +1435,16 @@
    "date_pub": "2026-10-01",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 66 jours (limite : 30)"
+   "raison": "publié il y a 67 jours (limite : 30)"
+  },
+  {
+   "titre": "Suffolk to embed AI engineers within construction projects - Construction Dive",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTGlJT2xCSGMzMkNjbHhKRDVVZ2JmZkVRLXUycGdYTzVfQm16TEJFN182LVdxU0R3allZTy1xY2tkRW5YUjRMT3RTUWFqeTJMRXFRT2IxdzAwdmtsVFhPal9WNk9yWjFLSVlsWl9kaDl4dHJqNEZSQW50RXdFa3o5Zk9KSjNSVFZMeUJzM3JyZGd6dw?oc=5",
+   "date_pub": "2026-06-17",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 173 jours (limite : 30)"
   },
   {
    "titre": "Build Paperless opens construction platform to AI agents - IT Brief Australia",
@@ -1534,16 +1453,97 @@
    "date_pub": "2026-10-09",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 58 jours (limite : 30)"
+   "raison": "publié il y a 59 jours (limite : 30)"
   },
   {
-   "titre": "ZenaTech Details ZenaWorx Drone-Based Construction Intelligence Platform Targeting AI Data Center Development - GlobeNewswire",
+   "titre": "Hyundai E&C races to build Korea's 1st AI-dedicated data center in record time - The Korea Times",
    "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPOG9GN0FSSl9xcm9rLU5qbXo5RUU5VFBxVHZjMlZBSWltbXRfLTRUdERCVXFWVU1Cc3RFeHN3bHNYS0I0X2daVlFfal9QaTQyTXFXTDFQZnZVeWgtMU1UcTRTaC1UZHd4c0duNmowRDlSdEVvREJ1MnZTMDNDUXhiSXBfUWptVkIxM2ozTWwwczR4Z1NmanFXUm14ZFV2a0dYdVhpRjU2djdURVhxbzJUQnV3Y09iLUt4Rkx0U0M5M0pPQUwyZWxpMW9QMWUtRWNmc1FPaV92VW4xUC1VQ2JHOXIwbWV6NncteDhYRTZhQktuYVJqa1JQTjAyWGlkZHJnUTV4SzFISXFYUmROZkE?oc=5",
-   "date_pub": "2026-10-20",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeTBfQ0lQSUhoQkdmbUN3RUVfdnZtbzUzODBEWVVscEVTeWR4SjExWlpqdlhkeV9mZXJ6U0ZEVnNHa3ZGVU1xWllmMUIyUVJIQzR1V25LNUhxeTY4MUI2cS04bGM5eXppM0VKZzZrMTZJbGJsX3I3dWZ2WElzS3F5TUdEbEpSelZFMEszRUNhOWFfZWItMjE1TldPaXZ5U2xXcjVvZkgwQU45cmNjcEtLUWVQRHNjbHJPSFh6NmM4X2d3Y19HaWZzZ1d0ZTFfUdIB0wFBVV95cUxPSk1UcWV1bWdQdG1FZ2FubENIN241dllzbm43cXNBeE4xdVg2QTQyQzBUZ1o5LVBVUFhqSUYyWnhyU1c4NHl2NnNVSFQ2UzdrTEtTbFkzVkxGb3ZmdHRzbUIwY2dfYy1CNDFJeHNMUktydXJOTkRJelRmYkthSzBqNUZrQmE2c21KU3VCc0htajBfN3NvYjc3ZXAyeUtaR1NMeWZmU05XNG9WN2FQVy14NVVvUWZ1TVdmR1pQSmV3UGllZFZXZ1BLOTRVbkZ6OGV1ZmM0?oc=5",
+   "date_pub": "2026-09-21",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 47 jours (limite : 30)"
+   "raison": "publié il y a 77 jours (limite : 30)"
+  },
+  {
+   "titre": "Cambridge turns to AI-tech to boost new home construction - CityNews Kitchener",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON1QzLXVVd25TX0JnN3ItUzZaUXB0Q2UtclBLX2ZPWDFFZHVucXJwVzI5R19KaXdNT2FkV2R0MUp1QkNyWDFwbXNGVWtyaFhpWVNpaU1YWTlSMVR6WDNEb3NKaEh2V0NFTUY3M0QxUEpleURpVE1VbV9hZnhybEI2c0RsbGNMcngtRUotYmtFZWJGOVRYc1k1M2JFZEdQM1lS?oc=5",
+   "date_pub": "2026-09-02",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 96 jours (limite : 30)"
+  },
+  {
+   "titre": "OGCA Launches Artificial Intelligence in Construction, Executive Brief, and AI Governance Policy Builder - Ontario General Contractors Association",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV19PWlp5QTNXVlRySzdPRzBmdnVHdnlqWWNQOHNleTBpeGQyTGFCYUo0dU5Rc1hjZXptRjNmczhOVG96Q3pFNnhWSjhWbVZ6aDMxc2dHSGFpMnM3Qm8wQnFJY01NSFh5WFJKZUMwRFhfNVJBVUNiSndUa3JXc0F4QjR1V0pTMmhhSjdKRHlKam5nLWt0VnJnMDl5alhRTW5uM2d5Q1NVRkRDc1REeVBYODUzeGRwaVZtZllaLWs3ZmMxOTByTEE?oc=5",
+   "date_pub": "2026-10-29",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 39 jours (limite : 30)"
+  },
+  {
+   "titre": "Mascot residents organise against hyperscale AI data centre construction - Green Left",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObGpIOGRTWTJQOGJCUkxMUk9kS3pFMVN2c0ZoYS1makpKcFN4d090VGRfTHBFQXRHdkRCeEdMdkN2OTk3dDJFY243NHVXOE43NWllYlFqWXlvNk9FUnViQkFfS21NQkNZU3NNWlg2aE1GM2lwSkRDbkhUUTlQN2EyU3ZlOXR0ODBxX2hMWU1Jckh4UXNZOXlvWnNxMHl4d3pmMzR6aVMxb01QemZ5Zl9RdmVFNC1RVTQ?oc=5",
+   "date_pub": "2026-11-09",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
+  },
+  {
+   "titre": "Ethical governance of artificial intelligence use in the UK’s architecture, engineering and construction (AEC) sector - Planning, Building & Construction Today",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMmhNb09uaUluLXdQakQtS2FINWJ5OUh4Ynlkb19ySVo2S3hhRlQyN3FSU08wYjZJcXEzTWtjTENFeWkwQnhtVjBXZ2N5RmJJekFLVnh6TFNSNm8tbk0xQmdza0hyYS1lRkxHRGw2NVJsVThDdkxZMlJCNFNwX3hhb2tTTnNsR3ktYjl4OVJEaE9RbUF6Rk5ITUpVYjktc3dnVEVQVy01LURjelZ2T0RmelVTbjlvdzRuVDVkdEtvT2YteWRNNHUyYg?oc=5",
+   "date_pub": "2026-06-23",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 167 jours (limite : 30)"
+  },
+  {
+   "titre": "Construction of Bell Canada’s AI data centre in Saskatchewan scaling up - 650 CKOM",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMC1xaDRScWJ1NEk2YXdOdm16emxMRW9IWlJ6dnY1dU1jbDdUV3lFaWYzTTQxVE1kMUM4cGktNHpjR3EyOVpQdDhCYmxnbHdYRVdoRTZxTWlhVlNNMnZjQWdwemwyOS14UU1lS0pLN2dJT1U1S0cwVU5vOVowYXJBWTVHX044Y2o5RDJ2V01jMFR6TzZVQkEwVTEtZG12ak9VNkFJV3l3?oc=5",
+   "date_pub": "2026-10-01",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 67 jours (limite : 30)"
+  },
+  {
+   "titre": "Labor Unions Divided Over Data Center Construction, AI Use - Bloomberg Law News",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRmJlcXdyMFp3LUR4MkZFenJNSUxZYko2V2pwY24tZENCcjdWcWptdWhNOE5CRDJibG1CX20zTDZXZndoZ1NoaWFsVnYtcGpaU1dtdGF6RVRlMXdWWGk0XzJQSDZ5bjBISFhOV1UwUm1RcjJXemh6cmFkOXNRbW9FcGUybjhKbDdVSmNIbkFqVl9mUHNsTjd4ZVQyeGt0REZSQ2VLU0FCM0tjZw?oc=5",
+   "date_pub": "2026-06-17",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 173 jours (limite : 30)"
+  },
+  {
+   "titre": "Data centres must factor noise pollution backlash into construction plans - Consultancy.uk",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1AydTR2eEJmaUs2MEZfanNXY3JOWW13dVZRUkpLQXdZR1dnQWJfbDZIRDFlTVEyTnFRLUpIVHFjSk9XMDVTRzlMdldVb2hpR05TcmJncDY1WFlkWWF2XzdsVTFTdi1EYW9PajNUOEFhcVljNk9Ec1QyYkZmT1BmbUZ4UjJxZkNOU0JYOTMzbkdZVUxQZ1JtNFBPMjlLamZBMzR2SHNnSkJyM0tFenhfWNIBtgFBVV95cUxPaEhfMnlLVzFjUzhpTHZiSjJ5V3MyZUlkZmM5WXUtYlItdFBVY3dmbkU2cThsZ3Ffenlld2JJOVluejVLWmVpSlk0YWI5YkFpdWp4MS1SaV83T3FEb0JaRDhsYVNEMWxQWWU5SEdDRlNHTDB1UUFIV2Y1VVNWUXdWWkVsVmROVEJQQ3h6elFDNmZOUTZuMGZHTnZfZWlka09jLThlOWQ2Q0xQYURjZG5EOGc2eGRZQQ?oc=5",
+   "date_pub": "2026-08-04",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 125 jours (limite : 30)"
+  },
+  {
+   "titre": "Artificial intelligence and construction: Practical steps, legal risks and opportunities - Engineers Ireland",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTmVkVnhRNmhjYkNnQlFsRW5fLVN1NWtsbHRETTB3c01IZWlpRXJWS2hLQ0Zsb2N2b0FCQm1VRFhBQi1HRjNleHhNeU5oQ3Rub3RoTVk1ME1LZ3pFdTJtZkhWUEcxWXhHT1NpSXZ1Yk8yNXlJT01RVEEwUVZ1QkY0cWxkSzhZdDg4STlrSWptUVpLX3dhdnZOb2U5R1Z5ZDdSek4yM1hqQ2p3amtRMm5HR3RPUm4xRmtwSFlzQmVBbEVYQ1hLbFdRdHBrT1hHMUE3QVUxQ2g4cjU?oc=5",
+   "date_pub": "2026-07-09",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 151 jours (limite : 30)"
+  },
+  {
+   "titre": "Qatar Society of Engineers to organise conference on AI in construction - The Peninsula Qatar",
+   "source": "Google Actualités (EN)",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaE5Iak5YSnRCUjMxYnV5NTBncFFPMVJEb0JlVVMzRTRZR1NjU013Umtkc1ktLUtVQjNueElSQ0syTFJ6WWNDZ3lpczVyaHRHTGhOMHhIOGVqdUFHNTBETTR0X2M5cDZ1WldWV1dpMkdLN0RWeUM3cFZ2cUYtZzQxbFExSGtTRjJyYkFzdTJwRE5SbUV1cmYweHNJT05qOXlQeW1GTTNUbnRRRTlCTTdCSDlXOEx1T2EwRlYxSg?oc=5",
+   "date_pub": "2026-09-09",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 89 jours (limite : 30)"
   },
   {
    "titre": "Intelligence artificielle dans la construction : les coûts augmentent déjà - Le Moniteur",
@@ -1564,13 +1564,13 @@
    "raison": "aucun terme IA ni architecture/BTP"
   },
   {
-   "titre": "Vidéo. Google suspend la construction d'un centre de données IA en Belgique faute de permis - Euronews.com",
+   "titre": "Saint-Gobain fait alliance avec Microsoft autour de l’intelligence artificielle et de la construction de data centers - L'Usine Digitale",
    "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRDdaSFRyc05aaGlkRUhHaXVSd3QzSkRXSmp4Ukg4VjVUc2JaRTNBUy0wVkUzaVVYUGtJZW1VRERzOFhVS3NEZUMyaEthakp0RGVxY19ITEpxRy1LQTFXU1dCSW5YVktLcU1wQXVLcGlvSnBXTEFVV19OdFdxNnp3bkVRNTFhUURYSng3ODhVa1IydDdwYk9xWjV6cTdyaFFlck14ZXFMRHpFLVZLUjFGMmN3ckRJUGliWDdRY1pMQW9WUQ?oc=5",
-   "date_pub": "2026-12-01",
+   "lien": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPcTVoZThBczFLTFhKcjh3N0NoTVc1U2N1a3Y2T0ppOEF3ck1JQS01V0hVZXFmV1NnXzBxSVJuSEZKWnpyZmg0d3BXQVRoODJseHVpbzd5NTcwVTh2cjBmcW5FLVd2RFRMT29JcVAtN1NWekNwOE1yekNvcGcyR2p6T2twVVAyTVJEckZGN2w4dzlCVjY5OGZVMThIaTJCT2FHODR6d0Z1SUhqMWoxek1HYTFwZ2tCUlUzVWpGYjQ0TlAwMndaZm04VlFlS244QTBUSXRCRWtnOWNVWlgyQmc4T3FhaE4zLW00QlhCeTAtQmZOeHBGMllTYktEcHNwRm9jdzlYMXhYS1paRE93MmJzeTY3TTFHcDAxRXJfTUNxX1BWRHRtT2hOS3lJUWdjM2xhamdoaVdTUDNxcUZRSUlj?oc=5",
+   "date_pub": "2026-08-03",
    "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
+   "etape": "ancien",
+   "raison": "publié il y a 126 jours (limite : 30)"
   },
   {
    "titre": "Google contraint d’interrompre la construction d’un data center en Belgique après avoir poursuivi les travaux sans autorisation - TechRadar",
@@ -1582,37 +1582,10 @@
    "raison": "aucun terme IA ni architecture/BTP"
   },
   {
-   "titre": "Google suspend la construction d'un centre de données IA en Belgique faute de permis - Yahoo Actualités",
+   "titre": "Vidéo. Google suspend la construction d'un centre de données IA en Belgique faute de permis - Euronews.com",
    "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQk44R2FUUnhjcndtaG1RNDlLd09nOHh5V3UyRmlhUmhGU3FrZEhRT2c5aWd0eFA0WjRmd0p5Y2VzSnhySzNncUVqOS1uNUdFQWp6SmZtZ2E1OXIwOVN2NjhaOTR1XzUwWGwwRzAtWVg0YUZFRXY1b3FjOVhPNkR5M2puTUVWUQ?oc=5",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRDdaSFRyc05aaGlkRUhHaXVSd3QzSkRXSmp4Ukg4VjVUc2JaRTNBUy0wVkUzaVVYUGtJZW1VRERzOFhVS3NEZUMyaEthakp0RGVxY19ITEpxRy1LQTFXU1dCSW5YVktLcU1wQXVLcGlvSnBXTEFVV19OdFdxNnp3bkVRNTFhUURYSng3ODhVa1IydDdwYk9xWjV6cTdyaFFlck14ZXFMRHpFLVZLUjFGMmN3ckRJUGliWDdRY1pMQW9WUQ?oc=5",
    "date_pub": "2026-12-01",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
-  },
-  {
-   "titre": "Saint-Gobain fait alliance avec Microsoft autour de l’intelligence artificielle et de la construction de data centers - L'Usine Digitale",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPcTVoZThBczFLTFhKcjh3N0NoTVc1U2N1a3Y2T0ppOEF3ck1JQS01V0hVZXFmV1NnXzBxSVJuSEZKWnpyZmg0d3BXQVRoODJseHVpbzd5NTcwVTh2cjBmcW5FLVd2RFRMT29JcVAtN1NWekNwOE1yekNvcGcyR2p6T2twVVAyTVJEckZGN2w4dzlCVjY5OGZVMThIaTJCT2FHODR6d0Z1SUhqMWoxek1HYTFwZ2tCUlUzVWpGYjQ0TlAwMndaZm04VlFlS244QTBUSXRCRWtnOWNVWlgyQmc4T3FhaE4zLW00QlhCeTAtQmZOeHBGMllTYktEcHNwRm9jdzlYMXhYS1paRE93MmJzeTY3TTFHcDAxRXJfTUNxX1BWRHRtT2hOS3lJUWdjM2xhamdoaVdTUDNxcUZRSUlj?oc=5",
-   "date_pub": "2026-08-03",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 125 jours (limite : 30)"
-  },
-  {
-   "titre": "Emmanuel Macron va annoncer la construction de huit nouveaux \"gros\" réacteurs nucléaires pour armer la France dans la course à l'IA - BFM",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOZlJnZm1Md2hXcFAwX3pxelB3R0x3LTBxbTNMalpxdTZDdjlhVjdyUk9kSGRkYWVLSmNxS0dYQVRmb0d2c2NfOVJ2eG1hQVlmUmFIYUc1VXpGMXFaV2pyVHI0LWtKbG5nNG02WmxTZHljZ1JTMXhBLUJrMEZfaFA2V3hGd0cxX09YN01sVHBpN2VQY1VZeDFscVNFZkZNOEVwOU9UUzFaQzU4anhRRUpFQjFReW1VSmRLSVpwYlNCTUpkWURESlN4WkdkYkRMOHdhdC1MSkdSU1haV1JMNUdUV21WZ3VRQjF1TG5pNklHblZ3SXJnemtOT1l1dWZlWGVJT2Z4ZkdEaXEwMXMzbHlxTl9SQzBDZDBWZFl2TnRhRUo2Mk1ISXBCSQ?oc=5",
-   "date_pub": "2026-12-02",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
-  },
-  {
-   "titre": "Emmanuel Macron va annoncer la construction de 8 nouveaux réacteurs nucléaires en France, ils alimenteront les data centers IA - Presse-citron",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcTBKTVJnbmMyY2dEUkVDZTdTdV9CWFRfYVhkbEg5RXFRWDlaaVdHbE44VjZNZ0VWbExLRHVSSlFfbm1aMTR4TzZ2aDFqV0FFYjJyMXdJUDNCb2ZKMVpXeVZ5Qlh4a3Y2Y3RjcURFUm9SRWMxc1NTZkU3LURMRFd1MTdLWlpQRVJJVDZkWWFnZHJCeWJBVXNkS1drcVdLVmF1enFBS2NpVEVKaENkbHNrWnFiTHpMSTVvM0J4aDAtbTFDbEFodmhNdEJTVmQyTGtDM1FHdlIxSXhacnRONmllRENhN2RKdWdqY2hDSA?oc=5",
-   "date_pub": "2026-12-02",
    "decision": "rejeté",
    "etape": "hors_sujet",
    "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
@@ -1627,6 +1600,69 @@
    "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
   },
   {
+   "titre": "Google suspend la construction d'un centre de données IA en Belgique faute de permis - Yahoo Actualités",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQk44R2FUUnhjcndtaG1RNDlLd09nOHh5V3UyRmlhUmhGU3FrZEhRT2c5aWd0eFA0WjRmd0p5Y2VzSnhySzNncUVqOS1uNUdFQWp6SmZtZ2E1OXIwOVN2NjhaOTR1XzUwWGwwRzAtWVg0YUZFRXY1b3FjOVhPNkR5M2puTUVWUQ?oc=5",
+   "date_pub": "2026-12-01",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
+  },
+  {
+   "titre": "Emmanuel Macron va annoncer la construction de huit nouveaux \"gros\" réacteurs nucléaires pour armer la France dans la course à l'IA - BFM",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOZlJnZm1Md2hXcFAwX3pxelB3R0x3LTBxbTNMalpxdTZDdjlhVjdyUk9kSGRkYWVLSmNxS0dYQVRmb0d2c2NfOVJ2eG1hQVlmUmFIYUc1VXpGMXFaV2pyVHI0LWtKbG5nNG02WmxTZHljZ1JTMXhBLUJrMEZfaFA2V3hGd0cxX09YN01sVHBpN2VQY1VZeDFscVNFZkZNOEVwOU9UUzFaQzU4anhRRUpFQjFReW1VSmRLSVpwYlNCTUpkWURESlN4WkdkYkRMOHdhdC1MSkdSU1haV1JMNUdUV21WZ3VRQjF1TG5pNklHblZ3SXJnemtOT1l1dWZlWGVJT2Z4ZkdEaXEwMXMzbHlxTl9SQzBDZDBWZFl2TnRhRUo2Mk1ISXBCSQ?oc=5",
+   "date_pub": "2026-12-02",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
+  },
+  {
+   "titre": "TSMC lance la construction de sa cinquième usine en Arizona, tandis que Trump évoque un investissement total de 365 milliards de dollars - Unite.AI",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjVlZmk5aUJXaW1ZejhEMjBWT2w4VllLUDVCQUM2ekVGd2hsYjJiZlhobGxUUjY1MVlmMUNjSGtLY25mZ2dyVGxGVmg2UFZvRVVwRGlLS2hjYVI5aW1oTmVsR05SSmhsUWtNVFpYQmM4algxWDZlZkFxNUFvWGNaNE5UV1gxdTZIdUt0NC15Yw?oc=5",
+   "date_pub": "2026-12-04",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'IA (ai) mais aucun terme architecture/BTP"
+  },
+  {
+   "titre": "Emmanuel Macron va annoncer la construction de 8 nouveaux réacteurs nucléaires en France, ils alimenteront les data centers IA - Presse-citron",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcTBKTVJnbmMyY2dEUkVDZTdTdV9CWFRfYVhkbEg5RXFRWDlaaVdHbE44VjZNZ0VWbExLRHVSSlFfbm1aMTR4TzZ2aDFqV0FFYjJyMXdJUDNCb2ZKMVpXeVZ5Qlh4a3Y2Y3RjcURFUm9SRWMxc1NTZkU3LURMRFd1MTdLWlpQRVJJVDZkWWFnZHJCeWJBVXNkS1drcVdLVmF1enFBS2NpVEVKaENkbHNrWnFiTHpMSTVvM0J4aDAtbTFDbEFodmhNdEJTVmQyTGtDM1FHdlIxSXhacnRONmllRENhN2RKdWdqY2hDSA?oc=5",
+   "date_pub": "2026-12-02",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
+  },
+  {
+   "titre": "(Vidéo) IA : les usages concrets de Bouygues Construction - Batiweb",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSjMxVUJBMlVDdTVQVHdJam9xXzFUdnRsaDBvV3ZZLTVPT29MOVZiXzZIZVhITHBlX3lYYzl4NElQc0tod19VTHA3M0pvajJ5R2EtNUJJbXFEdlF0RE5sV19OQlplOU5qLVRXak1qT3lrRXloMVNNb0JYdnRXWXg0OERUcG40OHUtVFQwOW9YN2Q4Zy1XTHVWcFI1bDdiLXpCM3c?oc=5",
+   "date_pub": "2026-10-23",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 45 jours (limite : 30)"
+  },
+  {
+   "titre": "Intelligence artificielle | Cinq innovations incontournables pour la construction - La Presse",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOU9qOGZZUGlYdmFSZ3NwSmJDTWxWQjlxOGNYa0xQRndzRW5fV08xUnRIUERfd3hBOFdxcnpSalN4V1BQSC1tTXdIZnhtQ0tpaE5mbEd0YkVjS2FUWFRtbWtzWVZMdks0eTNnQndSckRuaENvbXEzandrcm1jVkI2emZtcUZXRUlVc0gzaWxuZW1Rd1JyeFdFUkZpV0toS0VUbDY5VzN2S1NpUVI3cnkxcjFmQ1BwSXBCSnhpUktrZUpCT3hjTnFjQlJYcw?oc=5",
+   "date_pub": "2026-10-22",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 46 jours (limite : 30)"
+  },
+  {
+   "titre": "\"La construction a commencé\" : l'étonnant projet d'entrepreneurs de la tech qui veulent construire leur propre cité... en Uruguay - franceinfo",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNUThlYk0yRjllQWNmeTJLLUIxWUx3OXR2MG5lZlhrOVllNDJUX1VvRFc2OUtHOUVJcHEzdnhReDB4Ynp2c2ZsNE8yeVZHY3llazRGbzVoc2dFcl9aOVhWSnhMcURQTEZQOHBmcXdhRWdKNFFMTmxkbGRjeGpsblVsU3lyZUtBWEpUN28wRDlQX1paQWM5dTFkOW9QT056dGhDRGxnb29WWGEyTTUxekVSU1lJNVlJbWNTeHc1TVhISnF2UmNSaUlRRVVWV1JubXZLT2JCcGFpd0pYX0ROMUtyZ2lnVzRDOTNSQnEydmlHdDd4cndYbUl1X19xbE1GaWVrdUF5bk1DOEVfcEVqU2NTUlp6ZVB5M1NDN2hSMmswdVliUQ?oc=5",
+   "date_pub": "2026-09-27",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 71 jours (limite : 30)"
+  },
+  {
    "titre": "La Chine construit des data centers à un rythme effréné - Courrier international",
    "source": "Google Actualités (FR)",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTWxJdmdPNXY1UUZuZW9CcWF6Z0ZvUWk5dFlJczNnU0ZXeWxDaFM2ZzlXVm5jZnZ2MzZQR0c4WFRVSWtpNExHWHBlUGQ3YXg4NnB4V2k1cmxGcE5JZGlYcm5FQkQ5c29hSXJ2RThMVElzeW1NV01reW9sM2RQU3ZpUDJ2RjFPTTlCZ1VQX2NlT05FMUdtTTNwZE1JRDRPRklOcHRNTG80WnNiOTdYTmZHejk3MFI?oc=5",
@@ -1636,13 +1672,22 @@
    "raison": "aucun terme IA ni architecture/BTP"
   },
   {
-   "titre": "Un entrepreneur irlandais rend obligatoire la détection humaine par IA. - Construction Briefing",
+   "titre": "Dans le secteur de la construction, l’intelligence artificielle apporte déjà de la valeur ajoutée mais n’est pas prête à remplacer l’humain - Le Moniteur",
    "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLW1HemR1RG5Ebjl3bC0wNUw0cENPY0t2ZkhBN3NpS0YxTlV3RVBWWldadnRUX1JlQmFhQUF6eWx6Q0hsUWhQMEo1U0Z3TnFuRW5aTmRCblJaTW5UdEZHRWZySkZzOVQwQVU2OHBqSEtIdk5nVmZxbVpoS19IWndGTW9yaVJidlI2RkQxMnBsR1VONnlicExpN1JBdGlmbzliemt4WFVRc2VKUzN0MGh2ck14MnBud2NIWlpzSHRka1lDOHZSWWpiemlyMA?oc=5",
-   "date_pub": "2026-12-01",
+   "lien": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPNzdwT0kwNjFHRzdsWFI4Zi1wS2RiSE1XblotbWhKa2Z0Z29mVGcxYWgwLUNVM0szTzZQYTB4U1ExQy1OMTA2S1BTaW1NZE9hWXpyNlR0MWZ5ekdqbUlwVUI3STktWDQ3QnBJODZGcmtfVTFyNm83VDFSbEctaWd1aVc2T1ZzNnA2ZWxfYXQ1Y3VJaTNCTTkxVjUxWG1vTDZaLXNRRmZja0VPa3dPd1VKU3d4Q001bnU2QmhtQ1l0UkRhZlloMWVtemF4U0tROFc1VU1Vc2ltcHVSenZhSmJhQTV4MWwwd0ZaYk56UkpudGpaOE5pak1DWGVVNVpoNmJHaTFzYUctV1EySDZrU01FSkhZZlJGUHV0MEpaWmphZFZNbDBIRUR2WG5lcjNaUS1RM21pWHViaEdlZjY2VHItODVZUTJWQlpzT043Zkh3?oc=5",
+   "date_pub": "2026-10-05",
    "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
+   "etape": "ancien",
+   "raison": "publié il y a 63 jours (limite : 30)"
+  },
+  {
+   "titre": "« C'est un game changer » : l'intelligence artificielle gagne du terrain dans la construction - Les Echos",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdkZpbFlmOUw4TXR0NjRsdExOSzdudUh0MG1sYnNvaUhCRzJfLUxfZ09JOG9Yd21MTkhrdUIwUFVMbERqUzV1eGUxUEFUTTQ0TzlUcUFyYU1EbWlJNFZDM1o2ZVdhMXVCNTM1cEtIMlItZHQxTkRXUHhiYlFITy0yaWJ1V3NkRkFaUWcxeFBnUjdYd1o0QUFNUFBwZ2VTVFdnX3lKdm1LZU52ZDlTYU5OQlM0c3E2STR4OEtmWS1wX1BVMXBBUWRpXzR0eG4tY090dUhXNEhaNTlQcmRkY2hLcWdOR2N5QQ?oc=5",
+   "date_pub": "2026-06-16",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 174 jours (limite : 30)"
   },
   {
    "titre": "Les camions autonomes de Waabi livrent du ciment pour la construction d’un centre de données dédié à l’IA - Unite.AI",
@@ -1654,60 +1699,6 @@
    "raison": "parle d'IA (ai, ia) mais aucun terme architecture/BTP"
   },
   {
-   "titre": "Emmanuel Macron confirme la construction de huit nouveaux réacteurs nucléaires face au défi numérique - Génération NT",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcmhldkNVU1NSZVBhWkJHT2tQNmFXVGx2SFJEc2RBQTJaUmhJRGNQeWxZVjJlTThLUnBvMTlVYWJ2SnVCTk5EUGtPQ3JXSHloNDRCU0Z2ZmhIUkQ0TXhMcXp0cGlDSFdZSkkxbHp4bjFSV0ZwVnAzb3lLVGplVHNIeWdMWXFqZ3hWM0J2TE9rcGYwUDhLdGs5NVU0OVkyWDFxRzdtMDU3RVp1U1FhRVVJUXNNYlZLTnVXUjR6Z2ZwZjVjNy0wWWwtMDRnRmE0QdIB0wFBVV95cUxPaTgxRThHNUstMmNSNnRiMUh2SWdXY3dSbzRpdGIxSEJ4VnV0X0Z2dWF5RXRqRjJtNnN3WXp2S2o4U1BBclhLX2lxV2w5LURzVEZYQ090Y21odnRHS1BnaEhHal9tV2tUTEJlSUp5a3JyX0U3QjNrWWpUYnZLSEJJNWpIcVlXWDJGOVEyNkQyT0tzMGpsbkZ4cWdRMklubzNIeVZlaUVwS2lDUUlicWpVU21pYng1STdrazdIQ1NYcUtBdWVPd0dDTmhNaXE2T0hmQ3Fn?oc=5",
-   "date_pub": "2026-12-02",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "aucun terme IA ni architecture/BTP"
-  },
-  {
-   "titre": "La course aux talents s’intensifie dans l’industrie, alors que 15.000 ouvriers approchent de la retraite - Virgule.lu",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQjQ3YTJCWUtsOFY3YmJnNVh4bkJKbXBmR2FfYkhEbmp5VjZhY180dGs1SHRzT1l0QXVhNDVDeVRNcDBoX2V6N2ozckREVFdvX3VkZmZuUGZMa1pLdGhNTmRqQ0YxcGRiaUo5bTN2RXhTT2xCWTdiZlc4Sl9kel9tUlJDQ2lrZFFpNW55X2tJUUk3Q1BIN0xPSU1TamZvSUMxWjFVOFZ1RjZCS1JTVnBGRXJDQXVGRF9mNE1IM0o0S3ZOaFhjTzhmeEhvcEl4Qnc0akhJUmROTXgtS0NwZ0l0alF0Y29nXy0wczdZNmR1THZiS0xYak1F?oc=5",
-   "date_pub": "2026-12-05",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "aucun terme IA ni architecture/BTP"
-  },
-  {
-   "titre": "(Vidéo) IA : les usages concrets de Bouygues Construction - Batiweb",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSjMxVUJBMlVDdTVQVHdJam9xXzFUdnRsaDBvV3ZZLTVPT29MOVZiXzZIZVhITHBlX3lYYzl4NElQc0tod19VTHA3M0pvajJ5R2EtNUJJbXFEdlF0RE5sV19OQlplOU5qLVRXak1qT3lrRXloMVNNb0JYdnRXWXg0OERUcG40OHUtVFQwOW9YN2Q4Zy1XTHVWcFI1bDdiLXpCM3c?oc=5",
-   "date_pub": "2026-10-23",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 44 jours (limite : 30)"
-  },
-  {
-   "titre": "Intelligence artificielle | Cinq innovations incontournables pour la construction - La Presse",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOU9qOGZZUGlYdmFSZ3NwSmJDTWxWQjlxOGNYa0xQRndzRW5fV08xUnRIUERfd3hBOFdxcnpSalN4V1BQSC1tTXdIZnhtQ0tpaE5mbEd0YkVjS2FUWFRtbWtzWVZMdks0eTNnQndSckRuaENvbXEzandrcm1jVkI2emZtcUZXRUlVc0gzaWxuZW1Rd1JyeFdFUkZpV0toS0VUbDY5VzN2S1NpUVI3cnkxcjFmQ1BwSXBCSnhpUktrZUpCT3hjTnFjQlJYcw?oc=5",
-   "date_pub": "2026-10-22",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 45 jours (limite : 30)"
-  },
-  {
-   "titre": "Dans le secteur de la construction, l’intelligence artificielle apporte déjà de la valeur ajoutée mais n’est pas prête à remplacer l’humain - Le Moniteur",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPNzdwT0kwNjFHRzdsWFI4Zi1wS2RiSE1XblotbWhKa2Z0Z29mVGcxYWgwLUNVM0szTzZQYTB4U1ExQy1OMTA2S1BTaW1NZE9hWXpyNlR0MWZ5ekdqbUlwVUI3STktWDQ3QnBJODZGcmtfVTFyNm83VDFSbEctaWd1aVc2T1ZzNnA2ZWxfYXQ1Y3VJaTNCTTkxVjUxWG1vTDZaLXNRRmZja0VPa3dPd1VKU3d4Q001bnU2QmhtQ1l0UkRhZlloMWVtemF4U0tROFc1VU1Vc2ltcHVSenZhSmJhQTV4MWwwd0ZaYk56UkpudGpaOE5pak1DWGVVNVpoNmJHaTFzYUctV1EySDZrU01FSkhZZlJGUHV0MEpaWmphZFZNbDBIRUR2WG5lcjNaUS1RM21pWHViaEdlZjY2VHItODVZUTJWQlpzT043Zkh3?oc=5",
-   "date_pub": "2026-10-05",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 62 jours (limite : 30)"
-  },
-  {
-   "titre": "« C'est un game changer » : l'intelligence artificielle gagne du terrain dans la construction - Les Echos",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdkZpbFlmOUw4TXR0NjRsdExOSzdudUh0MG1sYnNvaUhCRzJfLUxfZ09JOG9Yd21MTkhrdUIwUFVMbERqUzV1eGUxUEFUTTQ0TzlUcUFyYU1EbWlJNFZDM1o2ZVdhMXVCNTM1cEtIMlItZHQxTkRXUHhiYlFITy0yaWJ1V3NkRkFaUWcxeFBnUjdYd1o0QUFNUFBwZ2VTVFdnX3lKdm1LZU52ZDlTYU5OQlM0c3E2STR4OEtmWS1wX1BVMXBBUWRpXzR0eG4tY090dUhXNEhaNTlQcmRkY2hLcWdOR2N5QQ?oc=5",
-   "date_pub": "2026-06-16",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 173 jours (limite : 30)"
-  },
-  {
    "titre": "Nucléaire : Macron s'apprête à annoncer la construction de huit nouveaux réacteurs - Les Echos",
    "source": "Google Actualités (FR)",
    "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeW9USkFDV3pnZjhNS0N2Z1h5ZFFJd2tka3FhZHd3dkUwX0xRWkM3Mzl4TC11NzlWZ3htZElETXBCZFF1VWtpSGhPUFRDTmI5NWVZVFFsMUNDWWtfY1prT1NMdnc1REJsdXdDLVk0U08xNTBxcUNPQi1RVkFtM0RDMUdNd05uUGRUOTkzbWJKVXNfalpJLTFqSVBEbGE0YTVjLW5hMXhPTTQ4MHJEZlkyN1VVWmpYUDhHOGdURWUxbm5tREFHLUxsZGhuZjkzdktsVVMzZUZueG9hejZFYXdDb2J5NXZJM1k?oc=5",
@@ -1717,22 +1708,13 @@
    "raison": "aucun terme IA ni architecture/BTP"
   },
   {
-   "titre": "\"La construction a commencé\" : l'étonnant projet d'entrepreneurs de la tech qui veulent construire leur propre cité... en Uruguay - franceinfo",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNUThlYk0yRjllQWNmeTJLLUIxWUx3OXR2MG5lZlhrOVllNDJUX1VvRFc2OUtHOUVJcHEzdnhReDB4Ynp2c2ZsNE8yeVZHY3llazRGbzVoc2dFcl9aOVhWSnhMcURQTEZQOHBmcXdhRWdKNFFMTmxkbGRjeGpsblVsU3lyZUtBWEpUN28wRDlQX1paQWM5dTFkOW9QT056dGhDRGxnb29WWGEyTTUxekVSU1lJNVlJbWNTeHc1TVhISnF2UmNSaUlRRVVWV1JubXZLT2JCcGFpd0pYX0ROMUtyZ2lnVzRDOTNSQnEydmlHdDd4cndYbUl1X19xbE1GaWVrdUF5bk1DOEVfcEVqU2NTUlp6ZVB5M1NDN2hSMmswdVliUQ?oc=5",
-   "date_pub": "2026-09-27",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 70 jours (limite : 30)"
-  },
-  {
    "titre": "Intelligence artificielle : co-construction d'un outil territorial pour faciliter l'accès à l'information publique - Villes internet",
    "source": "Google Actualités (FR)",
    "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zSDNvaDdXcWdrUl8zc2Z6VTNOOHV3ZGRDeUxjcXAxN3E0bUZzUTk1MTBRMkVWeXNrUTJxVXhGQURxeVFXMHBLNzdrRHU5QldSVDJKWU5zZVk0Uy1ZRzZRX0pWbWVpeUZ2bGQ5WGN1Y3N5Zw?oc=5",
    "date_pub": "2026-09-24",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 73 jours (limite : 30)"
+   "raison": "publié il y a 74 jours (limite : 30)"
   },
   {
    "titre": "Comment l'intelligence artificielle va générer des mutations dans le bâtiment - mesinfos",
@@ -1741,16 +1723,7 @@
    "date_pub": "2026-06-23",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 166 jours (limite : 30)"
-  },
-  {
-   "titre": "\"Deux à trois heures gagnées par semaine\" : Cobria veut débarrasser la construction de la paperasse grâce à l'IA - Trends-Tendances",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSnpyU1VnOGJJYy1UTzlZQ0k1WEhFZTlJOHBmQ1FZZ2FsRDJBcXBaR3pXQktsMEVFam9UVG1JQUQtLXNfR2oxWmdUWFhhVmlKVDgzaWNVbHE4VzFZUl9NVFZCQzlEdU1rVFhPTU1aMWlMZDBlaDZ5am94eE1yQl80WE5WN09vekxtRFZ0M080Q0xTbGVoQk9USTZKTkVTVFNxRlV6MkZyejRqeDFiYjUzeWNQSnNtVUpkVVhwLTd0bEpkU3pzbXB4X0dRN2M0c3JUUC1BcTFoMUpLUFhF?oc=5",
-   "date_pub": "2026-12-05",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
+   "raison": "publié il y a 167 jours (limite : 30)"
   },
   {
    "titre": "Abris de jardin non déclarés : le fisc utilise désormais l'intelligence artificielle pour les repérer, et une taille met le vôtre dans son viseur - SeniorActu",
@@ -1777,16 +1750,16 @@
    "date_pub": "2026-09-22",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 75 jours (limite : 30)"
+   "raison": "publié il y a 76 jours (limite : 30)"
   },
   {
-   "titre": "Bekir Akkaya, responsable travaux : « Grâce à l’IA, on atteint 98 % de tri des déchets sur nos chantiers » - Le Point",
+   "titre": "La course aux talents s’intensifie dans l’industrie, alors que 15.000 ouvriers approchent de la retraite - Virgule.lu",
    "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTZvNnJXTUZrd3VPSWZiYW1JSlVWeXFVRHltbkYzSHljSkZZM0NjVWlWbnJpdE4tbW4yS2x5ZmlIRkhZVC1jM3Q1dWFSa1hMd2tYMVZIaGRFWlRTUlVWN21va2YtVHVYTGZjUE5IZm50U3lRUC1rdXYtS1gwNUtmOXJJdU1sZ29YbWNuV2hvd3lZa0gySkJKbjJXVlpRVVNqakVmeXNodmxnbmhuTmV3UHBndjV5NFVQ?oc=5",
-   "date_pub": "2026-08-13",
+   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQjQ3YTJCWUtsOFY3YmJnNVh4bkJKbXBmR2FfYkhEbmp5VjZhY180dGs1SHRzT1l0QXVhNDVDeVRNcDBoX2V6N2ozckREVFdvX3VkZmZuUGZMa1pLdGhNTmRqQ0YxcGRiaUo5bTN2RXhTT2xCWTdiZlc4Sl9kel9tUlJDQ2lrZFFpNW55X2tJUUk3Q1BIN0xPSU1TamZvSUMxWjFVOFZ1RjZCS1JTVnBGRXJDQXVGRF9mNE1IM0o0S3ZOaFhjTzhmeEhvcEl4Qnc0akhJUmROTXgtS0NwZ0l0alF0Y29nXy0wczdZNmR1THZiS0xYak1F?oc=5",
+   "date_pub": "2026-12-05",
    "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 115 jours (limite : 30)"
+   "etape": "hors_sujet",
+   "raison": "aucun terme IA ni architecture/BTP"
   },
   {
    "titre": "47e Forum ESTP : « Bâtir à l’ère de l’IA : la nouvelle équation du BTP » - Construction BTP",
@@ -1795,16 +1768,16 @@
    "date_pub": "2026-11-03",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 33 jours (limite : 30)"
+   "raison": "publié il y a 34 jours (limite : 30)"
   },
   {
-   "titre": "L'intelligence artificielle à l'épreuve de l'élection présidentielle de 2027 - Sciences Po",
+   "titre": "Bekir Akkaya, responsable travaux : « Grâce à l’IA, on atteint 98 % de tri des déchets sur nos chantiers » - Le Point",
    "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUHg1RXhMNDJDaGdpV3Q2Vmo3eFBpWnFHYzRsbGJQbl9DZ2c3eVhjb3prVG11VTI3bmFFNFhwS2pUNUV0TGdUTFVyTU5PcEpXVFU4UGVNUG91QnB2WXpheGo4dFZ3VFpERFZJcVZiLU55Sl9ZX1RsRHhOYUxwNFRWV2VMZXRocWU1czRhWnZvZWFLSTVMeEpubTl6cnhLeE1DajlKVGFGQklkMjJYSklZb3ZBV2xyOEc5NzVlc3NmTlh5VGc?oc=5",
-   "date_pub": "2026-11-06",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTZvNnJXTUZrd3VPSWZiYW1JSlVWeXFVRHltbkYzSHljSkZZM0NjVWlWbnJpdE4tbW4yS2x5ZmlIRkhZVC1jM3Q1dWFSa1hMd2tYMVZIaGRFWlRTUlVWN21va2YtVHVYTGZjUE5IZm50U3lRUC1rdXYtS1gwNUtmOXJJdU1sZ29YbWNuV2hvd3lZa0gySkJKbjJXVlpRVVNqakVmeXNodmxnbmhuTmV3UHBndjV5NFVQ?oc=5",
+   "date_pub": "2026-08-13",
    "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'IA (intelligence artificielle) mais aucun terme architecture/BTP"
+   "etape": "ancien",
+   "raison": "publié il y a 116 jours (limite : 30)"
   },
   {
    "titre": "Archivage électronique : quand l’IA réinvente l’archivage chez Bouygues Construction - Archimag",
@@ -1813,7 +1786,16 @@
    "date_pub": "2026-10-14",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 53 jours (limite : 30)"
+   "raison": "publié il y a 54 jours (limite : 30)"
+  },
+  {
+   "titre": "L'intelligence artificielle à l'épreuve de l'élection présidentielle de 2027 - Sciences Po",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUHg1RXhMNDJDaGdpV3Q2Vmo3eFBpWnFHYzRsbGJQbl9DZ2c3eVhjb3prVG11VTI3bmFFNFhwS2pUNUV0TGdUTFVyTU5PcEpXVFU4UGVNUG91QnB2WXpheGo4dFZ3VFpERFZJcVZiLU55Sl9ZX1RsRHhOYUxwNFRWV2VMZXRocWU1czRhWnZvZWFLSTVMeEpubTl6cnhLeE1DajlKVGFGQklkMjJYSklZb3ZBV2xyOEc5NzVlc3NmTlh5VGc?oc=5",
+   "date_pub": "2026-11-06",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 31 jours (limite : 30)"
   },
   {
    "titre": "Intelligence artificielle : l’Égypte prévoit avec Nvidia la construction d’un centre de données d’un milliard de dollars - Sud Ouest",
@@ -1822,7 +1804,7 @@
    "date_pub": "2026-09-09",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 88 jours (limite : 30)"
+   "raison": "publié il y a 89 jours (limite : 30)"
   },
   {
    "titre": "Data centers : Saint-Gobain va appuyer Microsoft dans la construction de nouveaux bâtiments tout en profitant de ses solutions d’intelligence artificielle - Le Moniteur",
@@ -1831,34 +1813,7 @@
    "date_pub": "2026-08-12",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 116 jours (limite : 30)"
-  },
-  {
-   "titre": "Le Centre technique industriel de la construction métallique développe une plateforme de collecte de données pour les produits de la construction - Le Moniteur",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPR0RkempLRG1CcS1xVGR2UkpRTHZfSHBvaGhVaklST0twYVViTnRqQmpxcUpTdE9UeVFWd1lNNHI0M3lBcGo4b3JpVTNuUXRrWUl0LXRxSUFJaklyRGRkQ0ViV2hDenMxUkMyMUZjMldFME1iamNlb2psTHZfZVFWOVFUcHc0d2JwR3NTdDk0QU00MWVSYzJidXROV3Z6UHVvX2Z2ZlkzUDdtOF9fakR5SlRLa3QwMWFBSEVzM0UzMzhtcFZaWlhteHBkaS1pOFY5WVpFVHdTaXpjUEpDMk42X2ZxejNFSGtQTElPY05DV3E1bFM5RzRNb01kWlVmdTZUaEdaLWV0dlVWU1pfV0xUQzBXSmRwaEYxOW1Hd3Nsa05iOXN1T0pidXJ2N3F4MFZReGRMaFB6d1JuVGN1TkpsMUVuamdCMlU5ZzIxSEpacURDYXlOUkxOMjFLaw?oc=5",
-   "date_pub": "2026-10-30",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 37 jours (limite : 30)"
-  },
-  {
-   "titre": "Vienne Condrieu Agglomération : la construction d'un grand data center IA de la société Eclairion à Loire-sur-Rhône prévue pour 2028/2030 - Vivre villes",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNcGhpdmdOdk13LTRHZkphSGZ0ZnVmR2hSSEZEM1BRV3drSmtYV25PSFk2YU5WZWV3a01HSHVlRkptX2YwbGI0TFdFYmxoR3hPMkFDNnlXM2FqbE53Q2NxRGdOOUY5Q1FNQVp4TVV5THg3a2RRWEhqd1NoQXNsYWstVklUYS1HbkVQYllYM0pOZWl6N1loSVRlcU0tRzNJSExQSEFyQlFELXc1eUJGbHMxVXhTdDZMWmd0dG9IalBaZXR0RU5nZ0ZiaXRqa2lyNnlkT051bFlqeFBhcjE5Y1pSWmV2OGMzX3dwSXR3ODlzbFZWUlhIZnRpaUVtTzBqcmtWSWpQeWdXZTluTmNtNk03Q0MzTTBzaVQ3?oc=5",
-   "date_pub": "2026-11-09",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
-  },
-  {
-   "titre": "Guillaume Roy : Atoom AI, l’intelligence artificielle au service de la construction - Mon Carnet – de l'actualité numérique",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzBiZURTblBidkdUdUpEQ2IwcC1xOWNrSlMyanRpVFF4bDV0aXRfeDhPOHlfa0d3Z1NwUGp5SEMyejFwV2FfWFpWczJjdUlUaWh3cEIwSlpScFVhQ2dCUFFZd1c4cGQyaFctcERUTzlWY3VyeUUydmNtZ3RNOFJ0UG1aZVNBMWI5SHppQ2R1bnBCOWpNOTg2SUlaZWltN01uTGFvTHhOb1dqOXZwcUV6bVB3?oc=5",
-   "date_pub": "2026-10-23",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 44 jours (limite : 30)"
+   "raison": "publié il y a 117 jours (limite : 30)"
   },
   {
    "titre": "Ce que l’IA apporte à la construction de maisons neuves - Habitatpresto",
@@ -1867,7 +1822,25 @@
    "date_pub": "2026-07-05",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 154 jours (limite : 30)"
+   "raison": "publié il y a 155 jours (limite : 30)"
+  },
+  {
+   "titre": "Le Centre technique industriel de la construction métallique développe une plateforme de collecte de données pour les produits de la construction - Le Moniteur",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPR0RkempLRG1CcS1xVGR2UkpRTHZfSHBvaGhVaklST0twYVViTnRqQmpxcUpTdE9UeVFWd1lNNHI0M3lBcGo4b3JpVTNuUXRrWUl0LXRxSUFJaklyRGRkQ0ViV2hDenMxUkMyMUZjMldFME1iamNlb2psTHZfZVFWOVFUcHc0d2JwR3NTdDk0QU00MWVSYzJidXROV3Z6UHVvX2Z2ZlkzUDdtOF9fakR5SlRLa3QwMWFBSEVzM0UzMzhtcFZaWlhteHBkaS1pOFY5WVpFVHdTaXpjUEpDMk42X2ZxejNFSGtQTElPY05DV3E1bFM5RzRNb01kWlVmdTZUaEdaLWV0dlVWU1pfV0xUQzBXSmRwaEYxOW1Hd3Nsa05iOXN1T0pidXJ2N3F4MFZReGRMaFB6d1JuVGN1TkpsMUVuamdCMlU5ZzIxSEpacURDYXlOUkxOMjFLaw?oc=5",
+   "date_pub": "2026-10-30",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 38 jours (limite : 30)"
+  },
+  {
+   "titre": "XCMG met en lumière l'innovation internationale lors du concours « IA + Engins de construction » - Yahoo Finance France",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNW9yc0ZJc0p4dWVuZUU5Zmw4VDMxa0UwWkJrZEE0M0RSQ2k3eDBoLUZwX0M4UUl0bzUzZzk2YThJRDFkTXpNT090SzZtY0lBU3FJWmRmTHI4XzlLcFpja0ROWHBJNGZ2SzQyNURORDNNRkJPa0l2MG5nRm95aXRqTlRiSHVrdTBEb0huOGs0UlVsYm10czR0UDBoMFJhV3Ixa2VlWVdR?oc=5",
+   "date_pub": "2026-11-06",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 31 jours (limite : 30)"
   },
   {
    "titre": "Comment l’intelligence artificielle est en train de révolutionner le BTP ? - Le Moniteur",
@@ -1876,7 +1849,25 @@
    "date_pub": "2026-07-28",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 131 jours (limite : 30)"
+   "raison": "publié il y a 132 jours (limite : 30)"
+  },
+  {
+   "titre": "Guillaume Roy : Atoom AI, l’intelligence artificielle au service de la construction - Mon Carnet – de l'actualité numérique",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzBiZURTblBidkdUdUpEQ2IwcC1xOWNrSlMyanRpVFF4bDV0aXRfeDhPOHlfa0d3Z1NwUGp5SEMyejFwV2FfWFpWczJjdUlUaWh3cEIwSlpScFVhQ2dCUFFZd1c4cGQyaFctcERUTzlWY3VyeUUydmNtZ3RNOFJ0UG1aZVNBMWI5SHppQ2R1bnBCOWpNOTg2SUlaZWltN01uTGFvTHhOb1dqOXZwcUV6bVB3?oc=5",
+   "date_pub": "2026-10-23",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 45 jours (limite : 30)"
+  },
+  {
+   "titre": "Dans la construction, la FFB s'érige en éclaireur IA de ses adhérents - Les Echos",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVm9kRkN0dmdERG83U0ZsejlEcHhQaThQdi1ldzdfcnNhRG1xV0czenpFTW5HN3U4ellnS3dZY3J5VXBfV2Z0U21adXZvZDZRYzZnbW1qVVhOTFJRYWlaSnhaTlZOMUNCNDlmQ0I2ZFhWNTgzcDhwQlZIanFqOVFMNUJESXZlQ2UxVS1zTmwzR25zaW5LcE94ZDhYaXFHWVpseHhQQ1ZaM1QzVkpJTFJGUm42S1U?oc=5",
+   "date_pub": "2026-05-19",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 202 jours (limite : 30)"
   },
   {
    "titre": "Construction: intégrer l’IA sans partir de zéro - Les Affaires",
@@ -1885,25 +1876,7 @@
    "date_pub": "2026-10-21",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 46 jours (limite : 30)"
-  },
-  {
-   "titre": "En Allemagne, Nvidia envisage de convertir d'anciennes centrales nucléaires en immenses centres de données dédiés à l'IA pour réduire les coûts et les délais de construction - Science et vie",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVM0MjRpNzN0U1NCaEZEbndqemkwM2x2Zlp5SWpFWmw5Q3BiejY4eWpWVDZIa0RiZ3F5cVktNURqaTI2YUo1aFlkU1VKNXRXUHpOWExLcHE5aUEteVJURkpEaWNjNDlCb18xVWVMUXg5X3pwWmVDYU10ejFjOVNyMURiYlMzdXYyRkVXamtUQ3BQbGl0cFp5QmFkZVg2RXhZeDFXOEl1Rmo0aXJTMV9ibDMzd2lTd2hoYnVidzJveUVURnF5UnVucXAzVXZNSzhyS19nSkc0WlBJR3hiUEhOOF95REE1MV9NdS1WZVJtZmkxaXJLTkFXLUlyWXREcDZqdWlyRkJJWVpjZm1KTDgwRDR2b2tWSXVhWVlpWE5WUnlLdzBOOWRQNzk0ejR1MmhqbjlfR296Z3RObWdTaVljcldsc2VxQWxJbWNBNHFPTQ?oc=5",
-   "date_pub": "2026-10-29",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 38 jours (limite : 30)"
-  },
-  {
-   "titre": "L’éditeur Nemetschek renforce l’intelligence artificielle de ses nouvelles offres logicielles et mise sur une IA ouverte et interconnectée avec une variété d’outils - Le Moniteur",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNUlpFRmRRY3NscVpuYmlWbVozQXB4VXk1SWNBUGRPSEVwYzQ5V244UHdybVoyTmljQjQ0d2xlRWEzMU5qeGZVZ2oyR0xPb3JNTUxIR2ZWSFY3UWJkVHpJb0pmdnNkTV9zVDE1Y29ERDY5RDJxUExMcXh5eHpBT1Z1ZHh2bTdzXzgzRkZyMUdlTXB6OTFmcGwyQ1dxTjFsNlRZWnFPZ3p2cmlLa2duRXR1MHhLcjJ1dm01Y0NhanF6ZUtzS0VEck5Ydi1oaC1OVEMzRFR2OG85T0V2TDlkaHFSenhkWGJ0Y1prMDhfMGVobHM5NnpIV1NUd2ZQZ0ZsZ3RCTEJUb3hlQi02Q3hPZVRJM2xsRWFEOUIySlkzWVVhRTZGcmNvV0ZIdm5NUGFFMUU3NXRCSWV6ZzdSWUlXWEJPSU41bmEySDBoYjRCRXowRVlPWmtNZTl6MWxyY3gtMHd3aTNhR0NUTUFJZGs5elJfMA?oc=5",
-   "date_pub": "2026-11-03",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 33 jours (limite : 30)"
+   "raison": "publié il y a 47 jours (limite : 30)"
   },
   {
    "titre": "Interview Data centers géants en Seine-et-Marne : «Il n’y aura pas d’îlot de chaleur», le président de Campus IA défend son projet - Actu.fr",
@@ -1915,13 +1888,13 @@
    "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
   },
   {
-   "titre": "Dans la construction, la FFB s'érige en éclaireur IA de ses adhérents - Les Echos",
+   "titre": "Comment utiliser l’IA dans votre entreprise de construction - BDC.ca",
    "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVm9kRkN0dmdERG83U0ZsejlEcHhQaThQdi1ldzdfcnNhRG1xV0czenpFTW5HN3U4ellnS3dZY3J5VXBfV2Z0U21adXZvZDZRYzZnbW1qVVhOTFJRYWlaSnhaTlZOMUNCNDlmQ0I2ZFhWNTgzcDhwQlZIanFqOVFMNUJESXZlQ2UxVS1zTmwzR25zaW5LcE94ZDhYaXFHWVpseHhQQ1ZaM1QzVkpJTFJGUm42S1U?oc=5",
-   "date_pub": "2026-05-19",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGoyV2prOHRHcTBwRG9wWUpJQV84LWUzLWVqeFlVRklYc1dfS1NvSDd6OVBKMU1heGd5ZlFYZ3ktOHBrdUVuMkhyNWJ0anp0dDZjMUg3ckRGajh4bms4SklwUXRMaUlSMGkzNWZfUzJpMTJuRl9NT0xTczV4bXlma1VBYThPZHRNMF83ejE4VlRUZGpLQjR5bU81TlZRa2xScFBmeXAwQmhCbm41SWROVF9HOXlWQlpDTlRRVU5TTlExUDAwWHhLNGJR?oc=5",
+   "date_pub": "2026-07-08",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 201 jours (limite : 30)"
+   "raison": "publié il y a 152 jours (limite : 30)"
   },
   {
    "titre": "Intelligence artificielle, réalité virtuelle... L’automatisation des tâches dans la construction gagne du terrain - Le Moniteur",
@@ -1930,16 +1903,16 @@
    "date_pub": "2026-04-07",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 243 jours (limite : 30)"
+   "raison": "publié il y a 244 jours (limite : 30)"
   },
   {
-   "titre": "Comment utiliser l’IA dans votre entreprise de construction - BDC.ca",
+   "titre": "Avec l'intelligence artificielle, le cuivre a du plomb dans l'aile - Les Echos",
    "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGoyV2prOHRHcTBwRG9wWUpJQV84LWUzLWVqeFlVRklYc1dfS1NvSDd6OVBKMU1heGd5ZlFYZ3ktOHBrdUVuMkhyNWJ0anp0dDZjMUg3ckRGajh4bms4SklwUXRMaUlSMGkzNWZfUzJpMTJuRl9NT0xTczV4bXlma1VBYThPZHRNMF83ejE4VlRUZGpLQjR5bU81TlZRa2xScFBmeXAwQmhCbm41SWROVF9HOXlWQlpDTlRRVU5TTlExUDAwWHhLNGJR?oc=5",
-   "date_pub": "2026-07-08",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNUtDN0lBdE1wOWNxT1dEVjJiWEY4UVBLSGx3dm1BWXlyejRGUTVaWTUzLTItdlYzWWxfMlFWVnZ3UDBGOUR2V2gyUFVFLVZRS1piemlhRnVteFNDVHpNYW8zQXBSODlWUlJOZzJiZlM4S25fNXhqSTdCREJILXNDMDFXMllqMHlwN1ZBYXdqc0pzQUxlcnJ0REhlN3Z3aHA1Y19ldkxkYWtDMTFaX1hRbFRNRVRYNXpZeE05d1ExbEhUWkVkeGZMOE5R?oc=5",
+   "date_pub": "2026-10-25",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 151 jours (limite : 30)"
+   "raison": "publié il y a 43 jours (limite : 30)"
   },
   {
    "titre": "Data centers et IA face à la pénurie de main-d’œuvre - DCmag",
@@ -1951,31 +1924,13 @@
    "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
   },
   {
-   "titre": "Coûts de construction | Intelligence artificielle, économies réelles ? - La Presse",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT3FZYXVUb2p1TFZVVlRDemwxSW04d1V5bVlma2htcHpPeWRfb1JoV3hIdlp1UVppM0tlMTg0NERSZ3h5blp6WWxqa2RvM1FnVUxaWk9Za0VjRzE2cGJCdk9WYzdkQmRIdWtVV2dSZS02Sm1RcEFCbDFLdHY5M3VoRmxiSGUwUnJPX2pPNzJHNEEwSEhHRVJXRHppSjdMZjAxR2NZUnN5UEUySkwxZ2FxeGc3Yw?oc=5",
-   "date_pub": "2026-09-17",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 80 jours (limite : 30)"
-  },
-  {
-   "titre": "Nvidia va co-développer des robots IA pour la construction navale au Japon - Le Figaro",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaGVUalRkSUpFMEpOb0w0R2pSNGFLdTlodkVzZ0xYLXY3WkgzdlNYM3ZoQ3RTSWlXZXhhTmJWODJPcnB3TnZ0Q010ZHZpYnVWY25QZkVJQ3JCUUE1d1JsZXhuUDh4dy1fZ1BkcTVUVkZYdHR5YUFGcTN6RFRNSXlVTjhCeUFGSi1ucG9HRHpIS1d2N1FkdWNqSVQ4T0xkcFdTcEg4RkJZUE94N1NqSFdWVHZRZHpOMVBxSHQ5NTNoXy1xZmc?oc=5",
-   "date_pub": "2026-07-16",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 143 jours (limite : 30)"
-  },
-  {
    "titre": "Un collectif dépose un recours pour empêcher la construction d'un supercalculateur dédié à l'intelligence artificielle dans la Drôme - France 3 Régions",
    "source": "Google Actualités (FR)",
    "lien": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOODY1ejhKb3FPQllmRHpnZ1VYeFpzUkluQktPT1VtRG1FT2dCWFMxN2N1X2xPdWpyVnhxSVN1TnB1ZWoxay1JWlBzVTNHNVRrR1pKWDM3WVdsZ29WcldKRTBSWXV6aWdqRlRsWnRYUU5SM1MwWlIwd3A0MWkzQmlLZmxiaTZfTFdHU2p1b1hWMGVLWDFheVlNb2N6SVNUWXZ4YWJhRzlBSWR4aFI5d0JjVFhEUkVfblZSRVBLaV9lUHRHaWRnZ3pTT2UzLS1Oa2ZZaXRFejN1by1PaGxra0R3N0xjN2tjc195VlBoaGZrRXUxTUVpbzZyMUhEd2ljdmdvb2ppU0JybXAtSW90eFJBZEd6aTVTQVNMZko2RmhwTzItTjV3d2FyQ0lZeElwSTgzWnpuQWtvZlRLRjd0U1lzNw?oc=5",
    "date_pub": "2026-07-03",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 156 jours (limite : 30)"
+   "raison": "publié il y a 157 jours (limite : 30)"
   },
   {
    "titre": "ITS Group formalise une offre d’accompagnement à la construction de plateformes IA souveraines - ChannelNews",
@@ -1984,7 +1939,7 @@
    "date_pub": "2026-09-28",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 69 jours (limite : 30)"
+   "raison": "publié il y a 70 jours (limite : 30)"
   },
   {
    "titre": "Cloud et IA, un nouveau cadre européen de souveraineté en construction - DSIH",
@@ -1993,16 +1948,7 @@
    "date_pub": "2026-09-01",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 96 jours (limite : 30)"
-  },
-  {
-   "titre": "Equinix, Google, Microsoft... Ces maîtres d’ouvrage sont engagés dans une course effrénée en vue de bâtir d’immenses data centers dédiés à l’intelligence artificielle - Le Moniteur",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPcXNhOVBuMmNUR0RLZ3NtZW02TkJUelRNckwxTXVfOWRLUGt3eTZzd0FSVDdBYTJfMEFkdmdvRi1BbFhZazJrNnB0a1FJMDNXV01zSUpNZ3hLdEJLcWhjc2NyYWQ3VlpPUkZSaEoxMHNWOW0zeDZCV3hCNnFhOGJLc1F6Y2tpRFJPZV9vdGNpMFQxdlI3VjlNak5WRlVla2tSbjBwQXlPdlFnR1Vqa0NUMXN2MUlCVmppaXRrdm55eHpxMmREc1hQSXZDM0VJbmNBbTZCUWNFREFEV1RrZjlZY3dvRXZISTNhRDdWYnNITGpJUlRxUUd1RlEtNHNyWVJOWkVaVFFTd2o2TENpSW9UaWRDRmNjejJfdHZMQllORGlzdDJxNEJqcTdCNUJtNlRJR284MUxBWmhTVXFQcl9fSWYxOUxGU2NXaVRETHljQ0pEbjVHQXhVVnQ3enQxYzlDN1hvd0NEbUc?oc=5",
-   "date_pub": "2026-09-22",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 75 jours (limite : 30)"
+   "raison": "publié il y a 97 jours (limite : 30)"
   },
   {
    "titre": "\"On essaie de protéger nos données avec des versions d'IA internes\" (Bouygues Construction) - Batiactu",
@@ -2011,7 +1957,16 @@
    "date_pub": "2026-10-29",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 38 jours (limite : 30)"
+   "raison": "publié il y a 39 jours (limite : 30)"
+  },
+  {
+   "titre": "En Allemagne, Nvidia envisage de convertir d'anciennes centrales nucléaires en immenses centres de données dédiés à l'IA pour réduire les coûts et les délais de construction - Science et vie",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVM0MjRpNzN0U1NCaEZEbndqemkwM2x2Zlp5SWpFWmw5Q3BiejY4eWpWVDZIa0RiZ3F5cVktNURqaTI2YUo1aFlkU1VKNXRXUHpOWExLcHE5aUEteVJURkpEaWNjNDlCb18xVWVMUXg5X3pwWmVDYU10ejFjOVNyMURiYlMzdXYyRkVXamtUQ3BQbGl0cFp5QmFkZVg2RXhZeDFXOEl1Rmo0aXJTMV9ibDMzd2lTd2hoYnVidzJveUVURnF5UnVucXAzVXZNSzhyS19nSkc0WlBJR3hiUEhOOF95REE1MV9NdS1WZVJtZmkxaXJLTkFXLUlyWXREcDZqdWlyRkJJWVpjZm1KTDgwRDR2b2tWSXVhWVlpWE5WUnlLdzBOOWRQNzk0ejR1MmhqbjlfR296Z3RObWdTaVljcldsc2VxQWxJbWNBNHFPTQ?oc=5",
+   "date_pub": "2026-10-29",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 39 jours (limite : 30)"
   },
   {
    "titre": "IA : L’Etat de New York bloque la construction des data centers pendant un an, une première aux Etats-Unis - La Relève et La Peste",
@@ -2020,7 +1975,43 @@
    "date_pub": "2026-07-16",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 143 jours (limite : 30)"
+   "raison": "publié il y a 144 jours (limite : 30)"
+  },
+  {
+   "titre": "L’éditeur Nemetschek renforce l’intelligence artificielle de ses nouvelles offres logicielles et mise sur une IA ouverte et interconnectée avec une variété d’outils - Le Moniteur",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNUlpFRmRRY3NscVpuYmlWbVozQXB4VXk1SWNBUGRPSEVwYzQ5V244UHdybVoyTmljQjQ0d2xlRWEzMU5qeGZVZ2oyR0xPb3JNTUxIR2ZWSFY3UWJkVHpJb0pmdnNkTV9zVDE1Y29ERDY5RDJxUExMcXh5eHpBT1Z1ZHh2bTdzXzgzRkZyMUdlTXB6OTFmcGwyQ1dxTjFsNlRZWnFPZ3p2cmlLa2duRXR1MHhLcjJ1dm01Y0NhanF6ZUtzS0VEck5Ydi1oaC1OVEMzRFR2OG85T0V2TDlkaHFSenhkWGJ0Y1prMDhfMGVobHM5NnpIV1NUd2ZQZ0ZsZ3RCTEJUb3hlQi02Q3hPZVRJM2xsRWFEOUIySlkzWVVhRTZGcmNvV0ZIdm5NUGFFMUU3NXRCSWV6ZzdSWUlXWEJPSU41bmEySDBoYjRCRXowRVlPWmtNZTl6MWxyY3gtMHd3aTNhR0NUTUFJZGs5elJfMA?oc=5",
+   "date_pub": "2026-11-03",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 34 jours (limite : 30)"
+  },
+  {
+   "titre": "Equinix, Google, Microsoft... Ces maîtres d’ouvrage sont engagés dans une course effrénée en vue de bâtir d’immenses data centers dédiés à l’intelligence artificielle - Le Moniteur",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPcXNhOVBuMmNUR0RLZ3NtZW02TkJUelRNckwxTXVfOWRLUGt3eTZzd0FSVDdBYTJfMEFkdmdvRi1BbFhZazJrNnB0a1FJMDNXV01zSUpNZ3hLdEJLcWhjc2NyYWQ3VlpPUkZSaEoxMHNWOW0zeDZCV3hCNnFhOGJLc1F6Y2tpRFJPZV9vdGNpMFQxdlI3VjlNak5WRlVla2tSbjBwQXlPdlFnR1Vqa0NUMXN2MUlCVmppaXRrdm55eHpxMmREc1hQSXZDM0VJbmNBbTZCUWNFREFEV1RrZjlZY3dvRXZISTNhRDdWYnNITGpJUlRxUUd1RlEtNHNyWVJOWkVaVFFTd2o2TENpSW9UaWRDRmNjejJfdHZMQllORGlzdDJxNEJqcTdCNUJtNlRJR284MUxBWmhTVXFQcl9fSWYxOUxGU2NXaVRETHljQ0pEbjVHQXhVVnQ3enQxYzlDN1hvd0NEbUc?oc=5",
+   "date_pub": "2026-09-22",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 76 jours (limite : 30)"
+  },
+  {
+   "titre": "Vienne Condrieu Agglomération : la construction d'un grand data center IA de la société Eclairion à Loire-sur-Rhône prévue pour 2028/2030 - Vivre villes",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNcGhpdmdOdk13LTRHZkphSGZ0ZnVmR2hSSEZEM1BRV3drSmtYV25PSFk2YU5WZWV3a01HSHVlRkptX2YwbGI0TFdFYmxoR3hPMkFDNnlXM2FqbE53Q2NxRGdOOUY5Q1FNQVp4TVV5THg3a2RRWEhqd1NoQXNsYWstVklUYS1HbkVQYllYM0pOZWl6N1loSVRlcU0tRzNJSExQSEFyQlFELXc1eUJGbHMxVXhTdDZMWmd0dG9IalBaZXR0RU5nZ0ZiaXRqa2lyNnlkT051bFlqeFBhcjE5Y1pSWmV2OGMzX3dwSXR3ODlzbFZWUlhIZnRpaUVtTzBqcmtWSWpQeWdXZTluTmNtNk03Q0MzTTBzaVQ3?oc=5",
+   "date_pub": "2026-11-09",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
+  },
+  {
+   "titre": "Intelligence artificielle : aux Rencontres du négoce 2026, les clés pour transformer l’essai dans le négoce - Le Moniteur",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQ1VBbHY5R0RaZllySTJtekNjTW11WTJWUjZ4REVLcHVYY0wzZHNhMWlaQnV2OF9wZ1lQdzlFRUQ1d1BzeWtxZHdoYUdpb0ZnLTRwM01kUm1obkJMeTVLMkd1cklYLVVnTFBqY09YdWNlT0s1b1hXSC13c0pzc1pybFV1TFE3dWVNYzd3clRBX2llaXJ3SUw3cVhtNlg3WWlQREkwcW13UkFPQmVxczloaHpIV3BvamFEYWNwclFvVzNUOVFNYVhObjFDQjVNQ1JTWmhEMEs2ZnlITm51TEZESUJWMjRGaWU4dE9xOEkyMGN3WWJIZW43cVhyYnY?oc=5",
+   "date_pub": "2026-06-03",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 187 jours (limite : 30)"
   },
   {
    "titre": "IA en génie mécanique : définition, exemples & tendances | KLOEPFEL by EPSA - Kloepfel Consulting",
@@ -2032,31 +2023,13 @@
    "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
   },
   {
-   "titre": "Google : début de la construction d'un immense centre d'IA en Inde - CB News",
+   "titre": "Coûts de construction | Intelligence artificielle, économies réelles ? - La Presse",
    "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6ZnppeHBaUXBIZ0pwdzF4czlRV1Y2eThNWXd6MEZGOEEtaUJ0UFpUT254eGFyRXNPR0pLdGlrdDJnY0VCWVhMTkFUUm1vS1IxSUlRSFJUWDVaQnREY1BLZW0xTWpiVWcxbFdPeE85OEgxQTNwWGpjYWxtUHM1Zw?oc=5",
-   "date_pub": "2026-04-28",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT3FZYXVUb2p1TFZVVlRDemwxSW04d1V5bVlma2htcHpPeWRfb1JoV3hIdlp1UVppM0tlMTg0NERSZ3h5blp6WWxqa2RvM1FnVUxaWk9Za0VjRzE2cGJCdk9WYzdkQmRIdWtVV2dSZS02Sm1RcEFCbDFLdHY5M3VoRmxiSGUwUnJPX2pPNzJHNEEwSEhHRVJXRHppSjdMZjAxR2NZUnN5UEUySkwxZ2FxeGc3Yw?oc=5",
+   "date_pub": "2026-09-17",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 222 jours (limite : 30)"
-  },
-  {
-   "titre": "Intelligence artificielle : aux Rencontres du négoce 2026, les clés pour transformer l’essai dans le négoce - Le Moniteur",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQ1VBbHY5R0RaZllySTJtekNjTW11WTJWUjZ4REVLcHVYY0wzZHNhMWlaQnV2OF9wZ1lQdzlFRUQ1d1BzeWtxZHdoYUdpb0ZnLTRwM01kUm1obkJMeTVLMkd1cklYLVVnTFBqY09YdWNlT0s1b1hXSC13c0pzc1pybFV1TFE3dWVNYzd3clRBX2llaXJ3SUw3cVhtNlg3WWlQREkwcW13UkFPQmVxczloaHpIV3BvamFEYWNwclFvVzNUOVFNYVhObjFDQjVNQ1JTWmhEMEs2ZnlITm51TEZESUJWMjRGaWU4dE9xOEkyMGN3WWJIZW43cVhyYnY?oc=5",
-   "date_pub": "2026-06-03",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 186 jours (limite : 30)"
-  },
-  {
-   "titre": "Aux Etats-Unis, Caterpillar collabore avec FieldAI pour développer l’intelligence artificielle physique sur les chantiers et dans les usines - Le Moniteur",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQc0MxNXdSd2xydHdyNXZkdlJSUG5yVmV0RmluQ25CUXVGVlp5Yzc2Q3FmbWJBNEdabXptV3RWb0VEMXpuR05hUG5FNWpkTXhnX3RNU3ZDSXBPeUhGdlByQV9NdWFOYVJ1dDFqTDRZS0thOF9yZ29DX3VZN2pGYmtpYU1WRnlnVDZZWjUwSEVTX0RLMVpBc1NBekZSLVMtd25MWDRaTGxDSUZfSV9mRnRqN3MxZkRIalRCUDRzTHVhM2VUYVhlb0xRaE9FYVo4UlJTMFdiVm5LbU94aWV0dERLd3A2MHo1WFI4NnVuUzVJcGVxNGhaazdyWWtkaDF5bWg1QlhpT1pEeEtnQlFPUmxqanBwVDlHUktCaXpSb0k1RmJPVVp1cjdCUDNrcERYaG1GMEt0SHVXVFN3cEU?oc=5",
-   "date_pub": "2026-10-23",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 44 jours (limite : 30)"
+   "raison": "publié il y a 81 jours (limite : 30)"
   },
   {
    "titre": "TRACKUNIT : \"Dans la construction, ce ne sont pas les données qui manquent, c'est la capacité à les actionner\" - BFM",
@@ -2065,7 +2038,25 @@
    "date_pub": "2026-09-16",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 81 jours (limite : 30)"
+   "raison": "publié il y a 82 jours (limite : 30)"
+  },
+  {
+   "titre": "Nvidia va co-développer des robots IA pour la construction navale au Japon - Le Figaro",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaGVUalRkSUpFMEpOb0w0R2pSNGFLdTlodkVzZ0xYLXY3WkgzdlNYM3ZoQ3RTSWlXZXhhTmJWODJPcnB3TnZ0Q010ZHZpYnVWY25QZkVJQ3JCUUE1d1JsZXhuUDh4dy1fZ1BkcTVUVkZYdHR5YUFGcTN6RFRNSXlVTjhCeUFGSi1ucG9HRHpIS1d2N1FkdWNqSVQ4T0xkcFdTcEg4RkJZUE94N1NqSFdWVHZRZHpOMVBxSHQ5NTNoXy1xZmc?oc=5",
+   "date_pub": "2026-07-16",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 144 jours (limite : 30)"
+  },
+  {
+   "titre": "Google : début de la construction d'un immense centre d'IA en Inde - CB News",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6ZnppeHBaUXBIZ0pwdzF4czlRV1Y2eThNWXd6MEZGOEEtaUJ0UFpUT254eGFyRXNPR0pLdGlrdDJnY0VCWVhMTkFUUm1vS1IxSUlRSFJUWDVaQnREY1BLZW0xTWpiVWcxbFdPeE85OEgxQTNwWGpjYWxtUHM1Zw?oc=5",
+   "date_pub": "2026-04-28",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 223 jours (limite : 30)"
   },
   {
    "titre": "L'IA devrait permettre de réduire les coûts de construction jusqu'à 20 % - Business Immo",
@@ -2074,16 +2065,16 @@
    "date_pub": "2026-09-17",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 80 jours (limite : 30)"
+   "raison": "publié il y a 81 jours (limite : 30)"
   },
   {
-   "titre": "Une firme québécoise accélère les takeoffs en construction grâce à l'intelligence artificielle - Magazine MCI",
+   "titre": "Aux Etats-Unis, Caterpillar collabore avec FieldAI pour développer l’intelligence artificielle physique sur les chantiers et dans les usines - Le Moniteur",
    "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNEVGaTNjWE9rOEprMkZZR1RaYUdFeG1DcW9TYlo0RUN5VEpqaXRZSXdxNngwMEJjVnFBVFJEZzlHTW11QmEzQVgtODZxU0VETGt2anlyY3pWOTEyYUZsQWhENlVtTm9UbGhZOC03ckR4UGxEdE5hc284YjEtSndjOTRBWFhWYTJuTDl5NFNpaF96NnMySU0wMlh6UHlFb1dQY1h6SUQ2VGRQOWNyVmN3MDhYYzVadzB3Zk1jd3F5dWdmRnFBSkMxeE5R?oc=5",
-   "date_pub": "2026-08-03",
+   "lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQc0MxNXdSd2xydHdyNXZkdlJSUG5yVmV0RmluQ25CUXVGVlp5Yzc2Q3FmbWJBNEdabXptV3RWb0VEMXpuR05hUG5FNWpkTXhnX3RNU3ZDSXBPeUhGdlByQV9NdWFOYVJ1dDFqTDRZS0thOF9yZ29DX3VZN2pGYmtpYU1WRnlnVDZZWjUwSEVTX0RLMVpBc1NBekZSLVMtd25MWDRaTGxDSUZfSV9mRnRqN3MxZkRIalRCUDRzTHVhM2VUYVhlb0xRaE9FYVo4UlJTMFdiVm5LbU94aWV0dERLd3A2MHo1WFI4NnVuUzVJcGVxNGhaazdyWWtkaDF5bWg1QlhpT1pEeEtnQlFPUmxqanBwVDlHUktCaXpSb0k1RmJPVVp1cjdCUDNrcERYaG1GMEt0SHVXVFN3cEU?oc=5",
+   "date_pub": "2026-10-23",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 125 jours (limite : 30)"
+   "raison": "publié il y a 45 jours (limite : 30)"
   },
   {
    "titre": "Construction de deux usines IA en Isère : des habitants opposés au projet, l'entreprise veut rassurer - Actu.fr",
@@ -2092,7 +2083,25 @@
    "date_pub": "2026-10-21",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 46 jours (limite : 30)"
+   "raison": "publié il y a 47 jours (limite : 30)"
+  },
+  {
+   "titre": "Etats-Unis et Chine resteront loin devant l'Europe dans la construction de centres de données (rappo... - Fortuneo",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYjRKU1pVVmN2eHlMTEdzSm5qTWpEZ3JTZXFMUmN4QllrbWoxcHA4Tl9QemdRdTVWMFJvX2ozeHhtR18tMC12UnQ5bjFrYWN1WFRVNE5uZDFlWm01bjJkbGxyblM0S19rOEx5MkNjWkR0b0NZZlAxcW1pUFAtYm9KeGNwMml0bXVNNGRQSlQ1ZkV4dWVvdVA0Sm12TzV3WFpHRzIxcmdZY1NtZFM2Ry1tWWd3bVcwa0JfOUpyZFpjbkRQN0pOc3dPZ3FYR01KczNtVTFEaU9hMG10YUpTN0k40gHkAUFVX3lxTFB1VU5ZbGJVb2J3eTFLYnVkQUFMdjgzVVBDRGtWNVhOMnVBTmxCTG1uUnhBbE5ydHNVc1h2dVFISVNRLUR5UXp5SWgxeXpVRU9xb3Q2b0xYRFZ4T2M1c3lTU0FYbk1rWVJxcUhzRXRUcjRkNTkwQkF5MFhiSGpKeG0xUUtLekdCcFRCYkdvVTItVEVGVThrdkctRkZiVExnQWp5THV0enFEWlppUkpueE5SWnN5dDRBLUtoYmxtM2hZY3hrdjZ4QWZKdHN1U2JwcXNfWVhqR193Ny1rR0ZjVGRWS0tDMQ?oc=5",
+   "date_pub": "2026-11-03",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 34 jours (limite : 30)"
+  },
+  {
+   "titre": "Une firme québécoise accélère les takeoffs en construction grâce à l'intelligence artificielle - Magazine MCI",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNEVGaTNjWE9rOEprMkZZR1RaYUdFeG1DcW9TYlo0RUN5VEpqaXRZSXdxNngwMEJjVnFBVFJEZzlHTW11QmEzQVgtODZxU0VETGt2anlyY3pWOTEyYUZsQWhENlVtTm9UbGhZOC03ckR4UGxEdE5hc284YjEtSndjOTRBWFhWYTJuTDl5NFNpaF96NnMySU0wMlh6UHlFb1dQY1h6SUQ2VGRQOWNyVmN3MDhYYzVadzB3Zk1jd3F5dWdmRnFBSkMxeE5R?oc=5",
+   "date_pub": "2026-08-03",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 126 jours (limite : 30)"
   },
   {
    "titre": "Intelligence artificielle : pourquoi la maîtrise d’œuvre doit s’inquiéter - Le Moniteur",
@@ -2101,34 +2110,7 @@
    "date_pub": "2026-03-25",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 256 jours (limite : 30)"
-  },
-  {
-   "titre": "Comment Trackunit transforme les données de construction en décisions grâce à l'AI - Databricks",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY2dtZTFxUmRUdDlXSTZaQXZKUzdGOF9WcW1CS09qaUhNbV9ZN2lPendyYXozbTR5aFR4MHhGMURRVmJKRGF5aTFhM3p0dGxacEx6bV80QWhEbTUtcExoaV9VMVZsMlU2X20zOExjcjg2ckJiSXVTOHREOFdIRjRmWm05ZG12eHotM25zblNn?oc=5",
-   "date_pub": "2026-08-28",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 100 jours (limite : 30)"
-  },
-  {
-   "titre": "Course à l’IA : Alibaba promet de déployer ses data centers comme des Lego en 100 jours chrono, tout en réduisant ses coûts de construction de plus de 10% - L'Usine Digitale",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOREZXeEUwdDBHb21MM1ZkaHpDWmx6YloxVWpyVklhU21IZmVCZjRJTnlzdF9CUG1MbEktNm5QYm5fbXQ4cjlxRUI3YTFnM08yZmtTR244LVlxNEpMaEtMTEZNNlNfQzhnVGIxTDlfMXJsTjZfY1ZQb212ZkRiUUpaNWU5OExqQS05X0laa1EzdDdobGlsZ0VEX2wwc0VLbHpKT3NEQVlCVnpjTUZWaHRKc0hrTjlaeVhqNnEzSlVZUXdFbXNhRWNGRHVkcmdtc0xfaVlpWFRDVDdhcDdLRi1pUmF1NlBCcnU0R1ZxWFB2d0RwdFZ0bnZHbXMyXzZySmEwTTRKeG8teVdxLVdfMEYwcUVjaHJCQjE1VWtYbG5mYTBEbERZWHNZSFpwSWhVZHpYZkx4TGJ1b3E0RzNwaU1KRk1PTE10VTEtcS1XbGc2U3hSNEJNcmM2cA?oc=5",
-   "date_pub": "2026-08-14",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 114 jours (limite : 30)"
-  },
-  {
-   "titre": "Dans le Nord, le groupe de BTP Lhotellier se frotte à l’intelligence artificielle pour mieux anticiper les appels d’offres - Le Moniteur",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSjhHU182Z19SODJfQjhnbTV4MW1uLWVsYnUxM3lJX1drTDNOM2ZWUDNCWk1hUjc0VlRPZWc5N0VPZ05vYXdJQ2l4QzE3c0dOU1cxRi1TTGxGZDZZbHozQjFQeWtwVjBGNWdFZHU2WFFOSHJzNnR1YWN2NFNpU0RWTGM5ZUdlMkVYa1hhVm9WeXFxeGs3SFVyazhNVWJFenhSNzhpNk01VzhMRkpiU2lLOEVDalVXb0p3X1VpSmZ0NmVOX0xRa3NtU202bw?oc=5",
-   "date_pub": "2026-10-09",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 58 jours (limite : 30)"
+   "raison": "publié il y a 257 jours (limite : 30)"
   },
   {
    "titre": "Une première aux État-Unis: l’État de New York suspend la construction de nouveaux grands centres de données et impose un moratoire - BFM",
@@ -2137,7 +2119,7 @@
    "date_pub": "2026-07-14",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 145 jours (limite : 30)"
+   "raison": "publié il y a 146 jours (limite : 30)"
   },
   {
    "titre": "BTP : Enlaye mise sur l'IA pour transformer la gestion des risques - Les Echos",
@@ -2146,7 +2128,25 @@
    "date_pub": "2026-06-19",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 170 jours (limite : 30)"
+   "raison": "publié il y a 171 jours (limite : 30)"
+  },
+  {
+   "titre": "Dans le Nord, le groupe de BTP Lhotellier se frotte à l’intelligence artificielle pour mieux anticiper les appels d’offres - Le Moniteur",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSjhHU182Z19SODJfQjhnbTV4MW1uLWVsYnUxM3lJX1drTDNOM2ZWUDNCWk1hUjc0VlRPZWc5N0VPZ05vYXdJQ2l4QzE3c0dOU1cxRi1TTGxGZDZZbHozQjFQeWtwVjBGNWdFZHU2WFFOSHJzNnR1YWN2NFNpU0RWTGM5ZUdlMkVYa1hhVm9WeXFxeGs3SFVyazhNVWJFenhSNzhpNk01VzhMRkpiU2lLOEVDalVXb0p3X1VpSmZ0NmVOX0xRa3NtU202bw?oc=5",
+   "date_pub": "2026-10-09",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 59 jours (limite : 30)"
+  },
+  {
+   "titre": "Course à l’IA : Alibaba promet de déployer ses data centers comme des Lego en 100 jours chrono, tout en réduisant ses coûts de construction de plus de 10% - L'Usine Digitale",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOREZXeEUwdDBHb21MM1ZkaHpDWmx6YloxVWpyVklhU21IZmVCZjRJTnlzdF9CUG1MbEktNm5QYm5fbXQ4cjlxRUI3YTFnM08yZmtTR244LVlxNEpMaEtMTEZNNlNfQzhnVGIxTDlfMXJsTjZfY1ZQb212ZkRiUUpaNWU5OExqQS05X0laa1EzdDdobGlsZ0VEX2wwc0VLbHpKT3NEQVlCVnpjTUZWaHRKc0hrTjlaeVhqNnEzSlVZUXdFbXNhRWNGRHVkcmdtc0xfaVlpWFRDVDdhcDdLRi1pUmF1NlBCcnU0R1ZxWFB2d0RwdFZ0bnZHbXMyXzZySmEwTTRKeG8teVdxLVdfMEYwcUVjaHJCQjE1VWtYbG5mYTBEbERZWHNZSFpwSWhVZHpYZkx4TGJ1b3E0RzNwaU1KRk1PTE10VTEtcS1XbGc2U3hSNEJNcmM2cA?oc=5",
+   "date_pub": "2026-08-14",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 115 jours (limite : 30)"
   },
   {
    "titre": "Du BIM à l’intelligence du risque : ENLAYE lève 4,25 millions d’euros - frenchweb.fr",
@@ -2155,7 +2155,7 @@
    "date_pub": "2026-06-10",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 179 jours (limite : 30)"
+   "raison": "publié il y a 180 jours (limite : 30)"
   },
   {
    "titre": "Bluebeam déploie son IA Bluebeam Max pour la construction et le BTP - Batiweb",
@@ -2164,7 +2164,16 @@
    "date_pub": "2026-05-26",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 194 jours (limite : 30)"
+   "raison": "publié il y a 195 jours (limite : 30)"
+  },
+  {
+   "titre": "À Amsterdam, le chantier d’un data center occupé par des manifestants anti-IA - Courrier international",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWDVNTWZEMldnS2xPTXNSLTV6VnlzWWdoNnQ4elcydHRUbnlicEFFc19EVWtsWHdmejhSS1ROUHYtZWtFYVQ2a3gxd0NCOHlXSy03a2RRT0htMnNfUFI4Q0FCdl9rU2dDWlNrOEhjOEZvN04teklXbVFnTFJEN21HS2FHT1RORmJLSl9UbFgxWXQzZE1zMkNqRTJJMTREeEktMk8wTkptZ1JwQ0F1OGg1QXJzVDgxaUljRzVtYlBTZGxGNGdiaENmT1dmVEpQUkVBME1PQQ?oc=5",
+   "date_pub": "2026-11-06",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 31 jours (limite : 30)"
   },
   {
    "titre": "Le Moniteur lance M+, l’agent IA expert des projets de construction - Le Moniteur",
@@ -2173,16 +2182,7 @@
    "date_pub": "2026-02-24",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 285 jours (limite : 30)"
-  },
-  {
-   "titre": "Quand l’exécution d’un permis de construire un centre de données dédié à l’intelligence artificielle est suspendue pour absence d’étude d’impact - Le Moniteur",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPMTNvalJMd3d5NlhfTko2MjR4ZVFuWGxVQm9RMUV0NWRNRE1BVWlyRFFDODBScHRzYWhmUmZibVVkeFB5OW1GeDBpaWcyaDR0RU8zbUxVTm9ETU85WkduV0d4S3gxeWRHSWFuX3ZzM0JfS2JobTN3UnFsblVRQU1iY1VXX2x1VXByRnMwOWVxSUJTMGhrdXlnM2lrdktrQy1Ta25HLThIVnZNUWRCNmZRVnUyRGQybHAxWGZjaXVkNWk1RzRrZDV1TG1mY3lnUFl0MEs4Ym1lNDdNSl8ySXRpMXI2ZGhkZXFlRFI5ZVZGN0dlYUUzVGtvVklNTmJhN0JEaHJCWWJ0SjI0cl83MGNsbFgzOFZBLTZhbmZ3TFFNNHRIem9ZdzlQTFU2N2xhU0hnaGcybXpTSHdVSnN5cHFkTzFBdDRCYUl6YV9UeGVybl9lZTg?oc=5",
-   "date_pub": "2026-09-21",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 76 jours (limite : 30)"
+   "raison": "publié il y a 286 jours (limite : 30)"
   },
   {
    "titre": "Buildots, une plateforme israélienne de construction basée sur l'IA, lève 130 millions de dollars - Boursorama",
@@ -2191,16 +2191,7 @@
    "date_pub": "2026-09-14",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 83 jours (limite : 30)"
-  },
-  {
-   "titre": "Timber Carbon introduit l’intelligence artificielle dans la décarbonation - Batimag",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVE1GT1BRbTRId2MydTdDU2lYVGRGVjc3RGRiVjB0N1FNb3NVYVNZdWNsSjllOURFT09nQUowOWxMOHR5S0dJbExlT0VwV2JTbW9rQUtpcWNSdVVGQ180SmFuYTNIMEFPbUkzUmp5VXBhdzdZSTVVaUlWRmpaM0VpRTMzTDA0dkduYVBSaWdETV84OERUOFJ5RUl4X0QwTncwWmlHLXJ0clUtUHktRTlmX1JmV1pkNzhwaDZVVW5VTUt2SXc?oc=5",
-   "date_pub": "2026-10-21",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 46 jours (limite : 30)"
+   "raison": "publié il y a 84 jours (limite : 30)"
   },
   {
    "titre": "Cette usine située en Maine-et-Loire décroche un projet d'intelligence artificielle européen de 388 millions d'euros - Actu.fr",
@@ -2209,16 +2200,16 @@
    "date_pub": "2026-08-31",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 97 jours (limite : 30)"
+   "raison": "publié il y a 98 jours (limite : 30)"
   },
   {
-   "titre": "« Un non-sens écologique » : l’Île-de-France va accueillir un datacenter IA géant, les militants se mobilisent - Presse-citron",
+   "titre": "OpenAI s'allie au géant indien Tata pour la construction d'un vaste data center - Les Echos",
    "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYlFrSzdkY2tmT0l1R2diS2phclAtQllEZDg5NWl6TWY5MFNqSUQyUmRVMzBwQ3dSalh2TEhfZUN0a0VwanVOWlZiTFotYzF5dW9xNDQ0TjJrczZwSVB2Mm5aSXlPeHRja2ZwdnBNY2JPOWE3M21BemJuc0VBUzBmcXB5X1JwWnJ4UlBpRUxrOFJnYy1KUHV0VEExQzRwdWJJZjk5NjVBMUhUQmdyMlNURl9tdXE1WDZKclJnRDcyRjgxVDJSV2VVdWZrbVlfUQ?oc=5",
-   "date_pub": "2026-08-28",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ1hHVUx4cWZlZWNlM1Q4ZmRKVkJBOG4ySDZVa1RyaWhqc0Y5YWFEQXplcmItWVJ3YXd3LWZHUnVOaXNQX1FHSS02TmpsOHV1amhweFZwODJaX0NLNW9ldWs0ZWFLRFk1YjMyd0hsVlRFMlcyTTJmV0Q0SFR2N2VQZWtMUnZhb3VqZ0w0WHNDcmkzUFhES2FkeG4yZDNLdzR4LXpoWjA1a1MzWWNCdFF5ZmVCSndmZEhQcGs2N3ltQ3V3NDRaazFjaTNLeDBKMEZ6cmNpYm1OUWhCeUsxaGJGdA?oc=5",
+   "date_pub": "2026-02-19",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 100 jours (limite : 30)"
+   "raison": "publié il y a 291 jours (limite : 30)"
   },
   {
    "titre": "Comment Saint-Gobain utilise-t-il l'intelligence artificielle ? - Batiactu",
@@ -2227,16 +2218,7 @@
    "date_pub": "2026-09-02",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 95 jours (limite : 30)"
-  },
-  {
-   "titre": "Etats-Unis : comment le boom de l’IA rend l’économie américaine méconnaissable - l'Opinion",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLV94UXpUZE42YjhHbmQ3eUwxbm55RjQ1cWVlcENkaG1rTmVTZUpQN0NjclBHcmtjVENNRmN2cmlrbG9tZThXQWRsazQ2WU15enZOLUZFLVlycFYtR3pkNTNoQ3ZRQk1FTVQ4Sk9aS0tMSjV0RHc5ZGFibjh4dHAwMERRZzZxYXVjNEhFLWp1TXdfLU1fYVRiWUd1eHozamdlYzQw?oc=5",
-   "date_pub": "2026-08-04",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 124 jours (limite : 30)"
+   "raison": "publié il y a 96 jours (limite : 30)"
   },
   {
    "titre": "L'Etat de New York met en pause la construction de centres de données, une première aux Etats-Unis - franceinfo",
@@ -2245,25 +2227,7 @@
    "date_pub": "2026-07-14",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 145 jours (limite : 30)"
-  },
-  {
-   "titre": "Stéphane Buffat (Renault) : « L’IA va nécessiter une construction rigoureuse » - ITforBusiness.fr",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUlY3QkhwdmloTXcxYUoxbHlHdjlsb1I2QnQxZzNLTWNMRGsxYWw1bjl5eXRSaUtlMG5vOU81TG5CejdXNlRka2M1bXFEY29ObHp5WXd3ZnNqWkM5QW56cmFKTDFUcnZuZnh2Q2QwUmszN2ZSc0ZFTXoxcjVUTnFsdzc4cXJSdWJzbk5JSTI2MDA3R1lrNDZBV0NkbkxTOTBwRlJxWms2RGI?oc=5",
-   "date_pub": "2026-07-14",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 145 jours (limite : 30)"
-  },
-  {
-   "titre": "Intelligence artificielle : au G20, Mark Zuckerberg et Elon Musk plaident pour le développement des centres de données - Sud Ouest",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNaVo2OWRWcm1RRDhYQ1hRN2RhUnFBRDM5TVVreXNNalV2cGpINnRGdU4xNzdPWVNST0wtVm9DbDhrMy1OWjhhSDJVTTJIQVZHb1ZQUTVhSnRFU2xVT2xtc0paSTdGME1hSG5mUWJaOFFScG5POEd1Nk5scnFQOHZLU2NVd1gtUkZOVWtZTWRoc0tnU3h6NXYtSEZvVGFPZ2Vud0h4NlFkRnNIWElXRHZBU2dwUTlwM3NUMmp1eVA4djFmX0tWRE1Ed19PVnRDSm9lMmNMbHFjMTk4S0pldjZvY0ZtSDBYYTg0Vm5DZm1hTkdFSHFEYmdwNkVOR0dXTG5QTVdnU1duWQ?oc=5",
-   "date_pub": "2026-09-02",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 95 jours (limite : 30)"
+   "raison": "publié il y a 146 jours (limite : 30)"
   },
   {
    "titre": "IA : une souveraineté technologique européenne en construction - mesinfos",
@@ -2272,34 +2236,34 @@
    "date_pub": "2026-03-18",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 263 jours (limite : 30)"
+   "raison": "publié il y a 264 jours (limite : 30)"
   },
   {
-   "titre": "Formation : comment les écoles d’ingénieurs s’organisent pour ne pas manquer le virage de l’intelligence artificielle - Le Moniteur",
+   "titre": "Intelligence artificielle : au G20, Mark Zuckerberg et Elon Musk plaident pour le développement des centres de données - Sud Ouest",
    "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQTTFwVm4xSlRhSjlhbU5EU08xb2E2aHdpbzgwMHB6TFdGNmlXaW1wSy0tWG5SRS1rSjNycE5KMWFUYXFZTDJOd0p6Q3FOWEtVRDNpZGUtYnlwNlpJSVhXcWUwR1c2MzhYdUFYdWlWcVVQcEVfTnY3cDFFZGhnakJmbDRFNTVqMmk2emtwTWQtUWxNX0VNOHdmWXM1R0hIVUx6cEtHSXh5Ujg3ay0tbHpQQWRhYUNMcGNSMTh2dEMzdEJQX1JITmRYRTZBdjduc0hLanJoR1FKUVV1RkVDUDFUcTlzXzV4QldaYk5yWXlSZ09FRDRyaDZ6UWQzUWNpNWtIc0pQbkppYnZrc2hGVzhtZHVkX2lUTDg3dUYyX1pDT2dsSlpqNDR4Tk1ibXo?oc=5",
-   "date_pub": "2026-05-21",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNaVo2OWRWcm1RRDhYQ1hRN2RhUnFBRDM5TVVreXNNalV2cGpINnRGdU4xNzdPWVNST0wtVm9DbDhrMy1OWjhhSDJVTTJIQVZHb1ZQUTVhSnRFU2xVT2xtc0paSTdGME1hSG5mUWJaOFFScG5POEd1Nk5scnFQOHZLU2NVd1gtUkZOVWtZTWRoc0tnU3h6NXYtSEZvVGFPZ2Vud0h4NlFkRnNIWElXRHZBU2dwUTlwM3NUMmp1eVA4djFmX0tWRE1Ed19PVnRDSm9lMmNMbHFjMTk4S0pldjZvY0ZtSDBYYTg0Vm5DZm1hTkdFSHFEYmdwNkVOR0dXTG5QTVdnU1duWQ?oc=5",
+   "date_pub": "2026-09-02",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 199 jours (limite : 30)"
+   "raison": "publié il y a 96 jours (limite : 30)"
   },
   {
-   "titre": "Etats-Unis et Chine resteront loin devant l'Europe dans la construction de centres de données (rapport) - TradingView",
+   "titre": "Timber Carbon introduit l’intelligence artificielle dans la décarbonation - Batimag",
    "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjR0hFZlJaX21aNk1DSzBxTnRvaTktS2ZqRFFrTlVIY1FIMzdPWFVfN2xwVm12UEFEdEx4cTFlMFFXdVh5VXkxR0s4MV9obWQtcWdPSjNMeXlxMTR0NjcxUVRR?oc=5",
-   "date_pub": "2026-11-03",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVE1GT1BRbTRId2MydTdDU2lYVGRGVjc3RGRiVjB0N1FNb3NVYVNZdWNsSjllOURFT09nQUowOWxMOHR5S0dJbExlT0VwV2JTbW9rQUtpcWNSdVVGQ180SmFuYTNIMEFPbUkzUmp5VXBhdzdZSTVVaUlWRmpaM0VpRTMzTDA0dkduYVBSaWdETV84OERUOFJ5RUl4X0QwTncwWmlHLXJ0clUtUHktRTlmX1JmV1pkNzhwaDZVVW5VTUt2SXc?oc=5",
+   "date_pub": "2026-10-21",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 33 jours (limite : 30)"
+   "raison": "publié il y a 47 jours (limite : 30)"
   },
   {
-   "titre": "L’Égypte prévoit avec Nvidia la construction d’un centre de données d’IA d’un milliard de $ - The Times of Israël",
+   "titre": "Etats-Unis : comment le boom de l’IA rend l’économie américaine méconnaissable - l'Opinion",
    "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMzNVU1lua09weXAteUt1VGU4dVpiUmtxMjFFeEgwUF9CQlMzblFBZTFadzVtUGg1S1lQMjdldTBKOUVOVEFNWUhEa01nQkpIbWRxVkt2Ml9CcnRnUDU3V1JHTGFSXzhBOWdzRl9oeGhGenlHeG1WWjBRMzI1QWJNajZQUkVsU1hsSmFpazF2YTM4V1R5RS1uMDNTcnF4NWNwaFMtVUxnMUJQQXZqV1VIUTAxX2ppd9IBuwFBVV95cUxOcnVUdmd1d2g2SnZ5ZUhicFhOVjVYRE1qenZQcG9CQTVILVpPdWlqb0ZxYWJESTdwWFI2bm5GWTRTczVwRGFXM0tna2NzZzc1N05iaHZzTUY3enJIVmVVYnlMcEVEWmhrM05MbFIyaUl4V0N1alpianJidkg3djFWa2VjUllvLWkyaGpyT3JEMFVnR1Jhak1uV0tlbDNLZU8yM1dCc1lPQWQycTBhcWJxOGFhSnlIMlJsSGdv?oc=5",
-   "date_pub": "2026-09-09",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLV94UXpUZE42YjhHbmQ3eUwxbm55RjQ1cWVlcENkaG1rTmVTZUpQN0NjclBHcmtjVENNRmN2cmlrbG9tZThXQWRsazQ2WU15enZOLUZFLVlycFYtR3pkNTNoQ3ZRQk1FTVQ4Sk9aS0tMSjV0RHc5ZGFibjh4dHAwMERRZzZxYXVjNEhFLWp1TXdfLU1fYVRiWUd1eHozamdlYzQw?oc=5",
+   "date_pub": "2026-08-04",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 88 jours (limite : 30)"
+   "raison": "publié il y a 125 jours (limite : 30)"
   },
   {
    "titre": "Mark Zuckerberg assure que l’IA ne va pas faire disparaître la majorité des emplois - Siècle Digital",
@@ -2308,7 +2272,25 @@
    "date_pub": "2026-08-11",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 117 jours (limite : 30)"
+   "raison": "publié il y a 118 jours (limite : 30)"
+  },
+  {
+   "titre": "Formation : comment les écoles d’ingénieurs s’organisent pour ne pas manquer le virage de l’intelligence artificielle - Le Moniteur",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQTTFwVm4xSlRhSjlhbU5EU08xb2E2aHdpbzgwMHB6TFdGNmlXaW1wSy0tWG5SRS1rSjNycE5KMWFUYXFZTDJOd0p6Q3FOWEtVRDNpZGUtYnlwNlpJSVhXcWUwR1c2MzhYdUFYdWlWcVVQcEVfTnY3cDFFZGhnakJmbDRFNTVqMmk2emtwTWQtUWxNX0VNOHdmWXM1R0hIVUx6cEtHSXh5Ujg3ay0tbHpQQWRhYUNMcGNSMTh2dEMzdEJQX1JITmRYRTZBdjduc0hLanJoR1FKUVV1RkVDUDFUcTlzXzV4QldaYk5yWXlSZ09FRDRyaDZ6UWQzUWNpNWtIc0pQbkppYnZrc2hGVzhtZHVkX2lUTDg3dUYyX1pDT2dsSlpqNDR4Tk1ibXo?oc=5",
+   "date_pub": "2026-05-21",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 200 jours (limite : 30)"
+  },
+  {
+   "titre": "Quand l’exécution d’un permis de construire un centre de données dédié à l’intelligence artificielle est suspendue pour absence d’étude d’impact - Le Moniteur",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPMTNvalJMd3d5NlhfTko2MjR4ZVFuWGxVQm9RMUV0NWRNRE1BVWlyRFFDODBScHRzYWhmUmZibVVkeFB5OW1GeDBpaWcyaDR0RU8zbUxVTm9ETU85WkduV0d4S3gxeWRHSWFuX3ZzM0JfS2JobTN3UnFsblVRQU1iY1VXX2x1VXByRnMwOWVxSUJTMGhrdXlnM2lrdktrQy1Ta25HLThIVnZNUWRCNmZRVnUyRGQybHAxWGZjaXVkNWk1RzRrZDV1TG1mY3lnUFl0MEs4Ym1lNDdNSl8ySXRpMXI2ZGhkZXFlRFI5ZVZGN0dlYUUzVGtvVklNTmJhN0JEaHJCWWJ0SjI0cl83MGNsbFgzOFZBLTZhbmZ3TFFNNHRIem9ZdzlQTFU2N2xhU0hnaGcybXpTSHdVSnN5cHFkTzFBdDRCYUl6YV9UeGVybl9lZTg?oc=5",
+   "date_pub": "2026-09-21",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 77 jours (limite : 30)"
   },
   {
    "titre": "Appel à candidatures : la Région Île-de-France lance la DSP pour un Tiers-Lieu dédié à l'Intelligence Artificielle à Paris - ActuIA",
@@ -2317,16 +2299,7 @@
    "date_pub": "2026-03-19",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 262 jours (limite : 30)"
-  },
-  {
-   "titre": "Chaîne d’approvisionnement BTP : quel rôle pour l’IA ? - Batiweb",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMEJpODh2ZVhMVUdfZjVsSjRfbFY4OEVaeC1zZ1JsMW0yY29ZZ1E0X3pkYkxwVE03S2VvMnowQ0dYWmExQjNMcW84RzkxeDJYaDh3ZGdMNWpYWGJLcTNZNkVETi1udFhxVVFNU1N3cUQ3M21wVXQ2YzlJUTVTdVpQRk1HRTlXRVk?oc=5",
-   "date_pub": "2026-09-16",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 81 jours (limite : 30)"
+   "raison": "publié il y a 263 jours (limite : 30)"
   },
   {
    "titre": "Google poursuit la construction de sa forteresse cyber dopée à l’IA générative avec Gemini 3.8 Flash Cyber - L'Usine Digitale",
@@ -2335,7 +2308,25 @@
    "date_pub": "2026-09-03",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 94 jours (limite : 30)"
+   "raison": "publié il y a 95 jours (limite : 30)"
+  },
+  {
+   "titre": "« Un non-sens écologique » : l’Île-de-France va accueillir un datacenter IA géant, les militants se mobilisent - Presse-citron",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYlFrSzdkY2tmT0l1R2diS2phclAtQllEZDg5NWl6TWY5MFNqSUQyUmRVMzBwQ3dSalh2TEhfZUN0a0VwanVOWlZiTFotYzF5dW9xNDQ0TjJrczZwSVB2Mm5aSXlPeHRja2ZwdnBNY2JPOWE3M21BemJuc0VBUzBmcXB5X1JwWnJ4UlBpRUxrOFJnYy1KUHV0VEExQzRwdWJJZjk5NjVBMUhUQmdyMlNURl9tdXE1WDZKclJnRDcyRjgxVDJSV2VVdWZrbVlfUQ?oc=5",
+   "date_pub": "2026-08-28",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 101 jours (limite : 30)"
+  },
+  {
+   "titre": "Chaîne d’approvisionnement BTP : quel rôle pour l’IA ? - Batiweb",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMEJpODh2ZVhMVUdfZjVsSjRfbFY4OEVaeC1zZ1JsMW0yY29ZZ1E0X3pkYkxwVE03S2VvMnowQ0dYWmExQjNMcW84RzkxeDJYaDh3ZGdMNWpYWGJLcTNZNkVETi1udFhxVVFNU1N3cUQ3M21wVXQ2YzlJUTVTdVpQRk1HRTlXRVk?oc=5",
+   "date_pub": "2026-09-16",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 82 jours (limite : 30)"
   },
   {
    "titre": "Des métiers de la construction en tête des emplois menacés par l'intelligence artificielle - Batiactu",
@@ -2344,16 +2335,7 @@
    "date_pub": "2026-03-18",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 263 jours (limite : 30)"
-  },
-  {
-   "titre": "Comment une entreprise canadienne d’IA accélère les estimations pour les entreprises de construction - BDC.ca",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSm9aVnAyVmhwQjdUbkJRUjczR3UzdHdCN1p1UldFR2toS0lxd1pZbzZCWEZiUVJ6eE9jYXB1T1k5V3hvVlRQTlctQXBleGZJX3l0NmpCb2hnX1JIOTRrRDZHekExSHU3ejFKVWlkbThsNkNJTVhfNV9GY21YazVrNzFZdF9TVUhlMTRXNE1feXNaZFRlMzBlVnlfN0JkcXZSUk9xcVZGR08ya1JHaHk0bU1PeGxsZW5HcHBVT3RLcEpEblNBM19hRWU5cmdub0lr?oc=5",
-   "date_pub": "2026-07-23",
-   "decision": "rejeté",
-   "etape": "ancien",
-   "raison": "publié il y a 136 jours (limite : 30)"
+   "raison": "publié il y a 264 jours (limite : 30)"
   },
   {
    "titre": "Babel ou Jérusalem : quelle civilisation l’IA est-elle en train de bâtir ? - RCF",
@@ -2362,16 +2344,16 @@
    "date_pub": "2026-05-27",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 193 jours (limite : 30)"
+   "raison": "publié il y a 194 jours (limite : 30)"
   },
   {
-   "titre": "Guerre en Iran, intelligence artificielle, exosquelette et maillage du territoire : les Rencontres du Négoce 2026 méditent sur la filière - Le Moniteur",
+   "titre": "Comment une entreprise canadienne d’IA accélère les estimations pour les entreprises de construction - BDC.ca",
    "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNcDhIcXlvS1dVdy1DX0RmWXlNdmI3YkZZbDl3WkhIdy0xZ1M5ZlZOZkVHN1A4cXpqMkJVVncyR2VtLV80Q09VLXF6THV4SDlWdGFyVnZyODJQQzlwdG5lcmxaYnhNQTN1eEtWYkVEOWpwWldYdXJhY0RtTHUyQ0JVaEhlTlZkOXQzMTNPN21rdUh6Q0drWE1FRFUtenVKcnVoR0QzZllseFNZMWlfY01YMlJjazJka0dsT2V4STU2ak9OLTVpczBla19BZ29CU1FBajlLbFd2YnQ4RmdQQU9mLVlReXRFSmI5MVRRS3Mzb2FBbnlWSUN6Y2Q1OUNvaGJmUUNzYUxHV1Y4Z25mRVFCRzlHOE4xcTZ4UDlKeW1kUGhscjRy?oc=5",
-   "date_pub": "2026-06-29",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSm9aVnAyVmhwQjdUbkJRUjczR3UzdHdCN1p1UldFR2toS0lxd1pZbzZCWEZiUVJ6eE9jYXB1T1k5V3hvVlRQTlctQXBleGZJX3l0NmpCb2hnX1JIOTRrRDZHekExSHU3ejFKVWlkbThsNkNJTVhfNV9GY21YazVrNzFZdF9TVUhlMTRXNE1feXNaZFRlMzBlVnlfN0JkcXZSUk9xcVZGR08ya1JHaHk0bU1PeGxsZW5HcHBVT3RLcEpEblNBM19hRWU5cmdub0lr?oc=5",
+   "date_pub": "2026-07-23",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 160 jours (limite : 30)"
+   "raison": "publié il y a 137 jours (limite : 30)"
   },
   {
    "titre": "En Allemagne, la révolution de l'IA crée de nouveaux champions en Bourse - Les Echos",
@@ -2380,7 +2362,7 @@
    "date_pub": "2026-06-12",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 177 jours (limite : 30)"
+   "raison": "publié il y a 178 jours (limite : 30)"
   },
   {
    "titre": "Un investissement record de 45 milliards d'euros pour la construction de data centers dans les Hauts-de-France - France 3 Régions",
@@ -2389,7 +2371,7 @@
    "date_pub": "2026-05-31",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 189 jours (limite : 30)"
+   "raison": "publié il y a 190 jours (limite : 30)"
   },
   {
    "titre": "“Plus de 3 GW de puissance contractualisée d’ici fin 2026″ : Comment Nebius construit son empire sur les centres de calcul taillés pour l’IA en Europe - L'Usine Digitale",
@@ -2398,7 +2380,16 @@
    "date_pub": "2026-03-31",
    "decision": "rejeté",
    "etape": "ancien",
-   "raison": "publié il y a 250 jours (limite : 30)"
+   "raison": "publié il y a 251 jours (limite : 30)"
+  },
+  {
+   "titre": "Derrière l’essor de l’intelligence artificielle, le défi environnemental des data centers - Pour la Science",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOb1N1OGYtSUhMNnRyQVJBb0FyWW85dExNWXZJY29XVjdhWjJIcFBIYUVKNF9xVGhFZUJwMW9UZmQ1ek5hQ2tGajBpWllxSUJ3LWw0Z2RxN284R3BmSG9JaENvaWpLdnhWZE1kS3ZONGNqUlh0emNoSWRHdXBXdnU4S3Z3dlFDc050WUt3LWsxZk1qN0ZWbkN2akp6RDJqWmZLZk9BNy1MSVRQa29lcGsybGk5MU1HQkk4bVVvRUpRdGxhOHk4NTFEOV9aaUlrTzQtR1d6S0lQX2dDR0haS21jcFlraW1mVEpGYndacG9pN2hSZkxnVklLdWZEZGU4QldxV3JhanNNcU5OSWxNMklmZ1BaTmF0RzV6TjJXVw?oc=5",
+   "date_pub": "2026-06-29",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 161 jours (limite : 30)"
   },
   {
    "titre": "L’IA fait vaciller les Bourses mondiales après les élections de mi-mandat - Le Devoir",
@@ -2406,8 +2397,53 @@
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeXp5OE81RWFGWXNDb3d4QjQ3dTJuOTdfSnoxVXN5RENaOHBjOE1FTDJHVm9Xa3FuMFRLZkllQ014VVBkdzdBVUxJQ01UdDNKeVRnZzJhazBmRzcyYk5XeWtHellhTTBjaHJ3dDFLLV80d044S2p3ZmQ5d3ZITUh3NFJiSUowWERVaW1VTUVIR1BVZVgtbGF1UTZ4WmdvaTBNTXRqbQ?oc=5",
    "date_pub": "2026-11-06",
    "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 31 jours (limite : 30)"
+  },
+  {
+   "titre": "Stéphane Buffat (Renault) : « L’IA va nécessiter une construction rigoureuse » - ITforBusiness.fr",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUlY3QkhwdmloTXcxYUoxbHlHdjlsb1I2QnQxZzNLTWNMRGsxYWw1bjl5eXRSaUtlMG5vOU81TG5CejdXNlRka2M1bXFEY29ObHp5WXd3ZnNqWkM5QW56cmFKTDFUcnZuZnh2Q2QwUmszN2ZSc0ZFTXoxcjVUTnFsdzc4cXJSdWJzbk5JSTI2MDA3R1lrNDZBV0NkbkxTOTBwRlJxWms2RGI?oc=5",
+   "date_pub": "2026-07-14",
+   "decision": "rejeté",
+   "etape": "ancien",
+   "raison": "publié il y a 146 jours (limite : 30)"
+  },
+  {
+   "titre": "Data centers fueled a building boom. Now it’s a fight for capital.",
+   "source": "Construction Dive",
+   "lien": "https://www.constructiondive.com/news/data-centers-fueled-building-boom-now-a-fight-for-capital/876481/",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
    "etape": "hors_sujet",
-   "raison": "parle d'IA (ia) mais aucun terme architecture/BTP"
+   "raison": "aucun terme IA ni architecture/BTP"
+  },
+  {
+   "titre": "Permitting bill will provide certainty, lower costs, industry reps say",
+   "source": "Construction Dive",
+   "lien": "https://www.constructiondive.com/news/permitting-bill-will-provide-certainty-lower-costs-industry-reps-say/876545/",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "aucun terme IA ni architecture/BTP"
+  },
+  {
+   "titre": "Construction projects move fast. Your cash and your spend need to keep up.",
+   "source": "Construction Dive",
+   "lien": "https://www.constructiondive.com/spons/construction-projects-move-fast-your-cash-and-your-spend-need-to-keep-up/875818/",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'architecture/BTP (construction project) mais aucun terme IA"
+  },
+  {
+   "titre": "What does it mean to be BIM-capable today?",
+   "source": "Construction Dive",
+   "lien": "https://www.constructiondive.com/spons/what-does-it-mean-to-be-bim-capable-today/875709/",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
+   "etape": "hors_sujet",
+   "raison": "parle d'architecture/BTP (bim) mais aucun terme IA"
   },
   {
    "titre": "Jacobs appoints new chief operating officer",
@@ -2455,64 +2491,10 @@
    "raison": "aucun terme IA ni architecture/BTP"
   },
   {
-   "titre": "Construction groups applaud passage of bipartisan permitting act",
-   "source": "Construction Dive",
-   "lien": "https://www.constructiondive.com/news/construction-groups-applaud-bipartisan-permitting-act/876211/",
-   "date_pub": "2026-12-02",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "aucun terme IA ni architecture/BTP"
-  },
-  {
-   "titre": "Contractors worry about ‘shadow AI’ use by employees",
-   "source": "Construction Dive",
-   "lien": "https://www.constructiondive.com/news/contractors-shadow-ai-employees-cybersecurity/876169/",
-   "date_pub": "2026-12-02",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "parle d'IA (ai, artificial intelligence) mais aucun terme architecture/BTP"
-  },
-  {
-   "titre": "NYC DOB wraps inspection of 167 jobsites tied to Brooklyn building collapse",
-   "source": "Construction Dive",
-   "lien": "https://www.constructiondive.com/news/nyc-dob-wraps-inspection-jobsites-brooklyn-building-collapse/876127/",
-   "date_pub": "2026-12-02",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "aucun terme IA ni architecture/BTP"
-  },
-  {
-   "titre": "Cities have leverage over data center developers, experts say",
-   "source": "Construction Dive",
-   "lien": "https://www.constructiondive.com/news/cities-have-leverage-over-data-center-developers-experts-say/876111/",
-   "date_pub": "2026-12-02",
-   "decision": "rejeté",
-   "etape": "hors_sujet",
-   "raison": "aucun terme IA ni architecture/BTP"
-  },
-  {
-   "titre": "Textual Architecture: Designing with Words in the Age of AI",
-   "source": "ArchDaily",
-   "lien": "https://www.archdaily.com/1189018/textual-architecture-designing-with-words-in-the-age-of-ai",
-   "date_pub": "2026-12-05",
-   "decision": "rejeté",
-   "etape": "doublon",
-   "raison": "lien déjà connu"
-  },
-  {
    "titre": "AI Won’t Replace Architects: It Will Reveal What Architecture Was Always For",
    "source": "Common Edge",
    "lien": "https://commonedge.org/ai-wont-replace-architects-it-will-reveal-what-architecture-was-always-for/",
    "date_pub": "2026-11-30",
-   "decision": "rejeté",
-   "etape": "doublon",
-   "raison": "lien déjà connu"
-  },
-  {
-   "titre": "AI Walks Into an Architecture Firm…",
-   "source": "Common Edge",
-   "lien": "https://commonedge.org/ai-walks-into-an-architecture-firm/",
-   "date_pub": "2026-11-11",
    "decision": "rejeté",
    "etape": "doublon",
    "raison": "lien déjà connu"
@@ -2608,15 +2590,6 @@
    "raison": "lien déjà connu"
   },
   {
-   "titre": "The Transformative Role of Artificial Intelligence in the Construction Industry and ENR General Contractors - Gallagher",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORTNHSkNvVW9Fa1N6VkVmQUw3dml1aU40U0hCZURyc3ZuVUZxRHBPeTkyX0ZzTGdMa21oOU1oOW1vdW9XMWxkZW1KTUc0Q3B4dVFJZXJRQWZUWEFVUTEzcDVkZ1RxOUt6R0Z2eXN2aG1QNVMybnljVVRLUHQwdHQzZno0eGdfMkF0ZU1KbA?oc=5",
-   "date_pub": "2026-11-18",
-   "decision": "rejeté",
-   "etape": "doublon",
-   "raison": "lien déjà connu"
-  },
-  {
    "titre": "AI in Construction: Smarter Construction Project Management - Turner Construction Company",
    "source": "Google Actualités (EN)",
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHJUc1JUa0lUc3M5ZFBremwzRGFpZS1ZTWhzUUVHQmR6QkxpVW1abUtVeGNleVlGbmc5SjZZM0tnV0gwYVEyN1RFcE1yOTJ3TlBUZFZWTkpGcjJ4ZWR4TEI5UkdudXFCbmhVNnNROUZ1NUhJM2k4aDctZDJha0FyVEs1cmxScmZpd2VmQTd6YzdtTmc4MHAtcVpTUUJPVkkydUV2ag?oc=5",
@@ -2626,10 +2599,10 @@
    "raison": "lien déjà connu"
   },
   {
-   "titre": "While global big tech companies are scrambling to build artificial intelligence (AI) infrastructure - 매일경제",
+   "titre": "Competition in artificial intelligence (AI) technology in the construction industry is shifting to a.. - 매일경제",
    "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5URTVRS2pMUzFfdGFTdm9VZDB3X0dSdVA5ZWx5ZGhSV09OZ0JOUVB3S01YWUNJTE5pNVFlQXVMMXU4bUVzeVdiSzhpVQ?oc=5",
-   "date_pub": "2026-11-28",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lai1HbTg0MmVGb1ZLRURlNy1HTFpwUllyd1ZPR2llQkJMd04wX2JvMEtldTUtQXg4RFU0eWkyZDhhR2t3TGJlM1FOcFZIWlExZm56V1FR?oc=5",
+   "date_pub": "2026-11-26",
    "decision": "rejeté",
    "etape": "doublon",
    "raison": "lien déjà connu"
@@ -2662,15 +2635,6 @@
    "raison": "lien déjà connu"
   },
   {
-   "titre": "À Amsterdam, le chantier d’un data center occupé par des manifestants anti-IA - Courrier international",
-   "source": "Google Actualités (FR)",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWDVNTWZEMldnS2xPTXNSLTV6VnlzWWdoNnQ4elcydHRUbnlicEFFc19EVWtsWHdmejhSS1ROUHYtZWtFYVQ2a3gxd0NCOHlXSy03a2RRT0htMnNfUFI4Q0FCdl9rU2dDWlNrOEhjOEZvN04teklXbVFnTFJEN21HS2FHT1RORmJLSl9UbFgxWXQzZE1zMkNqRTJJMTREeEktMk8wTkptZ1JwQ0F1OGg1QXJzVDgxaUljRzVtYlBTZGxGNGdiaENmT1dmVEpQUkVBME1PQQ?oc=5",
-   "date_pub": "2026-11-06",
-   "decision": "rejeté",
-   "etape": "doublon",
-   "raison": "lien déjà connu"
-  },
-  {
    "titre": "PME Inspiration | Surveiller son chantier à distance grâce à l’IA - La Presse",
    "source": "Google Actualités (FR)",
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSnFzbmZFU240VUN4b3JMOHkwUkczOTY2R1VSSDhhekF6d2pMeC1tbWR2YjFTRGZBdUR1WHFxSGx4WUFsV3JuakJYUmh5NTZiMjI3cVBsbDlvVDNlVjN5ZDRjeGs0RDc2Sk1LNmdpczBsQmVRN2pFUEdzTVR3VnpCdmtVZnFnTlVEUTJOLV9mcEJkNlFvc09NWV9aNGI2bHJPQTF2aWkxQ29qcHZCWmdTOFhSaFNMdw?oc=5",
@@ -2689,10 +2653,48 @@
    "raison": "lien déjà connu"
   },
   {
-   "titre": "Review finds AI 5D BIM cost reliability depends on four layers - Bioengineer.org",
-   "source": "Google Actualités (EN)",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSzlVZTBiTXdQeGNtTVhUdWVUNllzSGhGdUFMZ0JiWlJUZmNiLXc0Y2l1M29SOU9SOEJtWnJrQUp3ZXdzSlJlOEtvaGJBQklEZHliSzJfb1J0Rkp1RnpkNXpuT2E4bGtzY0FfUWZfc0Z5TVA0MHQ5V2dkdXJTZVY2YkZFR0VTTk0yUGdfckNLbTM?oc=5",
-   "date_pub": "2026-12-06",
+   "titre": "Call for Papers Dearq 51: Hyper-images",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1189917/call-for-papers-dearq-51-hyper-images",
+   "date_pub": "2026-12-07",
+   "decision": "rejeté",
+   "etape": "llm",
+   "raison": "Il s'agit d'un simple appel à contributions académiques citant brièvement l'IA parmi d'autres technologies, sans présenter d'outil ni d'application concrète pour le secteur.",
+   "methode": "LLM"
+  },
+  {
+   "titre": "MASS TALKS #6 – Where is the intelligence?",
+   "source": "ArchDaily",
+   "lien": "https://www.archdaily.com/1189913/mass-talks-number-6-where-is-the-intelligence",
+   "date_pub": "2026-12-07",
+   "decision": "retenu",
+   "etape": "retenu",
+   "raison": "article pertinent",
+   "phase": "Conception",
+   "trl": 3,
+   "score": 5.3,
+   "methode": "LLM",
+   "resume": "Cet extrait présente une conférence sur l'intégration croissante des systèmes informatiques et de l'intelligence artificielle dans la pratique architecturale. Il interroge la transformation des processus de travail ainsi que la frontière entre les outils technologiques et la pensée de l'architecte."
+  },
+  {
+   "titre": "3D gaussian splatting in construction - fundamentals and applications",
+   "source": "arXiv (IA x construction)",
+   "lien": "https://arxiv.org/abs/2612.07166v1",
+   "date_pub": "2026-12-04",
+   "decision": "retenu",
+   "etape": "retenu",
+   "raison": "article pertinent",
+   "phase": "Chantier",
+   "trl": 4,
+   "score": 6.9,
+   "methode": "LLM",
+   "resume": "Le 3D Gaussian Splatting est une technique de rendu permettant de reconstruire des scènes 3D photoréalistes et navigables en temps réel à partir de simples photos ou vidéos. Cette étude analyse son application dans le secteur du BTP, notamment pour la documentation de chantier et la conversion vers des modèles IFC, tout en soulignant ses limites de précision."
+  },
+  {
+   "titre": "Building New York City with Agents",
+   "source": "arXiv (IA x construction)",
+   "lien": "https://arxiv.org/abs/2612.07444v1",
+   "date_pub": "2026-12-03",
    "decision": "retenu",
    "etape": "retenu",
    "raison": "article pertinent",
@@ -2700,7 +2702,21 @@
    "trl": 4,
    "score": 7.0,
    "methode": "LLM",
-   "resume": "Une revue d'études montre que la fiabilité des estimations de coûts par IA dans le BIM 5D repose sur quatre niveaux d'analyse distincts. L'évaluation souligne l'importance d'une méthodologie structurée pour garantir la précision budgétaire des projets de construction."
+   "resume": "Cette recherche introduit un cadre d'agents IA capable de reconstruire des villes sous forme de jumeaux numériques 3D structurés et détaillés à partir de cartes et d'imagerie. En optimisant le transfert de compétences entre modèles, la méthode permet de générer des bâtiments complets à grande échelle tout en réduisant considérablement les coûts de calcul."
+  },
+  {
+   "titre": "LLM, data, BIM… Les nouveaux caps de la transition numérique - Les Cahiers Techniques du Bâtiment",
+   "source": "Google Actualités (FR)",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeHQwUXdUNENiaEJ4Ykd5NTZFa1VvTjBkV3dYTHk1WWtSaFd4NXRIZXBEWlhLMC1ySWdoV2xmcGhkQy1raW54aXUtWm8tS1ZCbjM1b0sxOVNId3ZJQ2tuR3hmUXE2YVNjdnFEcGczbzlIb3NmVUZfMjhOMUhNa3MxZGRsNHlpbzJhcEQ4MDNpWEZ5RGZOVlhRQTNGY0tQTXhBcDhWOVRZYjdBQmRoazdIZ3hsWmpYQlNSaFlJMF9sb2JLY01fb3VWMm5qYXpkaUg0bUZ6WDdkUXBBU0JHSC1tb0g4TW1ueE90emJyWENWMlpsOFdaV1pHcA?oc=5",
+   "date_pub": "2026-12-07",
+   "decision": "retenu",
+   "etape": "retenu",
+   "raison": "article pertinent",
+   "phase": "Conception",
+   "trl": 6,
+   "score": 6.6,
+   "methode": "LLM",
+   "resume": "Cet article des Cahiers Techniques du Bâtiment évoque les nouvelles étapes de la transition numérique dans le secteur de la construction. Il met en avant l'émergence des modèles de langage (LLM), de la gestion des données et du BIM."
   }
  ]
 }
