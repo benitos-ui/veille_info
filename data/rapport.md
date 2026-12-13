@@ -1,4 +1,4 @@
-# Veille IA × Architecture & BTP — 2026-12-12
+# Veille IA × Architecture & BTP — 2026-12-13
 
 - Articles lus : 299 · pertinents : 19 · écartés : 19 · nouvelles fiches : 0
 
