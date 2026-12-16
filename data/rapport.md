@@ -1,6 +1,11 @@
-# Veille IA × Architecture & BTP — 2026-12-15
+# Veille IA × Architecture & BTP — 2026-12-16
 
-- Articles lus : 299 · pertinents : 19 · écartés : 19 · nouvelles fiches : 0
+- Articles lus : 299 · pertinents : 19 · écartés : 18 · nouvelles fiches : 1
+
+## [OrthoCities: A Cross-City Aerial Benchmark and Height-Consistent Point Diffusion for Metric Roof Reconstruction](https://arxiv.org/abs/2612.21146v1)
+*Conception · arXiv (IA x construction) · score **6.4/10** · TRL 3/9 · analysé par : LLM*
+
+L'article présente OrthoCities, un jeu de données de référence couvrant 12 villes et près de 487 000 bâtiments pour la reconstruction 3D de toitures à partir de photos aériennes. Les auteurs introduisent également OrthoDiT, un modèle d'IA génératif par diffusion qui reconstruit avec précision la géométrie et l'élévation des toits pour alimenter les jumeaux numériques.
 
 ## Articles écartés (doublons ou hors sujet)
 
@@ -15,11 +20,10 @@
 - Building Conversational Digital Twins of Natural Ecosystems with Reactive Artificial Intelligence — lien déjà connu
 - A four-level executable validation protocol for evaluating LLM-generated topology specifications of physics-based HVAC digital twins — lien déjà connu
 - AI in Construction: Smarter Construction Project Management - Turner Construction Company — lien déjà connu
-- L’IA dans la construction en 2027 : les caméras de chantier deviennent des systèmes d’alerte précoce en cas de retard - Unite.AI — lien déjà connu
 - Hitachi Construction Machinery récompense trois start-up européennes spécialisées dans l’IA - Construction BTP — lien déjà connu
 - BTP à Paris : l'IA devient le premier levier face à la crise - Presse Agence — lien déjà connu
+- L’IA dans la construction en 2027 : les caméras de chantier deviennent des systèmes d’alerte précoce en cas de retard - Unite.AI — lien déjà connu
 - BTP 2027 : 90 % des professionnels utilisent ou envisagent l'IA, la technologie devient une priorité - Toute la Franchise — lien déjà connu
 - IA dans le BTP : l'adoption massive face à la crise économique - Presse Agence — lien déjà connu
 - De la conception aux chantiers, comment les bailleurs sociaux, les promoteurs immobiliers et les constructeurs de maisons adoptent l’intelligence artificielle - Le Moniteur — lien déjà connu
-- Survey shows significant disconnect between rate of AI adoption in construction and the controls and policies to govern use - Building Design + Construction — jugé hors sujet par le LLM : L'article évoque une étude globale sur la gouvernance et le rythme d'adoption de l'IA dans le bâtiment, sans détailler d'outil ou d'application technique spécifique.
-- OpenAI Plans to Build at Least Two New Data Centers to Support Large-Scale AI Computing Infrastructure - eu.36kr.com — jugé hors sujet par le LLM : L'article traite de la construction d'infrastructures physiques (centres de données) pour héberger des calculateurs d'IA, et non de l'application de l'IA aux métiers du BTP ou de l'architecture.
+- Is the AI Infrastructure Mania Era Nearing Its End? - 36氪 — jugé hors sujet par le LLM : L'article aborde l'engouement financier et matériel global autour de l'infrastructure de l'IA sans traiter d'applications concrètes pour l'architecture, la construction ou le BTP.
