@@ -1,6 +1,6 @@
-# Veille IA × Architecture & BTP — 2026-12-24
+# Veille IA × Architecture & BTP — 2026-12-25
 
-- Articles lus : 199 · pertinents : 15 · écartés : 15 · nouvelles fiches : 0
+- Articles lus : 299 · pertinents : 23 · écartés : 23 · nouvelles fiches : 0
 
 ## Articles écartés (doublons ou hors sujet)
 
@@ -19,7 +19,11 @@
 - SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing — lien déjà connu
 - From Bids To Bricks - Artificial Intelligence For The Infrastructure Industry (Video) - Legal 500 — lien déjà connu
 - From Bids to Bricks - Artificial intelligence for the infrastructure industry - Gowling WLG — lien déjà connu
-
-## Sources en erreur
-
-- Google Actualités (FR) : HTTP Error 429: Too Many Requests
+- Hitachi Construction Machinery récompense trois start-up européennes spécialisées dans l’IA - Construction BTP — lien déjà connu
+- Scan de chantiers, modélisation des risques et prédictions : ces projets IA de start-up françaises du BTP bénéficient de financements publics - Le Moniteur — lien déjà connu
+- L’IA dans la construction en 2027: les caméras de chantier deviennent des systèmes d’alerte précoce en cas de retard - Unite.AI — lien déjà connu
+- BTP : l’IA passe de la fiction à la rentabilité de chantier - Le Moniteur — lien déjà connu
+- BTP à Paris : l'IA devient le premier levier face à la crise - Presse Agence — lien déjà connu
+- Lyon-Turin : l'IA s'invite sur les chantiers pour renforcer la sécurité - Construction BTP — lien déjà connu
+- Hyundai investit plus de 4 milliards de dollars dans la construction d'une infrastructure d'IA de nouvelle génération. - Vietnam.vn — lien déjà connu
+- Hiboo mise sur l'IA pour devenir un copilote des gestionnaires de matériels - Construction BTP — lien déjà connu
